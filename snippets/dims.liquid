@@ -3,7 +3,7 @@
   The order and meaning of the values are kept exactly as supplied by MISOFA.
 {%- endcomment -%}
 {%- if value != blank and value != 'Default Title' -%}
-  {%- assign _d = value | replace: '*', ' × ' | replace: 'CM', ' cm' | replace: 'Cm', ' cm' | replace: '  ', ' ' | strip -%}
+  {%- assign _d = value | replace: '*', ' × ' | replace: 'CM', ' cm' | replace: 'Cm', ' cm' | replace: 'cm', ' cm' | replace: '  ', ' ' | strip -%}
   {%- unless _d contains 'cm' -%}{%- assign _d = _d | append: ' cm' -%}{%- endunless -%}
   {{- _d -}}
 {%- endif -%}

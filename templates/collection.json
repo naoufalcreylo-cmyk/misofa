@@ -1,1 +1,1 @@
-{ "sections": { "main": { "type": "main-collection", "settings": { "per_page": 24, "columns": "3", "show_description": true, "show_image": false, "show_chips": true, "enable_filters": true } } }, "order": ["main"] }
+{ "sections": { "main": { "type": "main-collection", "settings": { "per_page": 24, "columns": "4", "show_description": true, "show_image": false, "show_chips": true, "enable_filters": true } } }, "order": ["main"] }

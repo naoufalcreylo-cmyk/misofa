@@ -44,7 +44,12 @@
         {%- elsif dim_option -%}
           <p class="card__meta">{% render 'dims', value: dim_option.values.first %}</p>
         {%- elsif dims != blank -%}
-          <p class="card__meta">{% render 'dims', value: dims %}</p>
+          {%- assign dim_groups = dims | split: ' cm ' -%}
+          {%- if dim_groups.size > 1 -%}
+            <p class="card__meta">{{ 'product.dimension_options' | t: count: dim_groups.size }}</p>
+          {%- else -%}
+            <p class="card__meta">{% render 'dims', value: dims %}</p>
+          {%- endif -%}
         {%- endif -%}
       {%- endif -%}
       {%- render 'price', product: product, class: 'card__price' -%}
