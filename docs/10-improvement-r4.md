@@ -53,11 +53,11 @@ Requested after review: a new homepage banner, and a product page that felt too 
 | Area | Before | After |
 |---|---|---|
 | Hero | Dark, saturated orange salon photo (ORLANDO), one CTA | Bright showroom photo (salon ARNO, `site-15644_1`), two CTAs (« Découvrir la collection » / « Visiter le showroom »), caption re-linked to `salon-arno` |
-| Trust strip | — | New `service-points` section under the hero: showroom address, WhatsApp advice, TTC prices. Merchant-editable blocks (icon, title, text, link), 3 shown |
+| Trust strip | — | Ajoutée sous le hero (adresse showroom, conseil WhatsApp, prix TTC), puis **retirée sur décision du client** : section et styles supprimés |
 | Promotions | Discounts only visible as −% badges, scattered | New « Les bonnes affaires » grid after the selection: 4 families (fauteuil BERKELEY, canapé WAVE, table AREA, chaise ROMA, −51 à −60 %), each with « Vous économisez X DH » (new `show_savings` option on featured-products / price snippet) |
 | Product page | Purchase panel, specs, related same-family rail only | New « Pour compléter » section (`product-complements`): cross-family pairing via merchant-editable collections (chaise → tables à manger, lit → chevets, salon → table basse, buffet → miroirs…), works without Search & Discovery. New « Voir les pièces au showroom » block in the buy panel (address, hours, link) |
 
-Files added: `theme/sections/service-points.liquid`, `theme/sections/product-complements.liquid`.
+Files added: `theme/sections/product-complements.liquid` (`service-points.liquid`, added then removed on client request).
 Updated: `theme/templates/index.json`, `theme/templates/product.json`, `theme/sections/main-product.liquid`,
 `theme/sections/featured-products.liquid`, `theme/snippets/price.liquid`, `theme/snippets/product-card.liquid`,
 `theme/locales/fr.default.json` (`product.savings`), `theme/assets/misofa.css`. `dist/misofa-theme.zip` rebuilt.

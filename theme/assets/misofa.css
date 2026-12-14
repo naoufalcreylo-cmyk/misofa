@@ -379,19 +379,6 @@ details[open] > .mnav__top .icon{transform:rotate(45deg)}
 .price__pct{font-size:.75rem;font-weight:500;padding:1px 8px;border-radius:999px;background:var(--c-fg);color:var(--c-bg);line-height:1.5}
 .price__save{flex-basis:100%;font-size:.8125rem;color:var(--c-muted)}
 
-/* ---------- Trust points ---------- */
-.points{border-bottom:1px solid var(--c-line);background:var(--c-bg)}
-.points__list{display:grid;gap:14px 28px;padding-block:20px}
-.points__item{min-width:0}
-.points__link,.points__item{display:flex;align-items:center;gap:12px}
-.points__icon{display:inline-grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid var(--c-line);border-radius:50%}
-.points__icon .icon{width:18px;height:18px}
-.points__body{display:grid;line-height:1.35}
-.points__title{font-size:.9375rem;font-weight:500}
-.points__text{font-size:.8125rem;color:var(--c-muted)}
-a.points__link:hover .points__title{text-decoration:underline;text-underline-offset:3px}
-@media (min-width:750px){.points__list{grid-template-columns:repeat(3,minmax(0,1fr));padding-block:24px}}
-
 /* ---------- PDP showroom block ---------- */
 .pdp-showroom{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border:1px solid var(--c-line);border-radius:12px;background:var(--c-surface)}
 .pdp-showroom__icon{display:inline-grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid var(--c-line);border-radius:50%;background:var(--c-bg)}
