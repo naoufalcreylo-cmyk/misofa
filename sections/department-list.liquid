@@ -1,0 +1,48 @@
+{%- comment -%}
+  Department shortcuts directly below the hero (reference: Nook "Shop by Department").
+  One block per collection, with a clean product photo on a white or neutral background and a short label.
+  A block whose collection is empty is not rendered, so every shortcut leads to products.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="section dept" aria-labelledby="dept-{{ section.id }}">
+  <div class="wrap">
+    {%- if s.heading != blank -%}<h2 class="dept__title" id="dept-{{ section.id }}">{{ s.heading }}</h2>{%- endif -%}
+    <ul class="dept__list" role="list" style="--dept-n: {{ section.blocks.size }}">
+      {%- for block in section.blocks -%}
+        {%- assign c = block.settings.collection -%}
+        {%- if c == blank or c.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+        {%- assign img = block.settings.image | default: c.image | default: c.featured_image -%}
+        <li class="dept__item" {{ block.shopify_attributes }}>
+          <a class="dept__link" href="{{ c.url }}">
+            <span class="dept__media">
+              {%- if img -%}{{ img | image_url: width: 480 | image_tag: widths: '180, 240, 360, 480', sizes: '(min-width: 1024px) 160px, 30vw', loading: 'lazy', alt: '', class: 'dept__img' }}{%- endif -%}
+            </span>
+            <span class="dept__label">{{ block.settings.label | default: c.title }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Rayons",
+  "class": "section-dept",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Explorer par rayon" }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Rayon",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Libellé court", "info": "Ex. : Salons, Fauteuils. Vide = titre de la collection." },
+        { "type": "image_picker", "id": "image", "label": "Photo produit détourée", "info": "Fond blanc ou neutre, pièce entière. Vide = image de la collection." }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Rayons" } ]
+}
+{% endschema %}

@@ -1,0 +1,66 @@
+{%- comment -%}
+  Wide landscape hero with a lower-left text overlay (reference: Nook slideshow, single static slide).
+  The crop follows the image focal point (Content > Files > image > focal point), so the main piece stays visible
+  on every width. An optional portrait image can be set for phones. The overlay strength is adjustable and only
+  darkens the area behind the text.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign focal = s.image.presentation.focal_point | default: '50% 50%'
+  assign focal_m = s.image_mobile.presentation.focal_point | default: focal
+-%}
+<section class="hb hb--{{ s.height }} hb--{{ s.position }}" style="--hb-overlay: {{ s.overlay | divided_by: 100.0 }}; --focal: {{ focal }}; --focal-m: {{ focal_m }};" aria-labelledby="hb-{{ section.id }}">
+  <div class="hb__media">
+    {%- if s.image != blank -%}
+      <picture>
+        {%- if s.image_mobile != blank -%}
+          <source media="(max-width: 749px)" srcset="{{ s.image_mobile | image_url: width: 600 }} 600w, {{ s.image_mobile | image_url: width: 900 }} 900w, {{ s.image_mobile | image_url: width: 1200 }} 1200w" sizes="100vw">
+        {%- endif -%}
+        {{ s.image | image_url: width: 2400 | image_tag: widths: '750, 1100, 1500, 1800, 2400', sizes: '100vw', class: 'hb__img', alt: s.image.alt, loading: 'eager', fetchpriority: 'high' }}
+      </picture>
+    {%- else -%}
+      {{ 'lifestyle-1' | placeholder_svg_tag: 'hb__img placeholder' }}
+    {%- endif -%}
+  </div>
+  <div class="hb__content wrap">
+    <div class="hb__box">
+      {%- if s.label != blank -%}<p class="hb__label">{{ s.label }}</p>{%- endif -%}
+      {%- if s.heading != blank -%}<h1 class="hb__title" id="hb-{{ section.id }}">{{ s.heading }}</h1>{%- endif -%}
+      {%- if s.text != blank -%}<div class="hb__text">{{ s.text }}</div>{%- endif -%}
+      {%- if s.cta_label != blank or s.cta2_label != blank -%}
+        <div class="hb__actions">
+          {%- if s.cta_label != blank -%}<a class="hb__cta" href="{{ s.cta_link | default: routes.all_products_collection_url }}">{{ s.cta_label }}</a>{%- endif -%}
+          {%- if s.cta2_label != blank and s.cta2_link != blank -%}<a class="hb__cta" href="{{ s.cta2_link }}">{{ s.cta2_label }}</a>{%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+  {%- if s.caption != blank -%}
+    <p class="hb__caption">{{ 'header.in_picture' | t }} :
+      {%- if s.caption_link != blank %} <a href="{{ s.caption_link }}">{{ s.caption }}</a>{% else %} {{ s.caption }}{% endif -%}
+    </p>
+  {%- endif -%}
+</section>
+{% schema %}
+{
+  "name": "Grande image",
+  "class": "section-hero",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo (paysage)", "info": "Photo d’intérieur MISOFA, 2000 px de large conseillés. Réglez le point focal dans Contenu > Fichiers pour garder la pièce visible sur mobile." },
+    { "type": "image_picker", "id": "image_mobile", "label": "Photo mobile (facultative)", "info": "Format portrait ou carré. Sinon, la photo principale est recadrée autour du point focal." },
+    { "type": "select", "id": "height", "label": "Hauteur", "options": [ { "value": "medium", "label": "Moyenne" }, { "value": "large", "label": "Grande" } ], "default": "large" },
+    { "type": "select", "id": "position", "label": "Position du texte", "options": [ { "value": "bottom-left", "label": "En bas à gauche" }, { "value": "center", "label": "Centré" } ], "default": "bottom-left" },
+    { "type": "range", "id": "overlay", "label": "Assombrissement derrière le texte", "min": 0, "max": 70, "step": 5, "unit": "%", "default": 35 },
+    { "type": "text", "id": "label", "label": "Surtitre", "default": "MISOFA, Casablanca" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "L’art de vivre, signé MISOFA." },
+    { "type": "richtext", "id": "text", "label": "Texte (facultatif)" },
+    { "type": "text", "id": "cta_label", "label": "Lien principal", "default": "Découvrir la collection" },
+    { "type": "url", "id": "cta_link", "label": "Destination du lien principal" },
+    { "type": "text", "id": "cta2_label", "label": "Second lien (facultatif)" },
+    { "type": "url", "id": "cta2_link", "label": "Destination du second lien" },
+    { "type": "text", "id": "caption", "label": "Pièce visible sur la photo", "info": "N’indiquer qu’une pièce réellement présente sur la photo." },
+    { "type": "url", "id": "caption_link", "label": "Lien vers cette pièce" }
+  ],
+  "presets": [ { "name": "Grande image" } ]
+}
+{% endschema %}

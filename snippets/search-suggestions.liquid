@@ -1,0 +1,9 @@
+{%- comment -%} Popular families shown in an empty search field. Only populated collections are listed. {%- endcomment -%}
+{%- if collections.size > 0 -%}
+  <div class="predictive__hint">
+    <p class="eyebrow">{{ 'search.popular' | t }}</p>
+    <ul class="chips" role="list">
+      {%- for c in collections -%}{%- if c.all_products_count > 0 -%}<li><a class="chip" href="{{ c.url }}">{{ c.title }}</a></li>{%- endif -%}{%- endfor -%}
+    </ul>
+  </div>
+{%- endif -%}

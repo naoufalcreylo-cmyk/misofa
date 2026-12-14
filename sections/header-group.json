@@ -2,8 +2,33 @@
   "type": "header",
   "name": "En-tête",
   "sections": {
-    "announcement": { "type": "announcement", "settings": { "text": "Showroom à Casablanca, Californie — lundi au samedi 9 h 30 – 20 h 30, dimanche 10 h – 19 h 30", "link": "shopify://pages/showroom" } },
-    "header": { "type": "header", "settings": { "menu": "main-menu", "menu_secondary": "menu-secondaire", "mega_images": true, "search_suggestions": ["salons-d-angle", "tables-basses", "tables-a-manger", "chaises", "buffets", "consoles"] } }
+    "announcement": {
+      "type": "announcement",
+      "settings": {
+        "text": "Showroom à Casablanca, Californie — lundi au samedi 9 h 30 – 20 h 30, dimanche 10 h – 19 h 30",
+        "link": "shopify://pages/showroom"
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "menu": "main-menu",
+        "menu_secondary": "menu-secondaire",
+        "mega_images": true,
+        "search_suggestions": [
+          "salons-d-angle",
+          "tables-basses",
+          "tables-a-manger",
+          "chaises",
+          "buffets",
+          "consoles"
+        ],
+        "mega_tiles": "salon"
+      }
+    }
   },
-  "order": ["announcement", "header"]
+  "order": [
+    "announcement",
+    "header"
+  ]
 }
