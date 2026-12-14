@@ -4,6 +4,9 @@ const fs = require('fs'); const path = require('path');
 const { Drop } = require('liquidjs');
 const ROOT = path.resolve(__dirname, '../..');
 const FILES_CDN = '/media/';
+// Real pixel sizes of media/ files (tools/media-dims.js), so aspect_ratio matches Shopify's.
+let DIMS = {}; try { DIMS = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog/media-dims.json'), 'utf8')); } catch (e) {}
+const dimsOf = (src) => { const d = src && DIMS[path.basename(String(src))]; return d ? { width: d[0], height: d[1] } : {}; };
 // catalogue image src -> local optimized derivative (media/), see tools/make-derivatives.js
 const mediaSrc = (src, local) => !src ? null : src.startsWith('sheet/') ? '/media/misofa-' + path.basename(src).replace(/\.\w+$/, '.jpg') : local ? '/media/site-' + path.basename(local) : src;
 
@@ -41,7 +44,7 @@ function makeProduct(p) {
   // QA only: MISOFA_SOLDOUT='handle,handle#1' marks a product (or one variant by index) as sold out. The catalogue holds no stock data.
   const so = (process.env.MISOFA_SOLDOUT || '').split(',').filter(Boolean);
   if (so.length) p = { ...p, variants: p.variants.map((v, i) => (so.includes(p.handle) || so.includes(p.handle + '#' + i)) ? { ...v, available: false } : v) };
-  const media = p.images.map(im => new Img(mediaSrc(im.src, im.local), { alt: im.alt, position: im.position, id: hash(im.src) }));
+  const media = p.images.map(im => new Img(mediaSrc(im.src, im.local), { ...dimsOf(mediaSrc(im.src, im.local)), alt: im.alt, position: im.position, id: hash(im.src) }));
   const imgBySrc = Object.fromEntries(p.images.map((im, i) => [im.src, media[i]]));
   const price = Math.min(...p.variants.map(v => v.price)), price_max = Math.max(...p.variants.map(v => v.price));
   const cmp = p.variants.map(v => v.compare_at_price || 0); const MF = {}; for (const [k, v] of Object.entries(p.metafields || {})) if (v !== null && v !== '' && v !== undefined) MF[k] = { value: v, type: typeof v === 'number' ? 'number_integer' : 'single_line_text_field', toString() { return String(v); }, valueOf() { return v; } };
@@ -152,8 +155,8 @@ function imageFromSetting(v) {
   const name = String(v).replace('shopify://shop_images/', '');
   const local = path.join(ROOT, 'media', name);
   // On Vercel, media/ is served as static files and is not bundled into the function.
-  if (process.env.VERCEL || fs.existsSync(local)) return new Img('/media/' + name, { width: 1254, height: 1254, alt: '' });
-  return new Img(FILES_CDN + name, { width: 1254, height: 1254 });
+  if (process.env.VERCEL || fs.existsSync(local)) return new Img('/media/' + name, { width: 1254, height: 1254, ...dimsOf(name), alt: '' });
+  return new Img(FILES_CDN + name, { width: 1254, height: 1254, ...dimsOf(name) });
 }
 const UNPUB = () => false;
 function resolveSettings(schemaSettings, values, ctx) {

@@ -13,7 +13,7 @@
 <body>
   <main class="password" id="main">
     <div class="password__logo">{% render 'logo' %}</div>
-    <h1 class="display">{{ 'gift_card.title' | t }}</h1>
+    <h1 class="page-title">{{ 'gift_card.title' | t }}</h1>
     <p class="h2">{{ gift_card.balance | money }}</p>
     {%- if gift_card.balance != gift_card.initial_value -%}<p class="muted">{{ gift_card.initial_value | money }}</p>{%- endif -%}
     {%- if gift_card.expired or gift_card.enabled == false -%}<p class="eyebrow">{{ 'gift_card.expired' | t }}</p>{%- endif -%}

@@ -73,6 +73,12 @@
     if (open) closeMegas(li);
     b.setAttribute('aria-expanded', String(open));
     panel.hidden = !open;
+    if (open) {
+      // keep the panel inside the viewport (it is anchored under its department)
+      panel.style.setProperty('--mega-shift', '0px');
+      const r = panel.getBoundingClientRect(), gap = 16, over = r.right - (document.documentElement.clientWidth - gap);
+      if (over > 0) panel.style.setProperty('--mega-shift', -Math.min(over, r.left - gap) + 'px');
+    }
   };
   const hoverable = window.matchMedia('(hover: hover) and (pointer: fine)');
   megas.forEach((li) => {
@@ -83,17 +89,6 @@
     li.addEventListener('mouseleave', () => { if (!hoverable.matches) return; clearTimeout(t); t = setTimeout(() => toggleMega(li, false), 220); });
     li.addEventListener('focusout', (e) => { if (!li.contains(e.relatedTarget)) toggleMega(li, false); });
     li.addEventListener('keydown', (e) => { if (e.key === 'Escape' && b.getAttribute('aria-expanded') === 'true') { toggleMega(li, false); b.focus(); } });
-    // swap the illustration with the hovered collection image
-    const img = li.querySelector('[data-mega-target]');
-    if (img) {
-      const original = img.currentSrc || img.src;
-      $$('[data-mega-img]', li).forEach((a) => {
-        const show = () => { if (a.dataset.megaImg) { img.srcset = ''; img.src = a.dataset.megaImg; } };
-        a.addEventListener('mouseenter', show);
-        a.addEventListener('focus', show);
-      });
-      li.addEventListener('mouseleave', () => { img.src = original; });
-    }
   });
   document.addEventListener('click', (e) => { if (!e.target.closest('[data-mega]')) closeMegas(); });
 
@@ -328,13 +323,19 @@
         $$('input', set).forEach((input) => {
           const probe = opts.slice(); probe[i] = input.value;
           const v = findVariant(probe);
-          input.closest('.pill').classList.toggle('is-unavailable', !v || !v.available);
+          const pill = input.closest('.pill');
+          if (pill) pill.classList.toggle('is-unavailable', !v || !v.available);
         });
       });
     };
     const fmtDiscount = (p, c) => (M.strings.discount || '−__P__ %').replace('__P__', Math.round(((c - p) * 100) / c));
     const onChange = () => {
       const opts = selected();
+      // selected value shown in each option legend (same formatting as the chosen pill)
+      $$('fieldset.picker__set', pdp).forEach((set) => {
+        const out = set.querySelector('[data-option-value]'), r = set.querySelector('input:checked');
+        if (out && r) out.textContent = r.nextElementSibling ? r.nextElementSibling.textContent.trim() : r.value;
+      });
       const v = findVariant(opts);
       updateAvailability(opts);
       const addBtns = $$('[data-add]', pdp).concat($$(`[data-add][form="${form && form.id}"]`));

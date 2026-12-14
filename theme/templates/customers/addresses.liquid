@@ -12,7 +12,7 @@
 {%- endcapture -%}
 <div class="wrap page account">
   <a class="link-arrow" href="{{ routes.account_url }}">{% render 'icon', icon: 'arrow-left' %} {{ 'customer.back_account' | t }}</a>
-  <h1 class="display">{{ 'customer.addresses' | t }}</h1>
+  <h1 class="page-title">{{ 'customer.addresses' | t }}</h1>
   <div class="account__grid account__grid--2">
     {%- paginate customer.addresses by 10 -%}
       {%- for address in customer.addresses -%}

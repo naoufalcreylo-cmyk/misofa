@@ -99,4 +99,8 @@ Shopify downloads each `Image Src` during the import, so every image URL must be
 
 These images are used by the homepage and page templates. Upload them to *Content > Files* under the same names, then re-select them in the theme editor if they do not appear automatically:
 
-`site-15686_2.jpg` (hero, salon ORLANDO); `misofa-image3.jpg`, `site-17875_0.jpg`, `misofa-image64.jpg`, `misofa-image24.jpg`, `site-16195_0.jpg`, `misofa-image107.jpg` (department row); `site-15652_1.jpg`, `site-15517_1.jpg`, `site-16047_3.jpg` (editorial collage); `site-16117_0.jpg`, `site-16117_2.jpg` (spotlight), `site-15591_3.jpg` (shop the room), `site-16047_1.jpg`, `site-16047_2.jpg` (showroom), `site-15508_1.jpg` (L'univers MISOFA). All are in `media/`.
+`site-15686_2.jpg` (hero, salon ORLANDO); `dept-misofa-image3.jpg`, `dept-site-17875_0.jpg`, `dept-misofa-image64.jpg`, `dept-misofa-image24.jpg`, `dept-site-16195_0.jpg`, `dept-misofa-image107.jpg` (department row); `site-15652_1.jpg`, `site-17814_2.jpg`, `site-16047_3.jpg` (configuration guide); `site-15591_3.jpg` (shop the room), `site-16047_1.jpg`, `site-16047_2.jpg` (showroom), `site-15508_1.jpg` (L'univers MISOFA). All are in `media/`.
+
+The `dept-*.jpg` files are derivatives made by `node tools/make-dept-images.js` from the original product photos, which stay untouched. The script evens out the light-grey studio backdrop of two sources (`misofa-image3`, `misofa-image24`) to white, trims each piece to its outline, gives every piece a similar visual weight and centres it on a white 1200 × 900 canvas. It never stretches a photo and upscales by 1.25× at most. To change a department photo, add its source name to the script and run it again.
+
+After adding or regenerating images, run `node tools/media-dims.js` so the local preview knows their real proportions (`catalog/media-dims.json`).

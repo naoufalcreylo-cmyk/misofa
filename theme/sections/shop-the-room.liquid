@@ -1,62 +1,66 @@
 {%- comment -%}
-  Compose an interior. Hotspots = pieces really visible in the photo (position in % of the image).
-  "Complementary" blocks are suggestions next to the photo and are labelled as such, never as being in the scene.
+  A complete room: one real photograph with hotspots on the pieces really visible in it, then those pieces
+  in a row below, then optional suggestions that are NOT in the photo (labelled as such).
+  A note states that every piece is sold separately, so no bundled price is implied.
 {%- endcomment -%}
 {%- assign s = section.settings -%}
 {%- assign hotspots = section.blocks | where: 'type', 'hotspot' -%}
 {%- assign extras = section.blocks | where: 'type', 'complement' -%}
 <section class="section room" aria-labelledby="room-{{ section.id }}">
   <div class="wrap">
-    <div class="section-head">
+    <div class="room__head">
       <div>
         {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
         <h2 class="h2" id="room-{{ section.id }}">{{ s.heading }}</h2>
       </div>
-      {%- if s.text != blank -%}<div class="section-head__text rte">{{ s.text }}</div>{%- endif -%}
+      {%- if s.text != blank -%}<div class="room__text">{{ s.text }}</div>{%- endif -%}
     </div>
-    <div class="room__grid">
-      <div class="room__scene media-canvas">
-        {%- render 'media', image: s.image, sizes: '(min-width: 1024px) 64vw, 100vw', class: 'room__img', alt: s.image.alt -%}
-        {%- for block in hotspots -%}
-          {%- assign p = block.settings.product -%}
-          {%- if p == blank -%}{%- continue -%}{%- endif -%}
-          <div class="hotspot" style="--x: {{ block.settings.x }}%; --y: {{ block.settings.y }}%" {{ block.shopify_attributes }}>
-            <button class="hotspot__dot" type="button" aria-expanded="false" aria-controls="hs-{{ block.id }}"><span class="visually-hidden">{{ p.title }}</span></button>
-            <div class="hotspot__card" id="hs-{{ block.id }}" hidden>
-              <a href="{{ p.url }}"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p %}</a>
-            </div>
+    <div class="room__scene" style="--focal: {{ s.image.presentation.focal_point | default: '50% 50%' }}">
+      {%- render 'media', image: s.image, sizes: '(min-width: 1400px) 1340px, 100vw', class: 'room__img', alt: s.image.alt -%}
+      {%- for block in hotspots -%}
+        {%- assign p = block.settings.product -%}
+        {%- if p == blank -%}{%- continue -%}{%- endif -%}
+        <div class="hotspot" style="--x: {{ block.settings.x }}%; --y: {{ block.settings.y }}%" {{ block.shopify_attributes }}>
+          <button class="hotspot__dot" type="button" aria-expanded="false" aria-controls="hs-{{ block.id }}"><span class="visually-hidden">{{ p.title }}</span></button>
+          <div class="hotspot__card" id="hs-{{ block.id }}" hidden>
+            <a href="{{ p.url }}"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p %}</a>
           </div>
-        {%- endfor -%}
-      </div>
-      <div class="room__list">
-        {%- if hotspots.size > 0 -%}
-          <p class="eyebrow">{{ s.label_scene }}</p>
-          <ul class="mini-list" role="list">
+        </div>
+      {%- endfor -%}
+    </div>
+    <div class="room__groups">
+      {%- if hotspots.size > 0 -%}
+        <div class="room__group">
+          <p class="room__label">{{ s.label_scene }}</p>
+          <ul class="room__items" role="list">
             {%- for block in hotspots -%}{%- assign p = block.settings.product -%}{%- if p == blank -%}{%- continue -%}{%- endif -%}
               <li>
-                <a class="pitem" href="{{ p.url }}">
-                  <span class="pitem__media media-canvas">{% if p.featured_image %}{{ p.featured_image | image_url: width: 320 | image_tag: widths: '160, 320', sizes: '120px', loading: 'lazy', alt: '' }}{% endif %}</span>
-                  <span class="pitem__text"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'pitem__price' %}</span>
+                <a class="room-item" href="{{ p.url }}">
+                  <span class="room-item__media">{% if p.featured_image %}{{ p.featured_image | image_url: width: 480 | image_tag: widths: '240, 360, 480', sizes: '160px', loading: 'lazy', alt: '' }}{% endif %}</span>
+                  <span class="room-item__text"><span class="room-item__type">{{ p.type }}</span><span class="room-item__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'room-item__price' %}</span>
                 </a>
               </li>
             {%- endfor -%}
           </ul>
-        {%- endif -%}
-        {%- if extras.size > 0 -%}
-          <p class="eyebrow">{{ s.label_extras }}</p>
-          <ul class="mini-list mini-list--compact" role="list">
+        </div>
+      {%- endif -%}
+      {%- if extras.size > 0 -%}
+        <div class="room__group">
+          <p class="room__label">{{ s.label_extras }}</p>
+          <ul class="room__items" role="list">
             {%- for block in extras -%}{%- assign p = block.settings.product -%}{%- if p == blank -%}{%- continue -%}{%- endif -%}
               <li {{ block.shopify_attributes }}>
-                <a class="pitem" href="{{ p.url }}">
-                  <span class="pitem__media media-canvas">{% if p.featured_image %}{{ p.featured_image | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '88px', loading: 'lazy', alt: '' }}{% endif %}</span>
-                  <span class="pitem__text"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'pitem__price' %}</span>
+                <a class="room-item" href="{{ p.url }}">
+                  <span class="room-item__media">{% if p.featured_image %}{{ p.featured_image | image_url: width: 480 | image_tag: widths: '240, 360, 480', sizes: '160px', loading: 'lazy', alt: '' }}{% endif %}</span>
+                  <span class="room-item__text"><span class="room-item__type">{{ p.type }}</span><span class="room-item__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'room-item__price' %}</span>
                 </a>
               </li>
             {%- endfor -%}
           </ul>
-        {%- endif -%}
-      </div>
+        </div>
+      {%- endif -%}
     </div>
+    {%- if s.show_note -%}<p class="room__note">{{ 'product.sold_separately' | t }}</p>{%- endif -%}
   </div>
 </section>
 {% schema %}
@@ -68,7 +72,8 @@
     { "type": "richtext", "id": "text", "label": "Texte" },
     { "type": "image_picker", "id": "image", "label": "Photo de la pièce" },
     { "type": "text", "id": "label_scene", "label": "Titre des pièces sur la photo", "default": "Sur la photo" },
-    { "type": "text", "id": "label_extras", "label": "Titre des suggestions", "default": "Pour compléter" }
+    { "type": "text", "id": "label_extras", "label": "Titre des suggestions", "default": "Pour compléter" },
+    { "type": "checkbox", "id": "show_note", "label": "Indiquer que les pièces sont vendues séparément", "default": true }
   ],
   "blocks": [
     { "type": "hotspot", "name": "Point sur la photo", "settings": [

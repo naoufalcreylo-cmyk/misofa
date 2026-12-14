@@ -1,6 +1,6 @@
 {%- paginate blog.articles by 12 -%}
 <div class="wrap page">
-  <h1 class="display">{{ blog.title }}</h1>
+  <h1 class="page-title">{{ blog.title }}</h1>
   <ul class="grid grid--3" role="list">
     {%- for a in blog.articles -%}
       <li><a class="tile__link" href="{{ a.url }}">

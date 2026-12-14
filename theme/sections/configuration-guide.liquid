@@ -1,0 +1,71 @@
+{%- comment -%}
+  Shop by configuration: helps visitors tell the seating families apart (e.g. salon d'angle / en U / canapé).
+  Each block = one collection, a real MISOFA interior photo and one factual sentence describing the shape.
+  Model count and lowest price are computed from the collection itself, so they are never typed by hand.
+  A block whose collection is empty is not rendered.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="section config" aria-labelledby="config-{{ section.id }}">
+  <div class="wrap">
+    <div class="config__head">
+      {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+      <h2 class="h2" id="config-{{ section.id }}">{{ s.heading }}</h2>
+      {%- if s.text != blank -%}<div class="config__intro">{{ s.text }}</div>{%- endif -%}
+    </div>
+    <ul class="config__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- assign c = block.settings.collection -%}
+        {%- if c == blank or c.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+        {%- liquid
+          assign min_price = nil
+          for p in c.products limit: 250
+            if min_price == nil or p.price_min < min_price
+              assign min_price = p.price_min
+            endif
+          endfor
+          assign img = block.settings.image | default: c.image | default: c.featured_image
+        -%}
+        <li class="config__item" {{ block.shopify_attributes }}>
+          <a class="config__link" href="{{ c.url }}">
+            <span class="config__media" style="--focal: {{ img.presentation.focal_point | default: '50% 50%' }}">
+              {%- render 'media', image: img, sizes: '(min-width: 750px) 32vw, 100vw', class: 'config__img', alt: '' -%}
+            </span>
+            <span class="config__body">
+              <span class="config__title">{{ block.settings.label | default: c.title }}</span>
+              {%- if block.settings.text != blank -%}<span class="config__text">{{ block.settings.text }}</span>{%- endif -%}
+              <span class="config__meta">
+                <span>{{ 'general.models' | t: count: c.all_products_count }}</span>
+                {%- if min_price -%}{%- assign min_fmt = min_price | money -%}<span>{{ 'product.from_price' | t: price: min_fmt }}</span>{%- endif -%}
+              </span>
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Choisir une configuration",
+  "class": "section-config",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Salon" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Angle, U ou canapé ?" },
+    { "type": "richtext", "id": "text", "label": "Introduction" }
+  ],
+  "blocks": [
+    {
+      "type": "configuration",
+      "name": "Configuration",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Libellé", "info": "Vide = titre de la collection." },
+        { "type": "image_picker", "id": "image", "label": "Photo d’intérieur", "info": "Une vraie photo MISOFA de cette configuration." },
+        { "type": "textarea", "id": "text", "label": "Description de la forme", "info": "Une phrase sur la forme et l’usage. Pas de matière, de délai ni de promesse non confirmés." }
+      ]
+    }
+  ],
+  "presets": [ { "name": "Choisir une configuration" } ]
+}
+{% endschema %}

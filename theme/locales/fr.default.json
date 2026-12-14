@@ -29,7 +29,11 @@
     "email": "E-mail",
     "itinerary": "Itinéraire",
     "social": "Réseaux sociaux",
-    "new_window": "s’ouvre dans un nouvel onglet"
+    "new_window": "s’ouvre dans un nouvel onglet",
+    "models": {
+      "one": "{{ count }} modèle",
+      "other": "{{ count }} modèles"
+    }
   },
   "header": {
     "open_menu": "Ouvrir le menu",
@@ -78,7 +82,9 @@
     "empty_collection": "Cette collection sera bientôt complétée.",
     "empty_cta": "Voir toutes les pièces",
     "subcollections": "Dans cette collection",
-    "all_in": "Tout {{ title }}"
+    "all_in": "Voir la collection {{ title }}",
+    "view_all_title": "Voir tout : {{ title }}",
+    "all": "Tout"
   },
   "product": {
     "from": "À partir de",
@@ -124,7 +130,9 @@
     "related": "Dans la même famille",
     "view": "Voir la pièce",
     "taxes_included": "TTC",
-    "price_note": "Prix TTC"
+    "price_note": "Prix TTC",
+    "from_price": "À partir de {{ price }}",
+    "sold_separately": "Chaque pièce est vendue séparément, à son propre prix."
   },
   "cart": {
     "title": "Panier",
@@ -152,12 +160,13 @@
     "message": "Message",
     "send": "Envoyer",
     "success": "Merci, votre message a bien été envoyé.",
-    "error": "Le message n’a pas pu être envoyé. Vérifiez les champs."
+    "error": "Le message n’a pas pu être envoyé. Vérifiez les champs.",
+    "whatsapp_hint": "Écrire un message"
   },
   "showroom": {
-    "visit": "Visiter",
-    "advice": "Demander conseil",
-    "buy": "Acheter"
+    "address": "Adresse",
+    "hours": "Horaires",
+    "advice": "Demander conseil"
   },
   "newsletter": {
     "label": "E-mail",

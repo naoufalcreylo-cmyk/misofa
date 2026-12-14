@@ -22,16 +22,18 @@ Ce guide explique comment modifier le site au quotidien, sans toucher au code. T
 Dans *Personnaliser*, sur la page d'accueil, chaque bloc se modifie dans la colonne de gauche.
 
 1. **Grande image** : photo paysage pleine largeur, texte en bas à gauche (surtitre, titre, un lien, un second facultatif), assombrissement réglable, légende « En photo » avec lien vers la pièce photographiée. Réglez le **point focal** de la photo (*Contenu > Fichiers*) pour garder la pièce visible sur mobile ; une photo mobile distincte est possible. Photo de 2000 px de large conseillée.
-2. **Rayons** : jusqu'à 8 raccourcis (collection, libellé court, photo détourée sur fond blanc). Un rayon dont la collection est vide n'est pas affiché.
-3. **Composition éditoriale** : une grande photo d'intérieur et deux plus petites, chacune liée à une collection.
-4. **La sélection MISOFA** : un onglet par collection (10 pièces au maximum par onglet). L'ordre des pièces est celui de la collection.
-5. **Pièce en vue** : deux photos et un texte sur une pièce, plus la liste des produits mis en avant.
-6. **Composer un intérieur** : une photo d'ambiance et des points cliquables. Pour chaque point, choisissez le produit et sa position (X et Y en % de la photo). **Ne placez un point que sur un produit réellement présent sur la photo.**
-7. **Showroom et conseil** : photo, puis trois blocs séparés : *Visiter* (adresse, horaires, itinéraire), *Demander conseil* (WhatsApp, téléphone, e-mail) et *Acheter*. Les coordonnées viennent des Paramètres du thème.
+2. **Rayons** : jusqu'à 8 raccourcis (collection, libellé court, photo). Utilisez des photos détourées sur **fond blanc**, toutes au même format (les fichiers `dept-…jpg` fournis font 1200 × 900 px). Un rayon dont la collection est vide n'est pas affiché.
+3. **Choisir une configuration** (« Angle, U ou canapé ? ») : un bloc par collection, avec photo et une phrase qui décrit la forme. Le nombre de modèles et le prix « À partir de » sont calculés automatiquement à partir de la collection. Une collection vide est masquée.
+4. **La sélection** (« Autour du canapé ») : un onglet par collection (8 pièces par onglet). Choisissez des collections qui ne reprennent pas les produits des autres blocs.
+5. **Composer un intérieur** : une photo d'ambiance et des points cliquables. Pour chaque point, choisissez le produit et sa position (X et Y en % de la photo). **Ne placez un point que sur un produit réellement présent sur la photo.** Les blocs « Pour compléter » ajoutent des pièces qui ne sont pas sur la photo. Laissez cochée la mention « Chaque pièce est vendue séparément » : aucune pièce n'est incluse dans le prix d'une autre.
+6. **Conseils avant l'achat** : des questions dépliables. Elles contiennent des **conseils généraux** (mesurer la pièce, l'accès, la taille de table…), pas des engagements de MISOFA. N'y écrivez une promesse (délai, livraison, garantie) que si elle est confirmée. L'encadré « Avec MISOFA » renvoie vers WhatsApp et le téléphone.
+7. **Showroom** : titre et texte, une grande photo, puis trois colonnes : adresse et itinéraire, horaires, demander conseil (WhatsApp, téléphone, e-mail). Les coordonnées viennent des Paramètres du thème.
+
+Les sections *Composition éditoriale* et *Pièce en vue* existent toujours : vous pouvez les rajouter avec *Ajouter une section*.
 
 Le **bandeau d'information** (en haut de toutes les pages) se modifie dans l'en-tête.
 
-**En-tête** : ligne 1 = logo, champ de recherche « Que recherchez-vous ? », compte (si les comptes clients sont activés) et panier ; ligne 2 = rayons du menu principal (avec menu déroulant) puis le menu secondaire. Le réglage « Rayons affichés en vignettes » (par défaut `salon`) choisit les rayons dont le menu déroulant montre des photos ; les autres s'affichent en colonnes de texte.
+**En-tête** : ligne 1 = logo, champ de recherche « Que recherchez-vous ? », compte (si les comptes clients sont activés) et panier ; ligne 2 = rayons du menu principal (avec menu déroulant) puis le menu secondaire. Les menus déroulants affichent **uniquement du texte** : la liste des collections du rayon (sur deux colonnes au-delà de cinq), puis un lien « Voir tout le salon » (ou « Voir toute la chambre »…). Leur taille suit le nombre de liens. Sur mobile, chaque rayon se déplie en liste. Les liens se modifient dans le menu principal.
 
 ## 3. Les produits
 
@@ -39,7 +41,7 @@ Le **bandeau d'information** (en haut de toutes les pages) se modifie dans l'en-
 
 - **Titre** : famille et modèle, par exemple « Table à manger ZENITH ». Le site affiche en grand le métachamp *Modèle* (ZENITH).
 - **Prix** : le prix de vente. **Prix avant réduction** : le prix initial, seulement s'il est plus élevé. Le pourcentage affiché est calculé automatiquement.
-- **Tailles** : une option « Dimensions », avec une valeur par taille (par exemple `220*110 CM`). Le site l'affiche « 220 × 110 cm ». Associez à chaque taille sa photo (« Image de la variante ») : elle s'affiche quand le client choisit la taille.
+- **Tailles** : une option « Dimensions », avec une valeur par taille (par exemple `220*110 CM`). Le site l'affiche « 220 × 110 cm ». **Une option qui n'a qu'une seule valeur n'est pas affichée comme un choix** : la dimension apparaît sous le titre, sans bouton à cliquer. Associez à chaque taille sa photo (« Image de la variante ») : elle s'affiche quand le client choisit la taille.
 - **Photos** : la première est celle des listes. Les photos studio sur fond clair donnent le rendu le plus net. Pour éviter le flou, envoyez des photos d'au moins 1600 px.
 - **Métachamps** (bas de la fiche) : Modèle, Dimensions, Places, Configuration, Matières, Revêtement, Finition, Entretien, Livraison. **Une ligne vide n'est jamais affichée.** Remplissez-les seulement avec des informations confirmées.
 - **Rupture** : quand le suivi des stocks est activé et la quantité à 0, le bouton devient « Épuisé » et la carte affiche « Épuisé ».

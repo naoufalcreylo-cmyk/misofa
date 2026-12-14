@@ -1,7 +1,7 @@
 {
   "base": "http://127.0.0.1:4200",
-  "date": "2026-12-14T18:25:32.752Z",
-  "passed": 80,
+  "date": "2026-12-14T19:42:23.485Z",
+  "passed": 87,
   "failed": 0,
   "results": [
     {
@@ -22,7 +22,17 @@
     {
       "name": "mega: lists collections + \"Voir tout\"",
       "pass": true,
-      "detail": "\n                          \n                          Salons d’angle\n                         | \n                          \n                          Salons en U\n                         | \n                          \n                          Canapés\n                         | \n                          \n                          Fauteuils & poufs\n                        "
+      "detail": "Salons d’angle | Salons en U | Canapés | Fauteuils & poufs"
+    },
+    {
+      "name": "mega: text-only, sized to content, inside viewport",
+      "pass": true,
+      "detail": "450×238"
+    },
+    {
+      "name": "mega: \"Voir tout le salon\" link",
+      "pass": true,
+      "detail": ""
     },
     {
       "name": "mega: Tab moves into panel",
@@ -102,7 +112,7 @@
     {
       "name": "home: every internal link returns 200",
       "pass": true,
-      "detail": "60 links"
+      "detail": "41 links"
     },
     {
       "name": "home: every department shortcut leads to products",
@@ -111,6 +121,26 @@
     },
     {
       "name": "home: one h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home: no product repeated across sections",
+      "pass": true,
+      "detail": "24 products"
+    },
+    {
+      "name": "home: room note says pieces are sold separately",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "product: single fixed dimension is not shown as a choice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "product: WhatsApp message names the product",
       "pass": true,
       "detail": ""
     },
@@ -161,6 +191,11 @@
     },
     {
       "name": "variant: dimensions row updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "variant: legend shows selected value",
       "pass": true,
       "detail": ""
     },
@@ -295,7 +330,7 @@
       "detail": ""
     },
     {
-      "name": "layout shift / @1440: CLS 0.001",
+      "name": "layout shift / @1440: CLS 0.002",
       "pass": true,
       "detail": ""
     },

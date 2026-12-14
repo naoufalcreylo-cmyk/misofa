@@ -31,6 +31,9 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
     ok('mega: opens with keyboard (Enter)', await panel.isVisible() && (await btn.getAttribute('aria-expanded')) === 'true');
     const links = await panel.locator('a').allTextContents();
     ok('mega: lists collections + "Voir tout"', links.length >= 3 && links.some(t => /voir/i.test(t)), links.slice(0, 4).join(' | '));
+    const box = await panel.boundingBox(); const vw = p.viewportSize().width;
+    ok('mega: text-only, sized to content, inside viewport', !(await panel.locator('img, picture, figure').count()) && box.height < 420 && box.x >= 0 && box.x + box.width <= vw, Math.round(box.width) + '×' + Math.round(box.height));
+    ok('mega: "Voir tout le salon" link', links.some(t => /Voir tout le salon/.test(t)));
     await p.keyboard.press('Tab'); ok('mega: Tab moves into panel', await p.evaluate(() => !!document.activeElement.closest('.mega')));
     await p.keyboard.press('Escape'); await p.waitForTimeout(100);
     ok('mega: Escape closes and returns focus', !(await panel.isVisible()) && await p.evaluate(() => document.activeElement.classList.contains('nav__top')));
@@ -89,6 +92,14 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
     for (const h of dept) { const r = await p.request.get(BASE + h); const t = await r.text(); counts.push((t.match(/class="card[ "]/g) || []).length); }
     ok('home: every department shortcut leads to products', dept.length >= 4 && counts.every((n) => n > 0), dept.map((h, i) => h + '=' + counts[i]).join(' '));
     ok('home: one h1', (await p.locator('h1').count()) === 1);
+    const prodHrefs = await p.locator('main a[href*="/products/"]').evaluateAll((as) => as.map((a) => a.pathname));
+    const perCard = [...new Set(prodHrefs)]; const dupes = await p.locator('main .shopify-section').evaluateAll((ss) => { const seen = {}, d = []; ss.forEach((s) => new Set(Array.from(s.querySelectorAll('a[href*="/products/"]')).map((a) => a.pathname)).forEach((h) => { if (seen[h]) d.push(h); seen[h] = 1; })); return d; });
+    ok('home: no product repeated across sections', !dupes.length, dupes.join(' ') || perCard.length + ' products');
+    ok('home: room note says pieces are sold separately', /vendue séparément/.test(await p.locator('main').innerText()));
+    await p.goto(BASE + '/products/salon-viera');
+    ok('product: single fixed dimension is not shown as a choice', !(await p.locator('.picker .pill:visible').count()) && /435/.test(await p.locator('.buy__dims').innerText()));
+    const vwa = await p.locator('[data-whatsapp]').first().getAttribute('href');
+    ok('product: WhatsApp message names the product', /VIERA/i.test(decodeURIComponent(vwa)));
     await p.close();
   });
 
@@ -126,8 +137,9 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
     const url = p.url(); const priceAfter = await p.locator('[data-price-wrap] .price__now').innerText();
     ok('variant: URL updated', /variant=\d+/.test(url), url.split('?')[1]);
     ok('variant: price updated', priceBefore !== priceAfter, `${priceBefore} → ${priceAfter}`);
-    ok('variant: dimensions row updated', /130/.test(await p.locator('[data-dims]').innerText()));
+    ok('variant: dimensions row updated', /130/.test(await p.locator('.specs [data-dims], [data-dims]').last().innerText()));
     const vid = await p.locator('[data-variant-id]').inputValue();
+    ok('variant: legend shows selected value', /130/.test(await p.locator('.picker [data-option-value]').first().innerText()));
     ok('variant: form id = selected variant', url.includes(vid));
     const wa = decodeURIComponent(await p.locator('[data-whatsapp]').getAttribute('href'));
     ok('advice: WhatsApp message has name, configuration and URL', /wa\.me\/212622022320/.test(wa) && /ZENITH/i.test(wa) && /130/.test(wa) && /\/products\/table-a-manger-zenith\?variant=/.test(wa), wa.slice(0, 160));

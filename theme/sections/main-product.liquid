@@ -8,12 +8,22 @@
   assign mf = product.metafields.misofa
   assign media_count = product.media.size
   assign featured = current.featured_media | default: product.featured_media
+  assign gal_ratio = product.featured_media.preview_image.aspect_ratio | default: 1.333
+  if gal_ratio < 1
+    assign gal_ratio = 1
+  elsif gal_ratio > 1.5
+    assign gal_ratio = 1.5
+  endif
   assign dim_option_index = nil
   for o in product.options
     if o == 'Dimensions'
       assign dim_option_index = forloop.index0
     endif
   endfor
+  assign dims_now = mf.dimensions.value
+  if dim_option_index != nil
+    assign dims_now = current.options[dim_option_index]
+  endif
   capture wa_message
     echo settings.whatsapp_intro | append: ' ' | append: product.title
     unless product.has_only_default_variant
@@ -28,7 +38,7 @@
   </div>
   <div class="wrap pdp__grid">
     {%- comment -%} Gallery {%- endcomment -%}
-    <section class="gallery" aria-label="{{ 'product.gallery' | t }}" data-gallery>
+    <section class="gallery" aria-label="{{ 'product.gallery' | t }}" data-gallery style="--gal-ratio: {{ gal_ratio }}">
       <div class="gallery__viewport">
         <ul class="gallery__track" role="list" data-gallery-track>
           {%- for m in product.media -%}
@@ -70,6 +80,7 @@
             <div class="buy__header" {{ block.shopify_attributes }}>
               {%- if product.type != blank -%}<p class="eyebrow">{{ product.type }}</p>{%- endif -%}
               <h1 class="buy__title">{{ model }}</h1>
+              {%- if dims_now != blank -%}<p class="buy__dims"><span class="visually-hidden">{{ 'product.dimensions' | t }} : </span><span data-dims>{% render 'dims', value: dims_now %}</span></p>{%- endif -%}
             </div>
           {%- when 'price' -%}
             <div class="buy__price" {{ block.shopify_attributes }} data-price-wrap>
@@ -78,10 +89,24 @@
             </div>
           {%- when 'variant_picker' -%}
             {%- unless product.has_only_default_variant -%}
-              <div class="picker" {{ block.shopify_attributes }}>
+              {%- liquid
+                assign multi = false
+                for option in product.options_with_values
+                  if option.values.size > 1
+                    assign multi = true
+                  endif
+                endfor
+              -%}
+              <div class="picker" {{ block.shopify_attributes }}{% unless multi %} hidden{% endunless %}>
                 {%- for option in product.options_with_values -%}
+                  {%- if option.values.size == 1 -%}
+                    <div class="picker__set" data-option-index="{{ forloop.index0 }}" hidden>
+                      <input type="radio" name="opt-{{ section.id }}-{{ forloop.index0 }}" value="{{ option.values.first | escape }}" form="form-{{ section.id }}" checked data-option tabindex="-1">
+                    </div>
+                    {%- continue -%}
+                  {%- endif -%}
                   <fieldset class="picker__set" data-option-index="{{ forloop.index0 }}">
-                    <legend class="picker__legend">{{ option.name }}</legend>
+                    <legend class="picker__legend">{{ option.name }} : <span data-option-value>{% if option.name == 'Dimensions' %}{% render 'dims', value: option.selected_value %}{% else %}{{ option.selected_value }}{% endif %}</span></legend>
                     <div class="picker__values">
                       {%- for value in option.values -%}
                         <label class="pill{% unless value.available %} is-unavailable{% endunless %}">

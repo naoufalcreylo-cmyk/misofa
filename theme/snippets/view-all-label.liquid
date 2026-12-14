@@ -1,0 +1,21 @@
+{%- comment -%}
+  "Voir tout" label for a department link, with the French article where the department is known
+  (Voir tout le salon, Voir toute la salle à manger…). Other departments: "Voir tout : <titre>".
+{%- endcomment -%}
+{%- liquid
+  assign h = link.object.handle | default: link.handle
+  case h
+    when 'salon'
+      echo 'Voir tout le salon'
+    when 'salle-a-manger'
+      echo 'Voir toute la salle à manger'
+    when 'chambre'
+      echo 'Voir toute la chambre'
+    when 'rangements'
+      echo 'Voir tous les rangements'
+    when 'decoration'
+      echo 'Voir toute la décoration'
+    else
+      echo 'collection.view_all_title' | t: title: link.title
+  endcase
+-%}

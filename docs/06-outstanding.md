@@ -46,6 +46,9 @@ The setup has to be done in MISOFA's Shopify store. The Shopify store connected 
 
 ## C. Content and assets to supply
 
+- **Product descriptions:** the source sheet and site give none for most products, so product pages show the title, price, dimensions and the verified metafields only.
+- **Policies:** no refund, shipping, privacy or terms text was found in the sources. Write them in *Settings > Policies*; the theme already styles those pages and links them in the footer once they exist.
+- **Homepage confirmations:** the pieces linked to the room photo (`site-15591_3.jpg`) and the configuration photos come from the product pages they belong to. MISOFA should confirm each hotspot and caption before launch.
 - **Delivery and installation terms:** zones, lead times and costs. The product-page section stays hidden until it is written.
 - **Care advice:** per material, or one general text.
 - **Product information:** materials, upholstery, finishes, seats and configurations, at least for the salons. These rows are hidden while empty.

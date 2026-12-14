@@ -1,6 +1,6 @@
 {%- paginate search.results by 24 -%}
 <div class="wrap search-page">
-  <h1 class="display">{{ 'search.title' | t }}</h1>
+  <h1 class="page-title">{{ 'search.title' | t }}</h1>
   <form action="{{ routes.search_url }}" method="get" role="search" class="search-form search-form--page">
     <label class="visually-hidden" for="search-page-input">{{ 'search.placeholder' | t }}</label>
     {% render 'icon', icon: 'search' %}

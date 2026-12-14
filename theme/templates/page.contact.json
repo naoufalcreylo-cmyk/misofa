@@ -1,8 +1,17 @@
 {
   "sections": {
-    "main": { "type": "main-page", "settings": { "narrow": true } },
-    "form": { "type": "contact-form" },
-    "showroom": { "type": "showroom", "settings": { "image": "shopify://shop_images/site-16047_2.jpg", "eyebrow": "Showroom", "heading": "Nous rendre visite" } }
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "narrow": true
+      }
+    },
+    "form": {
+      "type": "contact-form"
+    }
   },
-  "order": ["main", "form", "showroom"]
+  "order": [
+    "main",
+    "form"
+  ]
 }
