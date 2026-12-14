@@ -28,4 +28,8 @@
     <s class="price__was"><span class="visually-hidden">{{ 'product.regular_price' | t }}</span>{{ c | money }}</s>
     {%- if settings.card_show_discount or show_discount -%}<span class="price__pct">{{ 'product.discount' | t: percent: pct }}</span>{%- endif -%}
   {%- endif -%}
+  {%- if on_sale and show_savings and varies == false -%}
+    {%- assign save_money = c | minus: p | money -%}
+    <span class="price__save">{{ 'product.savings' | t: amount: save_money }}</span>
+  {%- endif -%}
 </div>

@@ -1,6 +1,6 @@
 {
   "base": "http://localhost:4400",
-  "date": "2026-12-14T23:16:51.681Z",
+  "date": "2026-12-14T23:38:48.579Z",
   "passed": 95,
   "failed": 0,
   "results": [
@@ -127,7 +127,7 @@
     {
       "name": "home: every internal link returns 200",
       "pass": true,
-      "detail": "51 links"
+      "detail": "57 links"
     },
     {
       "name": "home: every department shortcut leads to products",
@@ -142,7 +142,7 @@
     {
       "name": "home: no product repeated across sections",
       "pass": true,
-      "detail": "27 products"
+      "detail": "31 products"
     },
     {
       "name": "home: product cards span at least 8 product types",
@@ -152,17 +152,17 @@
     {
       "name": "home: early selection of about eight pieces",
       "pass": true,
-      "detail": "8 cards"
+      "detail": "12 cards"
     },
     {
       "name": "home: product selections use white product images",
       "pass": true,
-      "detail": "26/26"
+      "detail": "30/30"
     },
     {
       "name": "home: at least three product selections",
       "pass": true,
-      "detail": "4 sections"
+      "detail": "5 sections"
     },
     {
       "name": "home: no empty collection promoted",

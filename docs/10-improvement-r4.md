@@ -46,7 +46,26 @@ Found and fixed:
 | Mobile accordion, touch targets | pass |
 | Overflow 390 / 768 / 1440, CLS, axe | pass (part of qa-flows) |
 
-## 4. Known limits (unchanged from 06 / 09)
+## 4. Round 4b — hero, trust strip, promotions, richer product page
+
+Requested after review: a new homepage banner, and a product page that felt too short.
+
+| Area | Before | After |
+|---|---|---|
+| Hero | Dark, saturated orange salon photo (ORLANDO), one CTA | Bright showroom photo (salon ARNO, `site-15644_1`), two CTAs (« Découvrir la collection » / « Visiter le showroom »), caption re-linked to `salon-arno` |
+| Trust strip | — | New `service-points` section under the hero: showroom address, WhatsApp advice, TTC prices. Merchant-editable blocks (icon, title, text, link), 3 shown |
+| Promotions | Discounts only visible as −% badges, scattered | New « Les bonnes affaires » grid after the selection: 4 families (fauteuil BERKELEY, canapé WAVE, table AREA, chaise ROMA, −51 à −60 %), each with « Vous économisez X DH » (new `show_savings` option on featured-products / price snippet) |
+| Product page | Purchase panel, specs, related same-family rail only | New « Pour compléter » section (`product-complements`): cross-family pairing via merchant-editable collections (chaise → tables à manger, lit → chevets, salon → table basse, buffet → miroirs…), works without Search & Discovery. New « Voir les pièces au showroom » block in the buy panel (address, hours, link) |
+
+Files added: `theme/sections/service-points.liquid`, `theme/sections/product-complements.liquid`.
+Updated: `theme/templates/index.json`, `theme/templates/product.json`, `theme/sections/main-product.liquid`,
+`theme/sections/featured-products.liquid`, `theme/snippets/price.liquid`, `theme/snippets/product-card.liquid`,
+`theme/locales/fr.default.json` (`product.savings`), `theme/assets/misofa.css`. `dist/misofa-theme.zip` rebuilt.
+
+Checks after round 4b: `validate-theme.js` 0 errors / 0 warnings; `qa-flows.js` 95 / 95.
+Before/after: `qa/r4/compare2/` (home 1440 / 768 / 390).
+
+## 5. Known limits (unchanged from 06 / 09)
 
 - 46 active products still have no usable white cutout (interior-only photos, pieces touching the
   source frame, sources under 640 px). Cards for these keep the interior or grey studio photo —

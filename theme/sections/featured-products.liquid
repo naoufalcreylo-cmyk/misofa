@@ -85,7 +85,7 @@
         {%- if list != blank -%}
           <ul class="grid fp__grid fp__grid--{{ cols }}" role="list">
             {%- for p in list limit: s.limit -%}
-              <li>{% render 'product-card', product: p, sizes: sizes, loading: 'lazy' %}</li>
+              <li>{% render 'product-card', product: p, sizes: sizes, loading: 'lazy', show_savings: s.show_savings %}</li>
             {%- endfor -%}
           </ul>
         {%- endif -%}
@@ -115,6 +115,7 @@
     { "type": "image_picker", "id": "image", "label": "Photo d’intérieur" },
     { "type": "product", "id": "caption_product", "label": "Pièce visible sur la photo", "info": "Affiche « En photo : … » avec un lien. Seulement si la pièce est bien celle de la photo." },
     { "type": "checkbox", "id": "image_right", "label": "Photo à droite", "default": false },
+    { "type": "checkbox", "id": "show_savings", "label": "Afficher « Vous économisez … » sur les pièces en promotion", "default": false },
     { "type": "header", "content": "Liens" },
     { "type": "checkbox", "id": "show_from_price", "label": "Afficher le prix « À partir de » des collections", "default": true },
     { "type": "text", "id": "link_label", "label": "Lien sous le titre" },

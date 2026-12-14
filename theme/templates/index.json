@@ -3,21 +3,58 @@
     "hero": {
       "type": "hero-banner",
       "settings": {
-        "image": "shopify://shop_images/site-15686_2.jpg",
+        "image": "shopify://shop_images/site-15644_1.jpg",
         "image_mobile": "",
         "height": "medium",
         "position": "bottom-left",
-        "overlay": 40,
+        "overlay": 35,
         "label": "MISOFA, Casablanca",
         "heading": "L’art de vivre, signé MISOFA.",
         "text": "",
         "cta_label": "Découvrir la collection",
         "cta_link": "shopify://collections/salon",
-        "cta2_label": "",
-        "cta2_link": "",
-        "caption": "salon ORLANDO",
-        "caption_link": "shopify://products/salon-orlando"
+        "cta2_label": "Visiter le showroom",
+        "cta2_link": "shopify://pages/showroom",
+        "caption": "salon ARNO",
+        "caption_link": "shopify://products/salon-arno"
       }
+    },
+    "service": {
+      "type": "service-points",
+      "settings": {},
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "icon": "pin",
+            "title": "Showroom à Casablanca",
+            "text": "Californie — les pièces sont à voir sur place",
+            "link": "shopify://pages/showroom"
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "icon": "whatsapp",
+            "title": "Conseil sur WhatsApp",
+            "text": "Dimensions, coloris, disponibilité : réponse d’un conseiller",
+            "link": "shopify://pages/contact"
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "icon": "check",
+            "title": "Prix affichés TTC",
+            "text": "Dimensions et prix communiqués pour chaque modèle"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ]
     },
     "departments": {
       "type": "department-list",
@@ -122,6 +159,26 @@
           "chaise-cady",
           "lit-alba",
           "buffet-orga"
+        ]
+      }
+    },
+    "promos": {
+      "type": "featured-products",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "show_from_price": true,
+        "layout": "grid",
+        "eyebrow": "Prix en baisse",
+        "heading": "Les bonnes affaires",
+        "text": "Parmi les plus fortes remises en cours, quatre pièces de quatre familles.",
+        "limit": 4,
+        "show_savings": true,
+        "products": [
+          "fauteuil-berkeley",
+          "canape-wave",
+          "table-a-manger-area",
+          "chaise-roma"
         ]
       }
     },
@@ -438,8 +495,10 @@
   },
   "order": [
     "hero",
+    "service",
     "departments",
     "selection",
+    "promos",
     "salon",
     "room",
     "chambre",
