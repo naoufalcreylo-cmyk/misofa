@@ -1,6 +1,6 @@
 {
-  "base": "http://127.0.0.1:4200",
-  "date": "2026-12-14T21:11:19.959Z",
+  "base": "http://localhost:4400",
+  "date": "2026-12-14T23:16:51.681Z",
   "passed": 95,
   "failed": 0,
   "results": [
@@ -102,7 +102,7 @@
     {
       "name": "search: results page",
       "pass": true,
-      "detail": "http://127.0.0.1:4200/search?q=zenith&options%5Bprefix%5D=last"
+      "detail": "http://localhost:4400/search?q=zenith&options%5Bprefix%5D=last"
     },
     {
       "name": "search: empty state",
@@ -247,7 +247,7 @@
     {
       "name": "advice: WhatsApp message has name, configuration and URL",
       "pass": true,
-      "detail": "https://wa.me/212622022320?text=Bonjour MISOFA, je souhaite un conseil sur : Table à manger ZENITH (130 CM) — http://127.0.0.1:4200/products/table-a-manger-zeni"
+      "detail": "https://wa.me/212622022320?text=Bonjour MISOFA, je souhaite un conseil sur : Table à manger ZENITH (130 CM) — http://localhost:4400/products/table-a-manger-zeni"
     },
     {
       "name": "variant: gallery shows variant image",
@@ -327,7 +327,7 @@
     {
       "name": "no-JS: native form adds to cart",
       "pass": true,
-      "detail": "http://127.0.0.1:4200/cart"
+      "detail": "http://localhost:4400/cart"
     },
     {
       "name": "sold out: button disabled with label",

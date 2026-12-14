@@ -80,7 +80,10 @@
             <div class="buy__header" {{ block.shopify_attributes }}>
               {%- if product.type != blank -%}<p class="eyebrow">{{ product.type }}</p>{%- endif -%}
               <h1 class="buy__title">{{ model }}</h1>
-              {%- if dims_now != blank -%}<p class="buy__dims"><span class="visually-hidden">{{ 'product.dimensions' | t }} : </span><span data-dims>{% render 'dims', value: dims_now %}</span></p>{%- endif -%}
+              {%- if dims_now != blank -%}
+                {%- assign dim_groups_now = dims_now | split: ' cm ' -%}
+                <p class="buy__dims"><span class="visually-hidden">{{ 'product.dimensions' | t }} : </span><span data-dims>{%- if dim_option_index == nil and dim_groups_now.size > 1 -%}{{ 'product.dimension_options' | t: count: dim_groups_now.size }}{%- else -%}{% render 'dims', value: dims_now %}{%- endif -%}</span></p>
+              {%- endif -%}
             </div>
           {%- when 'price' -%}
             <div class="buy__price" {{ block.shopify_attributes }} data-price-wrap>
@@ -164,7 +167,7 @@
               <h2 class="specs__title">{{ 'product.details' | t }}</h2>
               <dl>
                 {%- if dims_value != blank -%}
-                  <div class="specs__row"><dt>{{ 'product.dimensions' | t }}</dt><dd><span data-dims>{% render 'dims', value: dims_value %}</span><span class="specs__note">{{ 'product.dimensions_note' | t }}</span></dd></div>
+                  <div class="specs__row"><dt>{{ 'product.dimensions' | t }}</dt><dd><span data-dims>{%- assign dim_groups_spec = dims_value | split: ' cm ' -%}{%- if dim_option_index == nil and dim_groups_spec.size > 1 -%}{%- for g in dim_groups_spec -%}{% render 'dims', value: g %}{% unless forloop.last %}<br>{% endunless %}{%- endfor -%}{%- else -%}{% render 'dims', value: dims_value %}{%- endif -%}</span><span class="specs__note">{{ 'product.dimensions_note' | t }}</span></dd></div>
                 {%- endif -%}
                 {%- if mf.modele.value != blank -%}<div class="specs__row"><dt>{{ 'product.model' | t }}</dt><dd>{{ mf.modele.value }}</dd></div>{%- endif -%}
                 {%- if product.type != blank -%}<div class="specs__row"><dt>{{ 'product.family' | t }}</dt><dd>{{ product.type }}</dd></div>{%- endif -%}

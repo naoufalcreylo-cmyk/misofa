@@ -138,7 +138,19 @@ function route(url) {
   return null;
 }
 const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-function searchProducts(q) { const t = norm(q).trim(); if (!t) return []; return Object.values(D.productByHandle).filter(p => t.split(/\s+/).every(w => norm([p.title, p.type, p.tags.join(' '), p.description].join(' ')).includes(w))); }
+function searchProducts(q) { const t = norm(q).trim(); if (!t) return [];
+  // Ranked like a storefront search: the product family (type) weighs most, then the model name,
+  // then tags, then the description. A salon tagged « table basse » no longer outranks an actual table.
+  const words = t.split(/\s+/); const scored = [];
+  for (const p of Object.values(D.productByHandle)) {
+    const type = norm(p.type), title = norm(p.title), tags = norm(p.tags.join(' ')), desc = norm(p.description || '');
+    if (!words.every(w => `${type} ${title} ${tags} ${desc}`.includes(w))) continue;
+    let s = 0; for (const w of words) {
+      if (type.split(/[^a-z0-9]+/).includes(w)) s += 10; else if (type.includes(w)) s += 6;
+      if (title.split(/[^a-z0-9]+/).includes(w)) s += 5; else if (title.includes(w)) s += 3;
+      if (tags.includes(w)) s += 2; if (desc.includes(w)) s += 1; }
+    scored.push([s, p]); }
+  return scored.sort((a, b) => b[0] - a[0] || a[1].title.localeCompare(b[1].title, 'fr')).map(x => x[1]); }
 function searchObj(url) { const q = url.searchParams.get('q') || ''; const res = searchProducts(q).map(p => Object.assign(Object.create(p), { object_type: 'product' }));
   const s = { performed: !!q, terms: q, results_count: res.length, types: ['product'], filters: [], sort_by: url.searchParams.get('sort_by') || 'relevance', default_sort_by: 'relevance',
     sort_options: [{ value: 'relevance', name: 'Pertinence' }, { value: 'price-ascending', name: 'Prix : faible à élevé' }, { value: 'price-descending', name: 'Prix : élevé à faible' }] };

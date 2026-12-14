@@ -98,6 +98,7 @@ main > .shopify-section:last-child > .section{padding-bottom:var(--section)}
 .announce{background:var(--c-surface);color:var(--c-fg);font-size:.8125rem;border-bottom:1px solid var(--c-line)}
 .announce__inner{display:flex;justify-content:center;align-items:center;gap:12px;min-height:32px;text-align:center;padding-block:6px}
 .announce a{text-decoration:underline;text-underline-offset:3px}
+.announce__short{display:none}
 
 /* ---------- Header (two rows on desktop) ---------- */
 .section-header{position:sticky;top:0;z-index:40}
@@ -780,7 +781,7 @@ html.has-dialog{overflow:hidden}
 .account__card{padding:24px;border:1px solid var(--c-line)}
 
 /* ---------- Small-screen refinements ---------- */
-@media (max-width:749px){.announce{font-size:.75rem}.announce__inner{min-height:28px;padding-block:5px;line-height:1.35}}
+@media (max-width:749px){.announce{font-size:.75rem}.announce__inner{min-height:28px;padding-block:5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.announce__short{display:inline}.announce--has-short .announce__full{display:none}}
 
 /* ---------- Policies (Shopify renders these pages with its own markup) ---------- */
 .shopify-policy__container{max-width:calc(760px + 2 * var(--gutter))!important;padding:clamp(28px,4vw,56px) var(--gutter) var(--section)!important;margin-inline:auto}

@@ -12,3 +12,6 @@ qa/nook/
 qa/compare-*.png
 qa/before-r3/
 qa/after-r3/
+
+qa/r4/before/
+qa/r4/after/
