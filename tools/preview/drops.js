@@ -151,7 +151,8 @@ function resolve(type, v, ctx) {
 function imageFromSetting(v) {
   const name = String(v).replace('shopify://shop_images/', '');
   const local = path.join(ROOT, 'media', name);
-  if (fs.existsSync(local)) return new Img('/media/' + name, { width: 1254, height: 1254, alt: '' });
+  // On Vercel, media/ is served as static files and is not bundled into the function.
+  if (process.env.VERCEL || fs.existsSync(local)) return new Img('/media/' + name, { width: 1254, height: 1254, alt: '' });
   return new Img(FILES_CDN + name, { width: 1254, height: 1254 });
 }
 const UNPUB = () => false;

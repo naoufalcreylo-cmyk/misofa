@@ -1,1 +1,16 @@
-{"name":"misofa-theme-workspace","private":true,"type":"commonjs","devDependencies":{"axe-core":"^4.14.1","liquidjs":"^10.31.0","playwright-core":"^1.66.0","sharp":"^0.35.6"}}
+{
+  "name": "misofa-theme-workspace",
+  "private": true,
+  "type": "commonjs",
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "liquidjs": "^10.31.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
