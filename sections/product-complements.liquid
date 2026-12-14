@@ -1,0 +1,70 @@
+{%- comment -%}
+  Cross-selling on the product page: pieces from the department that pairs with the current one
+  (a chair page suggests dining tables, a bed suggests bedside tables…). Pairings are
+  merchant-editable collections, so it works without Search & Discovery. Hidden when the
+  product's family has no pairing configured or the paired collection is empty.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign col = nil
+  case product.type
+    when 'Chaise'
+      assign col = s.col_tables
+    when 'Table à manger'
+      assign col = s.col_chaises
+    when 'Lit'
+      assign col = s.col_chevets
+    when "Salon d'angle", 'Salon en U', 'Canapé', 'Fauteuil', 'Pouf'
+      assign col = s.col_tables_basses
+    when 'Table basse', "Table d'appoint"
+      assign col = s.col_salons
+    when 'Buffet', 'Console', 'Meuble TV', 'Bibliothèque', 'Armoire'
+      assign col = s.col_miroirs
+  endcase
+-%}
+{%- if col != blank and col.products_count > 0 -%}
+<section class="section fp" aria-labelledby="comp-{{ section.id }}">
+  <div class="wrap">
+    <div class="fp__layout">
+      <div class="fp__head">
+        <div class="fp__titles">
+          {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+          <h2 class="h2" id="comp-{{ section.id }}">{{ s.heading }}</h2>
+          {%- if s.text != blank -%}<p class="fp__text">{{ s.text }}</p>{%- endif -%}
+        </div>
+        {%- if s.link_label != blank -%}
+          <a class="link-arrow fp__all" href="{{ col.url }}">{{ s.link_label }} {% render 'icon', icon: 'arrow' %}</a>
+        {%- endif -%}
+      </div>
+      <ul class="grid fp__grid fp__grid--4" role="list">
+        {%- assign shown = 0 -%}
+        {%- for p in col.products -%}
+          {%- if p.id == product.id -%}{%- continue -%}{%- endif -%}
+          <li>{% render 'product-card', product: p, sizes: '(min-width: 1400px) 330px, (min-width: 1024px) 23vw, (min-width: 750px) 45vw, 46vw', loading: 'lazy' %}</li>
+          {%- assign shown = shown | plus: 1 -%}
+          {%- if shown >= s.limit -%}{%- break -%}{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Pour compléter",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Composer la pièce" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Pour compléter" },
+    { "type": "text", "id": "text", "label": "Phrase courte", "default": "Chaque pièce est vendue séparément, à son propre prix." },
+    { "type": "range", "id": "limit", "label": "Nombre de pièces", "min": 2, "max": 8, "step": 1, "default": 4 },
+    { "type": "text", "id": "link_label", "label": "Libellé du lien vers la collection", "default": "Voir la collection" },
+    { "type": "header", "content": "Associations par famille" },
+    { "type": "collection", "id": "col_tables", "label": "Sur une fiche chaise → montrer" },
+    { "type": "collection", "id": "col_chaises", "label": "Sur une fiche table à manger → montrer" },
+    { "type": "collection", "id": "col_chevets", "label": "Sur une fiche lit → montrer" },
+    { "type": "collection", "id": "col_tables_basses", "label": "Sur une fiche salon, canapé ou fauteuil → montrer" },
+    { "type": "collection", "id": "col_salons", "label": "Sur une fiche table basse ou d’appoint → montrer" },
+    { "type": "collection", "id": "col_miroirs", "label": "Sur une fiche buffet, console ou meuble TV → montrer" }
+  ]
+}
+{% endschema %}

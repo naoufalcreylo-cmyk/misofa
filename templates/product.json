@@ -5,11 +5,23 @@
       "blocks": {
         "header": { "type": "header" }, "price": { "type": "price" }, "picker": { "type": "variant_picker" },
         "buy": { "type": "buy_buttons", "settings": { "show_quantity": true } }, "advice": { "type": "advice" },
+        "showroom": { "type": "showroom", "settings": { "link": "shopify://pages/showroom" } },
         "specs": { "type": "specs" }, "description": { "type": "description" }, "care": { "type": "care" }, "delivery": { "type": "delivery" }
       },
-      "block_order": ["header", "price", "picker", "buy", "advice", "specs", "description", "care", "delivery"]
+      "block_order": ["header", "price", "picker", "buy", "advice", "showroom", "specs", "description", "care", "delivery"]
     },
-    "recos": { "type": "product-recommendations", "settings": { "heading_complementary": "Pour compléter", "heading_related": "Dans la même famille", "limit": 8 } }
+    "complements": {
+      "type": "product-complements",
+      "settings": {
+        "col_tables": "tables-a-manger",
+        "col_chaises": "chaises",
+        "col_chevets": "tables-de-chevet",
+        "col_tables_basses": "tables-basses",
+        "col_salons": "salon",
+        "col_miroirs": "miroirs"
+      }
+    },
+    "recos": { "type": "product-recommendations", "settings": { "heading_complementary": "Pour aller avec", "heading_related": "Dans la même famille", "limit": 8 } }
   },
-  "order": ["main", "recos"]
+  "order": ["main", "complements", "recos"]
 }

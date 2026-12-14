@@ -92,6 +92,7 @@
     "sale_price": "Prix de vente",
     "regular_price": "Prix initial",
     "discount": "−{{ percent }} %",
+    "savings": "Vous économisez {{ amount }}",
     "add_to_cart": "Ajouter au panier",
     "adding": "Ajout…",
     "added": "Ajouté au panier",
