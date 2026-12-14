@@ -34,7 +34,7 @@
     {% render 'breadcrumbs' %}
     <div class="coll__intro{% if s.show_image and collection.image %} coll__intro--image{% endif %}">
       <div>
-        <h1 class="display coll__title">{{ collection.title }}</h1>
+        <h1 class="page-title coll__title">{{ collection.title }}</h1>
         {%- if s.show_description and collection.description != blank -%}<div class="coll__desc rte">{{ collection.description }}</div>{%- endif -%}
       </div>
       {%- if s.show_image and collection.image -%}
@@ -42,12 +42,12 @@
       {%- endif -%}
     </div>
     {%- if s.show_chips and chips.size > 0 -%}
-      <nav class="chips-nav" aria-label="{{ 'collection.subcollections' | t }}">
-        <ul class="chips" role="list">
-          <li><a class="chip{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}>{{ 'collection.all_in' | t: title: chips_parent.title }}</a></li>
+      <nav class="subnav" aria-label="{{ 'collection.subcollections' | t }}">
+        <ul class="subnav__list" role="list">
+          <li><a class="subnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}>{{ 'collection.all' | t }}</a></li>
           {%- for c in chips -%}
             {%- if c.type == 'collection_link' and c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-            <li><a class="chip{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>
+            <li><a class="subnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>
           {%- endfor -%}
         </ul>
       </nav>

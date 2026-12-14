@@ -15,7 +15,7 @@
         <li class="dept__item" {{ block.shopify_attributes }}>
           <a class="dept__link" href="{{ c.url }}">
             <span class="dept__media">
-              {%- if img -%}{{ img | image_url: width: 480 | image_tag: widths: '180, 240, 360, 480', sizes: '(min-width: 1024px) 160px, 30vw', loading: 'lazy', alt: '', class: 'dept__img' }}{%- endif -%}
+              {%- if img -%}{{ img | image_url: width: 600 | image_tag: widths: '240, 360, 480, 600', sizes: '(min-width: 1100px) 210px, (min-width: 750px) 30vw, 46vw', loading: 'lazy', alt: '', class: 'dept__img' }}{%- endif -%}
             </span>
             <span class="dept__label">{{ block.settings.label | default: c.title }}</span>
           </a>

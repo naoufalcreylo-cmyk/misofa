@@ -14,7 +14,6 @@
       "settings": {
         "menu": "main-menu",
         "menu_secondary": "menu-secondaire",
-        "mega_images": true,
         "search_suggestions": [
           "salons-d-angle",
           "tables-basses",
@@ -22,8 +21,7 @@
           "chaises",
           "buffets",
           "consoles"
-        ],
-        "mega_tiles": "salon"
+        ]
       }
     }
   },

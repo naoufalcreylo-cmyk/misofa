@@ -4,12 +4,20 @@
     <div>
       <h2 class="h2" id="contact-{{ section.id }}">{{ s.heading }}</h2>
       {%- if s.text != blank -%}<div class="rte">{{ s.text }}</div>{%- endif -%}
-      <ul class="paths__links" role="list">
-        {%- capture wa %}{% render 'whatsapp-url', message: settings.whatsapp_intro %}{% endcapture -%}
-        {%- if wa != blank -%}<li><a href="{{ wa | strip }}" target="_blank" rel="noopener">{% render 'icon', icon: 'whatsapp' %}{{ 'general.whatsapp' | t }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
-        {%- if settings.phone != blank -%}<li><a href="tel:{{ settings.phone | remove: ' ' }}">{% render 'icon', icon: 'phone' %}{{ settings.phone }}</a></li>{%- endif -%}
-        {%- if settings.email != blank -%}<li><a href="mailto:{{ settings.email }}">{% render 'icon', icon: 'mail' %}{{ settings.email }}</a></li>{%- endif -%}
+      {%- capture wa %}{% render 'whatsapp-url', message: settings.whatsapp_intro %}{% endcapture -%}
+      <ul class="contact__channels" role="list">
+        {%- if wa != blank -%}<li><a href="{{ wa | strip }}" target="_blank" rel="noopener">{% render 'icon', icon: 'whatsapp' %}<span><strong>{{ 'general.whatsapp' | t }}</strong><span class="muted">{{ 'contact.whatsapp_hint' | t }}</span></span><span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
+        {%- if settings.phone != blank -%}<li><a href="tel:{{ settings.phone | remove: ' ' }}">{% render 'icon', icon: 'phone' %}<span><strong>{{ 'general.phone' | t }}</strong><span class="muted">{{ settings.phone }}</span></span></a></li>{%- endif -%}
+        {%- if settings.email != blank -%}<li><a href="mailto:{{ settings.email }}">{% render 'icon', icon: 'mail' %}<span><strong>{{ 'general.email' | t }}</strong><span class="muted">{{ settings.email }}</span></span></a></li>{%- endif -%}
       </ul>
+      {%- if s.show_showroom and settings.address != blank -%}
+        <div class="contact__visit">
+          <h3 class="showroom__label">{{ 'showroom.address' | t }}</h3>
+          <address>{{ settings.address | newline_to_br }}</address>
+          {%- if settings.hours != blank -%}<p class="muted">{{ settings.hours | newline_to_br }}</p>{%- endif -%}
+          {%- if settings.maps_url != blank -%}<a class="link-arrow" href="{{ settings.maps_url }}" target="_blank" rel="noopener">{{ 'general.itinerary' | t }} {% render 'icon', icon: 'arrow' %}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
+        </div>
+      {%- endif -%}
     </div>
     {%- form 'contact', id: 'contact_form', class: 'form' -%}
       {%- if form.posted_successfully? -%}<p class="form-success" role="status">{{ 'contact.success' | t }}</p>{%- endif -%}
@@ -27,7 +35,8 @@
   "name": "Formulaire de contact",
   "settings": [
     { "type": "text", "id": "heading", "label": "Titre", "default": "Écrire à MISOFA" },
-    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Pour une question sur une pièce, une dimension ou une commande.</p>" }
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Pour une question sur une pièce, une dimension ou une commande.</p>" },
+    { "type": "checkbox", "id": "show_showroom", "label": "Afficher l’adresse et les horaires du showroom", "default": true }
   ],
   "presets": [ { "name": "Formulaire de contact" } ]
 }

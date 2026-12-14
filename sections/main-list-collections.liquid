@@ -1,7 +1,7 @@
 {%- comment -%} All collections, grouped by universe following the main menu (never lists empty collections). {%- endcomment -%}
 {%- assign menu = linklists['main-menu'] -%}
 <div class="wrap list-cols">
-  <h1 class="display">{{ section.settings.heading }}</h1>
+  <h1 class="page-title">{{ section.settings.heading }}</h1>
   {%- for l in menu.links -%}
     {%- if l.type == 'collection_link' and l.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
     <section class="list-cols__group" aria-labelledby="lc-{{ forloop.index }}">

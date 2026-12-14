@@ -30,7 +30,7 @@
           "settings": {
             "collection": "salon",
             "label": "Salons",
-            "image": "shopify://shop_images/misofa-image3.jpg"
+            "image": "shopify://shop_images/dept-misofa-image3.jpg"
           }
         },
         "d2": {
@@ -38,7 +38,7 @@
           "settings": {
             "collection": "fauteuils",
             "label": "Fauteuils",
-            "image": "shopify://shop_images/site-17875_0.jpg"
+            "image": "shopify://shop_images/dept-site-17875_0.jpg"
           }
         },
         "d3": {
@@ -46,7 +46,7 @@
           "settings": {
             "collection": "tables-a-manger",
             "label": "Tables à manger",
-            "image": "shopify://shop_images/misofa-image64.jpg"
+            "image": "shopify://shop_images/dept-misofa-image64.jpg"
           }
         },
         "d4": {
@@ -54,7 +54,7 @@
           "settings": {
             "collection": "chaises",
             "label": "Chaises",
-            "image": "shopify://shop_images/misofa-image24.jpg"
+            "image": "shopify://shop_images/dept-misofa-image24.jpg"
           }
         },
         "d5": {
@@ -62,7 +62,7 @@
           "settings": {
             "collection": "lits",
             "label": "Lits",
-            "image": "shopify://shop_images/site-16195_0.jpg"
+            "image": "shopify://shop_images/dept-site-16195_0.jpg"
           }
         },
         "d6": {
@@ -70,7 +70,7 @@
           "settings": {
             "collection": "rangements",
             "label": "Rangements",
-            "image": "shopify://shop_images/misofa-image107.jpg"
+            "image": "shopify://shop_images/dept-misofa-image107.jpg"
           }
         }
       },
@@ -83,48 +83,46 @@
         "d6"
       ]
     },
-    "collage": {
-      "type": "editorial-collage",
+    "configurations": {
+      "type": "configuration-guide",
       "settings": {
-        "heading": "",
-        "layout": "left"
+        "eyebrow": "Salon",
+        "heading": "Angle, U ou canapé ?",
+        "text": "<p>Trois façons d’organiser le séjour. Chaque modèle est présenté avec ses dimensions et son prix.</p>"
       },
       "blocks": {
-        "c1": {
-          "type": "item",
+        "k1": {
+          "type": "configuration",
           "settings": {
-            "image": "shopify://shop_images/site-15652_1.jpg",
-            "heading": "Salons d’angle",
-            "link_label": "Voir les salons d’angle",
             "collection": "salons-d-angle",
-            "link": ""
+            "label": "Salons d’angle",
+            "image": "shopify://shop_images/site-15652_1.jpg",
+            "text": "Deux côtés en L, pour s’adosser à deux murs ou délimiter le coin salon d’une grande pièce."
           }
         },
-        "c2": {
-          "type": "item",
+        "k2": {
+          "type": "configuration",
           "settings": {
-            "image": "shopify://shop_images/site-15517_1.jpg",
-            "heading": "Tables à manger",
-            "link_label": "Voir les tables",
-            "collection": "tables-a-manger",
-            "link": ""
+            "collection": "salons-en-u",
+            "label": "Salons en U",
+            "image": "shopify://shop_images/site-17814_2.jpg",
+            "text": "Trois côtés autour d’une table basse, pour recevoir nombreux dans un séjour spacieux."
           }
         },
-        "c3": {
-          "type": "item",
+        "k3": {
+          "type": "configuration",
           "settings": {
-            "image": "shopify://shop_images/site-16047_3.jpg",
-            "heading": "Canapés",
-            "link_label": "Voir les canapés",
             "collection": "canapes",
-            "link": ""
+            "label": "Canapés",
+            "image": "shopify://shop_images/site-16047_3.jpg",
+            "text": "Une assise droite, facile à placer face à la télévision ou dos à un espace ouvert."
           }
         }
       },
       "block_order": [
-        "c1",
-        "c2",
-        "c3"
+        "k1",
+        "k2",
+        "k3"
       ]
     },
     "selection": {
@@ -133,64 +131,34 @@
         "t1": {
           "type": "tab",
           "settings": {
-            "label": "Salons d’angle",
-            "collection": "salons-d-angle"
+            "label": "Tables basses",
+            "collection": "tables-basses"
           }
         },
         "t2": {
           "type": "tab",
           "settings": {
-            "label": "Tables basses",
-            "collection": "tables-basses"
+            "label": "Tables d’appoint",
+            "collection": "tables-d-appoint"
           }
         },
         "t3": {
           "type": "tab",
           "settings": {
-            "label": "Tables à manger",
-            "collection": "tables-a-manger"
-          }
-        },
-        "t4": {
-          "type": "tab",
-          "settings": {
-            "label": "Chaises",
-            "collection": "chaises"
+            "label": "Meubles TV",
+            "collection": "meubles-tv"
           }
         }
       },
       "block_order": [
         "t1",
         "t2",
-        "t3",
-        "t4"
+        "t3"
       ],
       "settings": {
-        "eyebrow": "",
-        "heading": "La sélection MISOFA",
-        "limit": 10
-      }
-    },
-    "spotlight": {
-      "type": "editorial-spotlight",
-      "blocks": {
-        "p1": {
-          "type": "product",
-          "settings": {
-            "product": "fauteuil-berkeley"
-          }
-        }
-      },
-      "block_order": [
-        "p1"
-      ],
-      "settings": {
-        "image_main": "shopify://shop_images/site-16117_2.jpg",
-        "image_detail": "shopify://shop_images/site-16117_0.jpg",
-        "eyebrow": "Pièce en vue",
-        "heading": "Fauteuil BERKELEY",
-        "text": "<p>Un volume rond, presque sculpté, et un motif graphique qui court sur toute l’assise. Une pièce qui se suffit à elle-même, près d’une fenêtre ou face au salon.</p>",
-        "layout": "image-left"
+        "eyebrow": "Salon",
+        "heading": "Autour du canapé",
+        "limit": 8
       }
     },
     "room": {
@@ -240,12 +208,68 @@
       ],
       "settings": {
         "eyebrow": "Salle à manger",
-        "heading": "Composer un intérieur",
+        "heading": "Une salle à manger, pièce par pièce",
         "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom.</p>",
         "image": "shopify://shop_images/site-15591_3.jpg",
         "label_scene": "Sur la photo",
-        "label_extras": "Pour compléter"
+        "label_extras": "Pour compléter",
+        "show_note": true
       }
+    },
+    "guide": {
+      "type": "buying-guide",
+      "settings": {
+        "eyebrow": "Bien choisir",
+        "heading": "Avant de commander",
+        "text": "<p>Quelques vérifications simples évitent les mauvaises surprises le jour de la livraison.</p>",
+        "help_title": "Avec MISOFA",
+        "help_text": "Une mesure à confirmer, une question sur un modèle : écrivez-nous ou appelez le showroom.",
+        "whatsapp_topic": "une question avant de commander."
+      },
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "Le meuble tient-il dans la pièce ?",
+            "answer": "<p>Mesurez la longueur et la profondeur disponibles, puis comparez-les aux dimensions indiquées sur la fiche (en centimètres). Marquez l’emprise au sol avec du ruban adhésif pour juger du volume et des passages autour.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Angle à gauche ou à droite : comment le lire ?",
+            "answer": "<p>Placez-vous face au salon, comme pour vous y asseoir : le côté du retour indique l’orientation. Tenez compte des fenêtres, des portes et de la télévision, puis vérifiez avec nous l’orientation disponible pour le modèle choisi.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "L’accès jusqu’à la pièce est-il suffisant ?",
+            "answer": "<p>Mesurez la largeur et la hauteur des portes, des couloirs, de l’escalier et de l’ascenseur. Pour une grande pièce (salon d’angle, salon en U, buffet), comparez ces mesures à la plus petite dimension du meuble et signalez tout passage étroit avant de commander.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Salon d’angle, en U ou canapé ?",
+            "answer": "<p>Le canapé droit convient aux pièces étroites ou ouvertes ; le salon d’angle occupe un coin et offre plus de places ; le salon en U entoure une table basse et demande une grande pièce. Comparez la longueur de chaque côté à celle de vos murs.</p>"
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Quelle taille de table à manger choisir ?",
+            "answer": "<p>Repère courant : environ 60 cm de largeur par convive, et un passage d’environ 80 cm autour de la table pour reculer les chaises. Les dimensions de chaque table figurent sur sa fiche.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+      ]
     },
     "showroom": {
       "type": "showroom",
@@ -253,17 +277,17 @@
         "image": "shopify://shop_images/site-16047_2.jpg",
         "eyebrow": "Showroom",
         "heading": "Voir les pièces avant de choisir.",
-        "text": "<p>Salons, tables et rangements sont exposés au showroom MISOFA de Californie.</p>"
+        "text": "<p>Salons, tables et rangements sont exposés au showroom MISOFA de Californie, à Casablanca.</p>"
       }
     }
   },
   "order": [
     "hero",
     "departments",
-    "collage",
+    "configurations",
     "selection",
-    "spotlight",
     "room",
+    "guide",
     "showroom"
   ]
 }

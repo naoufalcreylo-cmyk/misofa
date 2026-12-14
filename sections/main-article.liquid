@@ -1,6 +1,6 @@
 <article class="wrap page page--narrow">
   <p class="eyebrow">{{ article.published_at | time_tag: format: 'date' }}</p>
-  <h1 class="display">{{ article.title }}</h1>
+  <h1 class="page-title">{{ article.title }}</h1>
   {%- if article.image -%}<figure class="media-canvas page__figure">{%- render 'media', image: article.image, sizes: '(min-width: 1024px) 720px, 100vw', priority: true -%}</figure>{%- endif -%}
   <div class="rte page__body">{{ article.content }}</div>
   <a class="link-arrow" href="{{ blog.url }}">{% render 'icon', icon: 'arrow-left' %} {{ 'blogs.back' | t }}</a>

@@ -1,6 +1,6 @@
 <div class="wrap page account">
   <a class="link-arrow" href="{{ routes.account_url }}">{% render 'icon', icon: 'arrow-left' %} {{ 'customer.back_account' | t }}</a>
-  <h1 class="display">{{ 'customer.order' | t }} {{ order.name }}</h1>
+  <h1 class="page-title">{{ 'customer.order' | t }} {{ order.name }}</h1>
   <p class="muted">{{ order.created_at | time_tag: format: 'date_at_time' }}</p>
   {%- if order.cancelled -%}<p class="form-error">{{ order.cancelled_at | time_tag: format: 'date_at_time' }} · {{ order.cancel_reason_label }}</p>{%- endif -%}
   <div class="account__table-wrap"><table class="account__table">

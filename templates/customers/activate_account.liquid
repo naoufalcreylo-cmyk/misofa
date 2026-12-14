@@ -1,5 +1,5 @@
 <div class="wrap page page--narrow account">
-  <h1 class="display">{{ 'customer.activate' | t }}</h1>
+  <h1 class="page-title">{{ 'customer.activate' | t }}</h1>
   {%- form 'activate_customer_password', class: 'form' -%}
     {{ form.errors | default_errors }}
     <label class="field"><span>{{ 'customer.password' | t }}</span><input type="password" name="customer[password]" autocomplete="new-password" required></label>

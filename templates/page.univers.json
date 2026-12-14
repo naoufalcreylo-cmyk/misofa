@@ -3,14 +3,49 @@
     "story": {
       "type": "brand-story",
       "blocks": {
-        "f1": { "type": "fact", "settings": { "label": "Showroom", "value": "Californie, Casablanca" } },
-        "f2": { "type": "fact", "settings": { "label": "Univers", "value": "Salon, salle à manger, chambre, rangements, décoration" } }
+        "f1": {
+          "type": "fact",
+          "settings": {
+            "label": "Showroom",
+            "value": "Californie, Casablanca"
+          }
+        },
+        "f2": {
+          "type": "fact",
+          "settings": {
+            "label": "Univers",
+            "value": "Salon, salle à manger, chambre, rangements, décoration"
+          }
+        }
       },
-      "block_order": ["f1", "f2"],
-      "settings": { "eyebrow": "L’univers MISOFA", "heading": "Une maison de mobilier contemporain à Casablanca.", "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.", "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom.</p>", "image": "shopify://shop_images/site-15508_1.jpg" }
+      "block_order": [
+        "f1",
+        "f2"
+      ],
+      "settings": {
+        "eyebrow": "L’univers MISOFA",
+        "heading": "Une maison de mobilier contemporain à Casablanca.",
+        "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.",
+        "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom.</p>",
+        "image": "shopify://shop_images/site-15508_1.jpg"
+      }
     },
-    "main": { "type": "main-page", "settings": { "narrow": true } },
-    "showroom": { "type": "showroom", "settings": { "image": "shopify://shop_images/site-16047_2.jpg" } }
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "narrow": true
+      }
+    },
+    "showroom": {
+      "type": "showroom",
+      "settings": {
+        "image": "shopify://shop_images/site-16047_2.jpg"
+      }
+    }
   },
-  "order": ["story", "main", "showroom"]
+  "order": [
+    "main",
+    "story",
+    "showroom"
+  ]
 }
