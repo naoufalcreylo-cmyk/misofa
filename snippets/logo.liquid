@@ -1,0 +1,7 @@
+{%- comment -%} The MISOFA mark. Uses the uploaded logo if any, else the supplied dark derivative (geometry unchanged). {%- endcomment -%}
+{%- if settings.logo != blank -%}
+  {%- assign logo_alt = settings.logo.alt | default: shop.name -%}
+  {{ settings.logo | image_url: width: 600 | image_tag: widths: '160, 240, 320, 480, 600', sizes: '(min-width: 1024px) var(--logo-w), var(--logo-w-m)', class: 'logo__img', alt: logo_alt, loading: 'eager' }}
+{%- else -%}
+  <img class="logo__img" src="{{ 'misofa-logo-dark.png' | asset_url }}" width="600" height="303" alt="{{ shop.name | escape }}" loading="eager">
+{%- endif -%}

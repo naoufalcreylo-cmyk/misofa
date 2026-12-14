@@ -1,0 +1,241 @@
+{%- comment -%}
+  Product page for furniture. Information rows come from product data only (variant option "Dimensions", metafields misofa.*);
+  an empty row is never shown. Add to cart = native Shopify /cart/add (works without JS). Advice via WhatsApp is secondary.
+{%- endcomment -%}
+{%- liquid
+  assign current = product.selected_or_first_available_variant
+  assign model = product.metafields.misofa.modele.value | default: product.title
+  assign mf = product.metafields.misofa
+  assign media_count = product.media.size
+  assign featured = current.featured_media | default: product.featured_media
+  assign dim_option_index = nil
+  for o in product.options
+    if o == 'Dimensions'
+      assign dim_option_index = forloop.index0
+    endif
+  endfor
+  capture wa_message
+    echo settings.whatsapp_intro | append: ' ' | append: product.title
+    unless product.has_only_default_variant
+      echo ' (' | append: current.title | append: ')'
+    endunless
+    echo ' — ' | append: request.origin | append: product.url
+  endcapture
+-%}
+<div class="pdp" data-product data-section="{{ section.id }}" data-url="{{ product.url }}">
+  <div class="wrap">
+    {% render 'breadcrumbs' %}
+  </div>
+  <div class="wrap pdp__grid">
+    {%- comment -%} Gallery {%- endcomment -%}
+    <section class="gallery" aria-label="{{ 'product.gallery' | t }}" data-gallery>
+      <div class="gallery__viewport">
+        <ul class="gallery__track" role="list" data-gallery-track>
+          {%- for m in product.media -%}
+            <li class="gallery__slide media-canvas" data-media-id="{{ m.id }}" id="media-{{ section.id }}-{{ m.id }}"{% if m.id == featured.id %} data-current{% endif %}>
+              {%- if forloop.first -%}
+                {%- render 'media', image: m.preview_image, sizes: '(min-width: 1024px) 58vw, 100vw', class: 'gallery__img', priority: true, alt: m.alt -%}
+              {%- else -%}
+                {%- render 'media', image: m.preview_image, sizes: '(min-width: 1024px) 58vw, 100vw', class: 'gallery__img', alt: m.alt -%}
+              {%- endif -%}
+              <button class="gallery__zoom" type="button" data-zoom="{{ forloop.index0 }}">{% render 'icon', icon: 'zoom' %}<span class="visually-hidden">{{ 'product.zoom' | t }}</span></button>
+            </li>
+          {%- else -%}
+            <li class="gallery__slide media-canvas">{{ 'product-1' | placeholder_svg_tag: 'placeholder' }}</li>
+          {%- endfor -%}
+        </ul>
+        {%- if media_count > 1 -%}
+          <p class="gallery__counter" aria-hidden="true"><span data-gallery-index>1</span> / {{ media_count }}</p>
+          <button class="round-btn gallery__prev" type="button" data-gallery-prev aria-label="{{ 'general.previous' | t }}">{% render 'icon', icon: 'arrow-left' %}</button>
+          <button class="round-btn gallery__next" type="button" data-gallery-next aria-label="{{ 'general.next' | t }}">{% render 'icon', icon: 'arrow' %}</button>
+        {%- endif -%}
+      </div>
+      {%- if media_count > 1 -%}
+        <ul class="thumbs" role="list">
+          {%- for m in product.media -%}
+            <li><button class="thumbs__btn media-canvas" type="button" data-thumb="{{ forloop.index0 }}"{% if forloop.first %} aria-current="true"{% endif %} aria-label="{{ 'product.thumbnail' | t: index: forloop.index }}">
+              {{ m.preview_image | image_url: width: 200 | image_tag: widths: '100, 200', sizes: '88px', loading: 'lazy', alt: '' }}
+            </button></li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+    </section>
+
+    {%- comment -%} Purchase panel {%- endcomment -%}
+    <div class="buy" data-buy>
+      <div class="buy__inner">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'header' -%}
+            <div class="buy__header" {{ block.shopify_attributes }}>
+              {%- if product.type != blank -%}<p class="eyebrow">{{ product.type }}</p>{%- endif -%}
+              <h1 class="buy__title">{{ model }}</h1>
+            </div>
+          {%- when 'price' -%}
+            <div class="buy__price" {{ block.shopify_attributes }} data-price-wrap>
+              {%- render 'price', product: product, variant: current, show_discount: true -%}
+              {%- if cart.taxes_included -%}<p class="muted small">{{ 'product.price_note' | t }}</p>{%- endif -%}
+            </div>
+          {%- when 'variant_picker' -%}
+            {%- unless product.has_only_default_variant -%}
+              <div class="picker" {{ block.shopify_attributes }}>
+                {%- for option in product.options_with_values -%}
+                  <fieldset class="picker__set" data-option-index="{{ forloop.index0 }}">
+                    <legend class="picker__legend">{{ option.name }}</legend>
+                    <div class="picker__values">
+                      {%- for value in option.values -%}
+                        <label class="pill{% unless value.available %} is-unavailable{% endunless %}">
+                          <input type="radio" name="opt-{{ section.id }}-{{ forloop.parentloop.index0 }}" value="{{ value | escape }}" form="form-{{ section.id }}"{% if value.selected %} checked{% endif %} data-option>
+                          <span>{% if option.name == 'Dimensions' %}{% render 'dims', value: value %}{% else %}{{ value }}{% endif %}</span>
+                        </label>
+                      {%- endfor -%}
+                    </div>
+                  </fieldset>
+                {%- endfor -%}
+              </div>
+            {%- endunless -%}
+          {%- when 'buy_buttons' -%}
+            <div class="buy__actions" {{ block.shopify_attributes }} data-buy-main>
+              {%- assign form_id = 'form-' | append: section.id -%}
+              {%- form 'product', product, id: form_id, class: 'buy__form', novalidate: 'novalidate', data-product-form: '' -%}
+                <input type="hidden" name="id" value="{{ current.id }}" data-variant-id>
+                <div class="buy__row">
+                  {%- if block.settings.show_quantity -%}
+                    <div class="qty">
+                      <button type="button" data-qty-step="-1" aria-label="{{ 'product.decrease' | t }}">{% render 'icon', icon: 'minus' %}</button>
+                      <input type="number" name="quantity" value="1" min="1" inputmode="numeric" aria-label="{{ 'product.quantity' | t }}" data-qty-input>
+                      <button type="button" data-qty-step="1" aria-label="{{ 'product.increase' | t }}">{% render 'icon', icon: 'plus' %}</button>
+                    </div>
+                  {%- endif -%}
+                  <button class="btn btn--solid btn--grow" type="submit" name="add" data-add{% unless current.available %} disabled{% endunless %}>
+                    <span data-add-label>{% if current.available %}{{ 'product.add_to_cart' | t }}{% else %}{{ 'product.sold_out' | t }}{% endif %}</span>
+                  </button>
+                </div>
+                <p class="form-error" role="alert" data-form-error hidden></p>
+              {%- endform -%}
+            </div>
+          {%- when 'advice' -%}
+            {%- capture wa %}{% render 'whatsapp-url', message: wa_message %}{% endcapture -%}
+            {%- if wa != blank or settings.phone != blank -%}
+              <div class="advice" {{ block.shopify_attributes }}>
+                {%- if wa != blank -%}
+                  <a class="btn btn--line btn--block" href="{{ wa | strip }}" target="_blank" rel="noopener" data-whatsapp data-wa-base="{% render 'whatsapp-url' %}" data-wa-intro="{{ settings.whatsapp_intro | escape }}" data-wa-title="{{ product.title | escape }}" data-wa-url="{{ request.origin }}{{ product.url }}">
+                    {% render 'icon', icon: 'whatsapp' %}{{ 'product.advice' | t }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span>
+                  </a>
+                {%- endif -%}
+                {%- if settings.product_missing_info != blank -%}
+                  <p class="advice__note">{{ settings.product_missing_info }}{% if settings.phone != blank %} <a href="tel:{{ settings.phone | remove: ' ' }}">{{ settings.phone }}</a>{% endif %}</p>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          {%- when 'specs' -%}
+            {%- liquid
+              assign dims_value = mf.dimensions.value
+              if dim_option_index != nil
+                assign dims_value = current.options[dim_option_index]
+              endif
+            -%}
+            <div class="specs" {{ block.shopify_attributes }}>
+              <h2 class="specs__title">{{ 'product.details' | t }}</h2>
+              <dl>
+                {%- if dims_value != blank -%}
+                  <div class="specs__row"><dt>{{ 'product.dimensions' | t }}</dt><dd><span data-dims>{% render 'dims', value: dims_value %}</span><span class="specs__note">{{ 'product.dimensions_note' | t }}</span></dd></div>
+                {%- endif -%}
+                {%- if mf.modele.value != blank -%}<div class="specs__row"><dt>{{ 'product.model' | t }}</dt><dd>{{ mf.modele.value }}</dd></div>{%- endif -%}
+                {%- if product.type != blank -%}<div class="specs__row"><dt>{{ 'product.family' | t }}</dt><dd>{{ product.type }}</dd></div>{%- endif -%}
+                {%- if mf.places.value != blank -%}<div class="specs__row"><dt>{{ 'product.seats' | t }}</dt><dd>{{ mf.places.value }}</dd></div>{%- endif -%}
+                {%- if mf.configuration.value != blank -%}<div class="specs__row"><dt>{{ 'product.configuration' | t }}</dt><dd>{{ mf.configuration.value }}</dd></div>{%- endif -%}
+                {%- if mf.matieres.value != blank -%}<div class="specs__row"><dt>{{ 'product.materials' | t }}</dt><dd>{{ mf.matieres.value }}</dd></div>{%- endif -%}
+                {%- if mf.revetement.value != blank -%}<div class="specs__row"><dt>{{ 'product.upholstery' | t }}</dt><dd>{{ mf.revetement.value }}</dd></div>{%- endif -%}
+                {%- if mf.finition.value != blank -%}<div class="specs__row"><dt>{{ 'product.finish' | t }}</dt><dd>{{ mf.finition.value }}</dd></div>{%- endif -%}
+              </dl>
+            </div>
+          {%- when 'description' -%}
+            {%- if product.description != blank -%}
+              <details class="disclosure" {{ block.shopify_attributes }}{% if block.settings.open %} open{% endif %}>
+                <summary>{{ 'product.description' | t }}{% render 'icon', icon: 'plus' %}</summary>
+                <div class="rte disclosure__body">{{ product.description }}</div>
+              </details>
+            {%- endif -%}
+          {%- when 'care' -%}
+            {%- assign care = mf.entretien.value | default: settings.product_care_text -%}
+            {%- if care != blank -%}
+              <details class="disclosure" {{ block.shopify_attributes }}>
+                <summary>{{ 'product.care' | t }}{% render 'icon', icon: 'plus' %}</summary>
+                <div class="rte disclosure__body">{{ care }}</div>
+              </details>
+            {%- endif -%}
+          {%- when 'delivery' -%}
+            {%- assign delivery = mf.livraison.value | default: settings.product_delivery_text -%}
+            {%- if delivery != blank -%}
+              <details class="disclosure" {{ block.shopify_attributes }}>
+                <summary>{{ 'product.delivery' | t }}{% render 'icon', icon: 'plus' %}</summary>
+                <div class="rte disclosure__body">{{ delivery }}</div>
+              </details>
+            {%- endif -%}
+          {%- when 'collapsible' -%}
+            {%- assign body = block.settings.content -%}
+            {%- if block.settings.page != blank -%}{%- assign body = block.settings.page.content -%}{%- endif -%}
+            {%- if body != blank and block.settings.heading != blank -%}
+              <details class="disclosure" {{ block.shopify_attributes }}>
+                <summary>{{ block.settings.heading }}{% render 'icon', icon: 'plus' %}</summary>
+                <div class="rte disclosure__body">{{ body }}</div>
+              </details>
+            {%- endif -%}
+        {%- endcase -%}
+      {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+  {%- comment -%} Mobile sticky purchase bar: appears only when the main button has left the screen; the page gets bottom padding so nothing is hidden. {%- endcomment -%}
+  <div class="sticky-buy" data-sticky-buy hidden>
+    <div class="sticky-buy__text">
+      <span class="sticky-buy__title">{{ model }}</span>
+      <span class="sticky-buy__price" data-sticky-price>{{ current.price | money }}</span>
+    </div>
+    <button class="btn btn--solid" type="submit" form="form-{{ section.id }}" data-add{% unless current.available %} disabled{% endunless %}><span data-add-label>{% if current.available %}{{ 'product.add_to_cart' | t }}{% else %}{{ 'product.sold_out' | t }}{% endif %}</span></button>
+  </div>
+
+  <dialog class="zoom" data-zoom-dialog aria-label="{{ 'product.zoom' | t }}">
+    <button class="round-btn zoom__close" type="button" data-close aria-label="{{ 'product.close_zoom' | t }}">{% render 'icon', icon: 'close' %}</button>
+    <ul class="zoom__list" role="list">
+      {%- for m in product.media -%}
+        <li id="zoom-{{ section.id }}-{{ forloop.index0 }}">{{ m.preview_image | image_url: width: 2400 | image_tag: widths: '900, 1300, 1800, 2400', sizes: '100vw', loading: 'lazy', alt: m.alt }}</li>
+      {%- endfor -%}
+    </ul>
+  </dialog>
+
+  <script type="application/json" data-product-json>
+    {
+      "id": {{ product.id }},
+      "title": {{ product.title | json }},
+      "options": {{ product.options | json }},
+      "dimsIndex": {% if dim_option_index != nil %}{{ dim_option_index }}{% else %}null{% endif %},
+      "variants": [
+        {%- for v in product.variants -%}
+          { "id": {{ v.id }}, "title": {{ v.title | json }}, "options": {{ v.options | json }}, "available": {{ v.available | json }}, "price": {{ v.price | json }}, "compare_at_price": {{ v.compare_at_price | default: 0 | json }}, "price_html": {{ v.price | money | json }}, "compare_html": {{ v.compare_at_price | money | json }}, "dims_html": {% capture d %}{% render 'dims', value: v.title %}{% endcapture %}{{ d | strip | json }}, "media_id": {{ v.featured_media.id | default: 0 | json }} }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+  </script>
+  <script type="application/ld+json">{{ product | structured_data }}</script>
+</div>
+{% schema %}
+{
+  "name": "Fiche produit",
+  "class": "section-product",
+  "blocks": [
+    { "type": "header", "name": "Famille et nom", "limit": 1 },
+    { "type": "price", "name": "Prix", "limit": 1 },
+    { "type": "variant_picker", "name": "Choix des options", "limit": 1 },
+    { "type": "buy_buttons", "name": "Ajout au panier", "limit": 1, "settings": [ { "type": "checkbox", "id": "show_quantity", "label": "Sélecteur de quantité", "default": true } ] },
+    { "type": "advice", "name": "Conseil WhatsApp", "limit": 1 },
+    { "type": "specs", "name": "Caractéristiques", "limit": 1, "settings": [ { "type": "paragraph", "content": "Lignes alimentées par l’option « Dimensions » et les métachamps misofa.* ; une ligne vide n’est jamais affichée." } ] },
+    { "type": "description", "name": "Description", "limit": 1, "settings": [ { "type": "checkbox", "id": "open", "label": "Ouverte par défaut", "default": false } ] },
+    { "type": "care", "name": "Entretien", "limit": 1 },
+    { "type": "delivery", "name": "Livraison et installation", "limit": 1, "settings": [ { "type": "paragraph", "content": "Texte : métachamp misofa.livraison ou Paramètres du thème > Page produit. Vide = masqué." } ] },
+    { "type": "collapsible", "name": "Volet personnalisé", "settings": [ { "type": "text", "id": "heading", "label": "Titre" }, { "type": "richtext", "id": "content", "label": "Contenu" }, { "type": "page", "id": "page", "label": "Ou contenu d’une page" } ] }
+  ]
+}
+{% endschema %}

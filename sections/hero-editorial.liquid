@@ -1,0 +1,51 @@
+{%- comment -%}
+  Editorial hero: one strong photograph, framed by the offset double frame of the MISOFA mark (used here only).
+  The image is never stretched beyond its source width (no blurred upscaled hero): it occupies 7/12 columns on desktop.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="hero hero--{{ s.layout }}" aria-labelledby="hero-{{ section.id }}">
+  <div class="wrap hero__grid">
+    <div class="hero__head">
+      {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+      <h1 class="hero__title display" id="hero-{{ section.id }}">{{ s.heading }}</h1>
+    </div>
+    <figure class="hero__figure{% if s.frame %} hero__figure--framed{% endif %}">
+      <div class="hero__media" style="--focal: {{ s.image.presentation.focal_point | default: '50% 50%' }}">
+        {%- render 'media', image: s.image, sizes: '(min-width: 1024px) 58vw, 100vw', class: 'hero__img', priority: true, alt: s.image.alt -%}
+      </div>
+      {%- if s.caption != blank -%}
+        <figcaption class="hero__caption"><span class="muted">{{ 'header.in_picture' | t }}</span>
+          {%- if s.caption_link != blank %} <a href="{{ s.caption_link }}">{{ s.caption }}</a>{% else %} {{ s.caption }}{% endif -%}
+        </figcaption>
+      {%- endif -%}
+    </figure>
+    <div class="hero__body">
+      {%- if s.text != blank -%}<div class="hero__text">{{ s.text }}</div>{%- endif -%}
+      <div class="hero__actions">
+        {%- if s.cta_label != blank -%}<a class="btn btn--solid" href="{{ s.cta_link | default: routes.all_products_collection_url }}">{{ s.cta_label }}</a>{%- endif -%}
+        {%- if s.link2_label != blank -%}<a class="link-arrow" href="{{ s.link2_link }}">{{ s.link2_label }} {% render 'icon', icon: 'arrow' %}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Ouverture éditoriale",
+  "class": "section-hero",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photographie", "info": "Photo d’intérieur MISOFA, 1600 px de large minimum conseillés. Le point focal se règle dans la bibliothèque de fichiers." },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "MISOFA, Casablanca" },
+    { "type": "textarea", "id": "heading", "label": "Titre", "default": "Le mobilier qui donne une présence à votre intérieur." },
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Salons, tables, chaises et rangements contemporains, présentés avec leurs dimensions et leurs prix.</p>" },
+    { "type": "text", "id": "cta_label", "label": "Bouton principal", "default": "Explorer les collections" },
+    { "type": "url", "id": "cta_link", "label": "Lien du bouton" },
+    { "type": "text", "id": "link2_label", "label": "Lien secondaire", "default": "Visiter le showroom" },
+    { "type": "url", "id": "link2_link", "label": "Destination du lien secondaire" },
+    { "type": "text", "id": "caption", "label": "Légende (pièce visible sur la photo)", "info": "N’indiquer que des pièces réellement présentes sur la photo." },
+    { "type": "url", "id": "caption_link", "label": "Lien de la légende" },
+    { "type": "select", "id": "layout", "label": "Disposition", "options": [ { "value": "image-right", "label": "Photo à droite" }, { "value": "image-left", "label": "Photo à gauche" } ], "default": "image-right" },
+    { "type": "checkbox", "id": "frame", "label": "Cadre décalé (motif du logo)", "default": true }
+  ],
+  "presets": [ { "name": "Ouverture éditoriale" } ]
+}
+{% endschema %}

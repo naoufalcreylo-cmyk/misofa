@@ -1,0 +1,163 @@
+{%- comment -%}
+  Header. Navigation comes entirely from Shopify menus (Online Store > Navigation):
+  - main menu: universes (level 1) and their collections (level 2) -> mega menu / mobile accordion
+  - secondary menu: L’univers MISOFA, Showroom, Contact…
+  A universe whose collection has no product is skipped automatically (empty destinations are never shown).
+{%- endcomment -%}
+{%- liquid
+  assign menu = section.settings.menu
+  assign menu2 = section.settings.menu_secondary
+-%}
+<header class="hdr" data-header>
+  <div class="hdr__bar wrap">
+    <button class="hdr__icon hdr__burger" type="button" aria-controls="nav-drawer" aria-expanded="false" data-open="nav-drawer">
+      {% render 'icon', icon: 'menu' %}<span class="visually-hidden">{{ 'header.open_menu' | t }}</span>
+    </button>
+
+    <div class="logo">
+      <a href="{{ routes.root_url }}" class="logo__link">{% render 'logo' %}</a>
+    </div>
+
+    <nav class="nav" aria-label="{{ 'header.main_nav' | t }}">
+      <ul class="nav__list" role="list">
+        {%- for link in menu.links -%}
+          {%- liquid
+            assign has_items = true
+            if link.type == 'collection_link' and link.object.all_products_count == 0
+              assign has_items = false
+            endif
+          -%}
+          {%- unless has_items -%}{%- continue -%}{%- endunless -%}
+          {%- if link.links.size > 0 -%}
+            <li class="nav__item" data-mega>
+              <button class="nav__top{% if link.active or link.child_active %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="mega-{{ forloop.index }}">{{ link.title }}</button>
+              <div class="mega" id="mega-{{ forloop.index }}" hidden>
+                <div class="mega__inner wrap">
+                  <div class="mega__head">
+                    <p class="mega__title">{{ link.title }}</p>
+                    <a class="link-arrow" href="{{ link.url }}">{% if link.object.all_products_count %}{{ 'general.view_all_count' | t: count: link.object.all_products_count }}{% else %}{{ 'general.view_all' | t }}{% endif %} {% render 'icon', icon: 'arrow' %}</a>
+                  </div>
+                  <ul class="mega__list" role="list">
+                    {%- for child in link.links -%}
+                      {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                      <li>
+                        <a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %} data-mega-img="{{ child.object.featured_image | image_url: width: 720 }}">
+                          <span>{{ child.title }}</span>
+                          {%- if child.object.all_products_count -%}<span class="mega__count">{{ child.object.all_products_count }}</span>{%- endif -%}
+                        </a>
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                  {%- if section.settings.mega_images -%}
+                    {%- assign mega_img = link.object.featured_image -%}
+                    {%- if mega_img -%}
+                      <figure class="mega__figure media-canvas">
+                        {{ mega_img | image_url: width: 720 | image_tag: widths: '360, 540, 720', sizes: '26vw', loading: 'lazy', alt: '', class: 'mega__img', data-mega-target: '' }}
+                      </figure>
+                    {%- endif -%}
+                  {%- endif -%}
+                </div>
+              </div>
+            </li>
+          {%- else -%}
+            <li class="nav__item"><a class="nav__top{% if link.active %} is-current{% endif %}" href="{{ link.url }}">{{ link.title }}</a></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </nav>
+
+    <div class="hdr__tools">
+      {%- if menu2.links.size > 0 -%}
+        <ul class="hdr__secondary" role="list">
+          {%- for link in menu2.links -%}<li><a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title }}</a></li>{%- endfor -%}
+        </ul>
+      {%- endif -%}
+      <a class="hdr__icon" href="{{ routes.search_url }}" data-open="search-dialog" aria-haspopup="dialog">
+        {% render 'icon', icon: 'search' %}<span class="visually-hidden">{{ 'general.search' | t }}</span>
+      </a>
+      <a class="hdr__icon hdr__cart" href="{{ routes.cart_url }}" data-open="cart-drawer" aria-haspopup="dialog">
+        {% render 'icon', icon: 'cart' %}
+        <span class="hdr__count" data-cart-count{% if cart.item_count == 0 %} hidden{% endif %} aria-hidden="true">{{ cart.item_count }}</span>
+        <span class="visually-hidden" data-cart-label>{{ 'header.cart_count' | t: count: cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+{%- comment -%} Mobile navigation drawer: accordion of universes {%- endcomment -%}
+<dialog class="drawer drawer--left" id="nav-drawer" aria-label="{{ 'general.menu' | t }}">
+  <div class="drawer__head">
+    <span class="drawer__logo">{% render 'logo' %}</span>
+    <button class="hdr__icon" type="button" data-close>{% render 'icon', icon: 'close' %}<span class="visually-hidden">{{ 'general.close' | t }}</span></button>
+  </div>
+  <div class="drawer__body">
+    <ul class="mnav" role="list">
+      {%- for link in menu.links -%}
+        {%- if link.type == 'collection_link' and link.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+        <li class="mnav__item">
+          {%- if link.links.size > 0 -%}
+            <details class="mnav__group">
+              <summary class="mnav__top">{{ link.title }}{% render 'icon', icon: 'plus' %}</summary>
+              <ul class="mnav__sub" role="list">
+                {%- for child in link.links -%}
+                  {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                  <li><a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}{% if child.object.all_products_count %}<span class="mnav__count">{{ child.object.all_products_count }}</span>{% endif %}</a></li>
+                {%- endfor -%}
+                <li><a class="mnav__all" href="{{ link.url }}">{{ 'collection.all_in' | t: title: link.title }}</a></li>
+              </ul>
+            </details>
+          {%- else -%}
+            <a class="mnav__top" href="{{ link.url }}">{{ link.title }}</a>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+    {%- if menu2.links.size > 0 -%}
+      <ul class="mnav2" role="list">
+        {%- for link in menu2.links -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}
+      </ul>
+    {%- endif -%}
+    <div class="mnav__contact">
+      {%- if settings.phone != blank -%}<a href="tel:{{ settings.phone | remove: ' ' }}">{% render 'icon', icon: 'phone' %}{{ settings.phone }}</a>{%- endif -%}
+      {%- capture wa %}{% render 'whatsapp-url' %}{% endcapture -%}
+      {%- if wa != blank -%}<a href="{{ wa | strip }}" target="_blank" rel="noopener">{% render 'icon', icon: 'whatsapp' %}{{ 'general.whatsapp' | t }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
+    </div>
+  </div>
+</dialog>
+
+{%- comment -%} Search dialog with predictive results (products + collections) {%- endcomment -%}
+<dialog class="search-dialog" id="search-dialog" aria-label="{{ 'search.title' | t }}">
+  <div class="wrap">
+    <form class="search-form" action="{{ routes.search_url }}" method="get" role="search" data-predictive>
+      <label class="visually-hidden" for="search-input">{{ 'search.placeholder' | t }}</label>
+      {% render 'icon', icon: 'search' %}
+      <input id="search-input" class="search-form__input" type="search" name="q" placeholder="{{ 'search.placeholder' | t }}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="predictive-results" aria-autocomplete="list">
+      <input type="hidden" name="options[prefix]" value="last">
+      <button class="hdr__icon" type="button" data-close>{% render 'icon', icon: 'close' %}<span class="visually-hidden">{{ 'general.close' | t }}</span></button>
+    </form>
+    <div id="predictive-results" class="predictive" aria-live="polite" data-predictive-results>
+      {%- if section.settings.search_suggestions.size > 0 -%}
+        <div class="predictive__hint">
+          <p class="eyebrow">{{ 'search.popular' | t }}</p>
+          <ul class="chips" role="list">
+            {%- for c in section.settings.search_suggestions -%}{%- if c.all_products_count > 0 -%}<li><a class="chip" href="{{ c.url }}">{{ c.title }}</a></li>{%- endif -%}{%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</dialog>
+
+{% schema %}
+{
+  "name": "En-tête",
+  "class": "section-header",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu principal (univers et collections)", "default": "main-menu", "info": "Niveau 1 : univers (Salon, Salle à manger…). Niveau 2 : collections. Un lien vers une collection vide est masqué." },
+    { "type": "link_list", "id": "menu_secondary", "label": "Menu secondaire", "info": "Ex. : L’univers MISOFA, Showroom, Contact." },
+    { "type": "checkbox", "id": "mega_images", "label": "Image d’accompagnement dans le méga-menu", "default": true },
+    { "type": "collection_list", "id": "search_suggestions", "label": "Familles proposées dans la recherche", "limit": 6 }
+  ]
+}
+{% endschema %}

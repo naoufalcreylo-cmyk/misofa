@@ -1,0 +1,35 @@
+{%- layout none -%}
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ 'gift_card.title' | t }} – {{ shop.name }}</title>
+  {{ 'misofa.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'vendor/qrcode.js' | shopify_asset_url }}" defer></script>
+  {{ content_for_header }}
+</head>
+<body>
+  <main class="password" id="main">
+    <div class="password__logo">{% render 'logo' %}</div>
+    <h1 class="display">{{ 'gift_card.title' | t }}</h1>
+    <p class="h2">{{ gift_card.balance | money }}</p>
+    {%- if gift_card.balance != gift_card.initial_value -%}<p class="muted">{{ gift_card.initial_value | money }}</p>{%- endif -%}
+    {%- if gift_card.expired or gift_card.enabled == false -%}<p class="eyebrow">{{ 'gift_card.expired' | t }}</p>{%- endif -%}
+    <p><span class="muted">{{ 'gift_card.code' | t }} :</span> <strong>{{ gift_card.code | format_code }}</strong></p>
+    <div id="QrCode" data-identifier="{{ gift_card.qr_identifier }}"></div>
+    {%- if gift_card.pass_url -%}<a href="{{ gift_card.pass_url }}"><img src="{{ 'gift-card/add-to-apple-wallet.svg' | shopify_asset_url }}" width="120" height="40" alt="Apple Wallet" loading="lazy"></a>{%- endif -%}
+    <div class="hero__actions">
+      <a class="btn btn--solid" href="{{ shop.url }}">{{ shop.name }}</a>
+      <button class="btn btn--line" type="button" onclick="window.print()">{{ 'gift_card.print' | t }}</button>
+    </div>
+  </main>
+  <script>
+    window.addEventListener('load', function () {
+      var el = document.getElementById('QrCode');
+      if (window.QRCode && el) new QRCode(el, { text: el.dataset.identifier, width: 120, height: 120 });
+    });
+  </script>
+</body>
+</html>

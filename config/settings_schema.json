@@ -1,0 +1,92 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "MISOFA",
+    "theme_version": "1.0.0",
+    "theme_author": "MISOFA",
+    "theme_documentation_url": "https://misofa.ma",
+    "theme_support_url": "https://misofa.ma/pages/contact"
+  },
+  {
+    "name": "Logo et favicon",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo (version foncée, fond transparent)", "info": "Sans image, le thème utilise le logo MISOFA fourni (assets/misofa-logo-dark.png)." },
+      { "type": "range", "id": "logo_width", "label": "Largeur du logo sur ordinateur", "min": 70, "max": 180, "step": 2, "unit": "px", "default": 104 },
+      { "type": "range", "id": "logo_width_mobile", "label": "Largeur du logo sur mobile", "min": 56, "max": 120, "step": 2, "unit": "px", "default": 78 },
+      { "type": "image_picker", "id": "favicon", "label": "Favicon", "info": "Image carrée, 512 × 512 px." }
+    ]
+  },
+  {
+    "name": "Couleurs",
+    "settings": [
+      { "type": "paragraph", "content": "L’interface reste blanche : les photos apportent la matière et la couleur." },
+      { "type": "color", "id": "color_background", "label": "Fond", "default": "#FFFFFF" },
+      { "type": "color", "id": "color_text", "label": "Texte principal", "default": "#111111" },
+      { "type": "color", "id": "color_muted", "label": "Texte secondaire", "default": "#666666", "info": "Garder un contraste d’au moins 4,5:1 sur le fond." },
+      { "type": "color", "id": "color_line", "label": "Filets", "default": "#E8E8E8" },
+      { "type": "color", "id": "color_surface", "label": "Surface secondaire", "default": "#F7F7F7" },
+      { "type": "color", "id": "color_media", "label": "Fond des photos produit", "default": "#F5F5F4", "info": "Les fonds blancs des photos studio se fondent dans cette teinte." }
+    ]
+  },
+  {
+    "name": "Typographie",
+    "settings": [
+      { "type": "font_picker", "id": "type_header_font", "label": "Titres", "default": "jost_n4" },
+      { "type": "font_picker", "id": "type_body_font", "label": "Texte et interface", "default": "figtree_n4" },
+      { "type": "range", "id": "heading_scale", "label": "Échelle des titres", "min": 85, "max": 120, "step": 5, "unit": "%", "default": 100 }
+    ]
+  },
+  {
+    "name": "Mise en page",
+    "settings": [
+      { "type": "range", "id": "page_width", "label": "Largeur maximale", "min": 1200, "max": 1800, "step": 40, "unit": "px", "default": 1560 },
+      { "type": "select", "id": "section_spacing", "label": "Espacement entre sections", "options": [ { "value": "compact", "label": "Serré" }, { "value": "regular", "label": "Normal" }, { "value": "airy", "label": "Aéré" } ], "default": "regular" }
+    ]
+  },
+  {
+    "name": "Cartes produit",
+    "settings": [
+      { "type": "select", "id": "card_ratio", "label": "Format des photos", "options": [ { "value": "4/3", "label": "Paysage 4:3 (salons, tables)" }, { "value": "1/1", "label": "Carré" }, { "value": "4/5", "label": "Portrait 4:5" } ], "default": "4/3" },
+      { "type": "checkbox", "id": "card_secondary_image", "label": "Deuxième photo au survol (ordinateur)", "default": true },
+      { "type": "checkbox", "id": "card_show_type", "label": "Afficher la famille (Salon, Chaise…)", "default": true },
+      { "type": "checkbox", "id": "card_show_dimensions", "label": "Afficher les dimensions", "default": true },
+      { "type": "checkbox", "id": "card_show_discount", "label": "Afficher le pourcentage de remise", "info": "Calculé à partir du prix barré saisi dans Shopify.", "default": true }
+    ]
+  },
+  {
+    "name": "Contact et showroom",
+    "settings": [
+      { "type": "paragraph", "content": "Ces informations alimentent l’en-tête, le pied de page, les pages produit et la section Showroom. Un champ vide masque l’élément correspondant." },
+      { "type": "text", "id": "whatsapp_number", "label": "Numéro WhatsApp (format international, chiffres seuls)", "info": "Exemple : 212622022320. Active le bouton « Demander conseil » des pages produit.", "default": "212622022320" },
+      { "type": "text", "id": "whatsapp_intro", "label": "Début du message WhatsApp", "default": "Bonjour MISOFA, je souhaite un conseil sur :" },
+      { "type": "text", "id": "phone", "label": "Téléphone affiché", "default": "+212 622 022 320" },
+      { "type": "text", "id": "email", "label": "E-mail", "default": "info@misofa.ma" },
+      { "type": "textarea", "id": "address", "label": "Adresse du showroom", "default": "181 bd El Hachemi El Filali (ex Taddart)\nCalifornie, Casablanca" },
+      { "type": "textarea", "id": "hours", "label": "Horaires", "default": "Lundi – samedi : 9 h 30 – 20 h 30\nDimanche : 10 h – 19 h 30" },
+      { "type": "url", "id": "maps_url", "label": "Lien Google Maps" }
+    ]
+  },
+  {
+    "name": "Réseaux sociaux",
+    "settings": [
+      { "type": "text", "id": "social_instagram", "label": "Instagram", "default": "https://www.instagram.com/misofa.ma/" },
+      { "type": "text", "id": "social_tiktok", "label": "TikTok", "default": "https://www.tiktok.com/@misofa.ma" },
+      { "type": "text", "id": "social_facebook", "label": "Facebook" }
+    ]
+  },
+  {
+    "name": "Page produit",
+    "settings": [
+      { "type": "richtext", "id": "product_delivery_text", "label": "Livraison et installation", "info": "Affiché dans un volet des pages produit. Vide = volet masqué. N’indiquer que des conditions confirmées (zones, délais, frais, montage)." },
+      { "type": "richtext", "id": "product_care_text", "label": "Entretien (texte général)", "info": "Utilisé quand le produit n’a pas de métachamp « Entretien ». Vide = masqué." },
+      { "type": "text", "id": "product_missing_info", "label": "Phrase d’aide", "default": "Une dimension, une matière ou un délai à préciser ? Nous vous répondons." }
+    ]
+  },
+  {
+    "name": "Panier",
+    "settings": [
+      { "type": "select", "id": "cart_type", "label": "Après l’ajout au panier", "options": [ { "value": "drawer", "label": "Ouvrir le panier latéral" }, { "value": "page", "label": "Aller à la page panier" } ], "default": "drawer" },
+      { "type": "checkbox", "id": "cart_note", "label": "Note de commande", "default": true }
+    ]
+  }
+]

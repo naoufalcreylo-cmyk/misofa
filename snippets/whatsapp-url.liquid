@@ -1,0 +1,5 @@
+{%- comment -%} Outputs a wa.me URL with a prefilled message. Params: message (optional). Empty if no number configured. {%- endcomment -%}
+{%- if settings.whatsapp_number != blank -%}
+  {%- assign _n = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' -%}
+  https://wa.me/{{ _n }}{% if message != blank %}?text={{ message | url_encode }}{% endif %}
+{%- endif -%}

@@ -1,0 +1,12 @@
+{
+  "sections": {
+    "showroom": { "type": "showroom", "settings": { "image": "shopify://shop_images/site-16047_2.jpg", "eyebrow": "Showroom MISOFA", "heading": "Voir les pièces avant de choisir.", "text": "<p>Salons, tables et rangements sont exposés au showroom de Californie, à Casablanca.</p>" } },
+    "room": {
+      "type": "shop-the-room",
+      "blocks": { "h1": { "type": "hotspot", "settings": { "product": "canape-elite", "x": 30, "y": 62 } } },
+      "block_order": ["h1"],
+      "settings": { "eyebrow": "Au showroom", "heading": "Dans l’espace d’exposition", "image": "shopify://shop_images/site-16047_1.jpg", "label_scene": "Sur la photo", "label_extras": "Pour compléter" }
+    }
+  },
+  "order": ["showroom", "room"]
+}

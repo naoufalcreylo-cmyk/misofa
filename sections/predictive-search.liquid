@@ -1,0 +1,37 @@
+{%- comment -%} Rendered by /search/suggest?section_id=predictive-search {%- endcomment -%}
+{%- assign res = predictive_search.resources -%}
+{%- if predictive_search.performed -%}
+  {%- if res.products.size > 0 or res.collections.size > 0 -%}
+    <div class="predictive__grid">
+      {%- if res.collections.size > 0 -%}
+        <div class="predictive__col">
+          <p class="eyebrow">{{ 'search.collections' | t }}</p>
+          <ul class="predictive__links" role="list">
+            {%- for c in res.collections limit: 6 -%}<li><a href="{{ c.url }}">{{ c.title }}</a></li>{%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+      {%- if res.products.size > 0 -%}
+        <div class="predictive__col predictive__col--products">
+          <p class="eyebrow">{{ 'search.products' | t }}</p>
+          <ul class="predictive__products" role="list">
+            {%- for p in res.products limit: 6 -%}
+              <li>
+                <a href="{{ p.url }}" class="pitem">
+                  <span class="pitem__media media-canvas">{% if p.featured_image %}{{ p.featured_image | image_url: width: 200 | image_tag: widths: '100, 200', sizes: '72px', loading: 'lazy', alt: '' }}{% endif %}</span>
+                  <span class="pitem__text"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'pitem__price' %}</span>
+                </a>
+              </li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+    </div>
+    <a class="link-arrow predictive__all" href="{{ routes.search_url }}?q={{ predictive_search.terms | url_encode }}&options%5Bprefix%5D=last">{{ 'search.see_all' | t: terms: predictive_search.terms }} {% render 'icon', icon: 'arrow' %}</a>
+  {%- else -%}
+    <p class="predictive__empty">{{ 'search.no_results' | t: terms: predictive_search.terms }}</p>
+  {%- endif -%}
+{%- endif -%}
+{% schema %}
+{ "name": "Recherche prédictive", "settings": [] }
+{% endschema %}

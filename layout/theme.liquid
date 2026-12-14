@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="{{ settings.color_background }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+  {%- if settings.favicon != blank -%}
+    <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 64, height: 64 }}">
+  {%- else -%}
+    <link rel="icon" type="image/png" href="{{ 'misofa-favicon.png' | asset_url }}">
+  {%- endif -%}
+
+  {%- capture seo_title -%}
+    {%- if request.page_type == 'search' and search.terms != blank -%}{{ 'search.title' | t }} : {{ search.terms }}
+    {%- else -%}{{ page_title }}{%- endif -%}
+    {%- if current_tags %} – {{ current_tags | join: ', ' }}{% endif -%}
+    {%- if current_page != 1 %} – {{ 'general.page' | t: page: current_page }}{% endif -%}
+    {%- unless page_title contains shop.name %} – {{ shop.name }}{% endunless -%}
+  {%- endcapture -%}
+  <title>{{ seo_title | strip }}</title>
+  {%- if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  {%- render 'meta-tags' -%}
+
+  {%- assign heading_font = settings.type_header_font -%}
+  {%- assign body_font = settings.type_body_font -%}
+  {%- assign body_font_medium = body_font | font_modify: 'weight', '500' -%}
+  {%- assign body_font_semibold = body_font | font_modify: 'weight', '600' -%}
+  {%- assign heading_font_medium = heading_font | font_modify: 'weight', '500' -%}
+  <link rel="preload" as="font" href="{{ body_font | font_url }}" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="{{ heading_font | font_url }}" type="font/woff2" crossorigin>
+  <style>
+    {{ heading_font | font_face: font_display: 'swap' }}
+    {{ heading_font_medium | font_face: font_display: 'swap' }}
+    {{ body_font | font_face: font_display: 'swap' }}
+    {{ body_font_medium | font_face: font_display: 'swap' }}
+    {{ body_font_semibold | font_face: font_display: 'swap' }}
+    :root {
+      --c-bg: {{ settings.color_background }};
+      --c-fg: {{ settings.color_text }};
+      --c-fg-rgb: {{ settings.color_text.red }}, {{ settings.color_text.green }}, {{ settings.color_text.blue }};
+      --c-muted: {{ settings.color_muted }};
+      --c-line: {{ settings.color_line }};
+      --c-surface: {{ settings.color_surface }};
+      --c-media: {{ settings.color_media }};
+      --f-head: {{ heading_font.family }}, {{ heading_font.fallback_families }};
+      --f-head-w: {{ heading_font.weight }};
+      --f-body: {{ body_font.family }}, {{ body_font.fallback_families }};
+      --f-body-w: {{ body_font.weight }};
+      --head-scale: {{ settings.heading_scale | divided_by: 100.0 }};
+      --page-w: {{ settings.page_width }}px;
+      --card-ratio: {{ settings.card_ratio }};
+      --logo-w: {{ settings.logo_width }}px;
+      --logo-w-m: {{ settings.logo_width_mobile }}px;
+      {%- case settings.section_spacing -%}
+        {%- when 'compact' -%}--space-section: clamp(48px, 6vw, 88px);
+        {%- when 'airy' -%}--space-section: clamp(80px, 11vw, 168px);
+        {%- else -%}--space-section: clamp(64px, 8.5vw, 128px);
+      {%- endcase -%}
+    }
+  </style>
+  {{ 'misofa.css' | asset_url | stylesheet_tag }}
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+  <script src="{{ 'misofa.js' | asset_url }}" defer></script>
+  {{ content_for_header }}
+</head>
+<body class="t-{{ request.page_type | handle }}">
+  <a class="skip-link" href="#main">{{ 'general.skip_to_content' | t }}</a>
+  {% sections 'header-group' %}
+  <main id="main" tabindex="-1">
+    {{ content_for_layout }}
+  </main>
+  {% sections 'footer-group' %}
+  {% section 'cart-drawer' %}
+  <div class="overlay" data-overlay hidden></div>
+  <script>
+    window.MISOFA = {
+      routes: { root: {{ routes.root_url | json }}, cart: {{ routes.cart_url | json }}, cartAdd: {{ routes.cart_add_url | json }}, cartChange: {{ routes.cart_change_url | json }}, search: {{ routes.search_url | json }}, predictive: {{ routes.predictive_search_url | json }}, recommendations: {{ routes.product_recommendations_url | json }} },
+      cartType: {{ settings.cart_type | json }},
+      moneyFormat: {{ shop.money_format | json }},
+      strings: {
+        addToCart: {{ 'product.add_to_cart' | t | json }}, adding: {{ 'product.adding' | t | json }}, added: {{ 'product.added' | t | json }},
+        soldOut: {{ 'product.sold_out' | t | json }}, unavailable: {{ 'product.unavailable' | t | json }}, cartError: {{ 'cart.update_error' | t | json }},
+        discount: {{ 'product.discount' | t: percent: '__P__' | json }}
+      }
+    };
+  </script>
+  {%- if request.page_type == 'index' -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FurnitureStore",
+        "name": {{ shop.name | json }},
+        "url": {{ request.origin | append: routes.root_url | json }},
+        {%- if settings.phone != blank %}"telephone": {{ settings.phone | json }},{% endif %}
+        {%- if settings.email != blank %}"email": {{ settings.email | json }},{% endif %}
+        {%- if settings.address != blank %}"address": { "@type": "PostalAddress", "streetAddress": {{ settings.address | newline_to_br | replace: '<br />', ',' | strip_newlines | replace: ',', ', ' | json }}, "addressCountry": {{ localization.country.iso_code | json }} },{% endif %}
+        "logo": {{ 'misofa-logo-dark.png' | asset_url | prepend: 'https:' | json }},
+        "sameAs": [{% if settings.social_instagram != blank %}{{ settings.social_instagram | json }}{% endif %}{% if settings.social_tiktok != blank %}{% if settings.social_instagram != blank %},{% endif %}{{ settings.social_tiktok | json }}{% endif %}]
+      }
+    </script>
+  {%- endif -%}
+</body>
+</html>

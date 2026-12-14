@@ -1,0 +1,28 @@
+<div class="wrap page page--narrow account">
+  <h1 class="display">{{ 'customer.login' | t }}</h1>
+  <div id="login">
+    {%- form 'customer_login', class: 'form' -%}
+      {{ form.errors | default_errors }}
+      <label class="field"><span>{{ 'customer.email' | t }}</span><input type="email" name="customer[email]" autocomplete="email" required></label>
+      {%- if form.password_needed -%}
+        <label class="field"><span>{{ 'customer.password' | t }}</span><input type="password" name="customer[password]" autocomplete="current-password" required></label>
+        <a class="small" href="#recover">{{ 'customer.forgot' | t }}</a>
+      {%- endif -%}
+      <button class="btn btn--solid" type="submit">{{ 'customer.login' | t }}</button>
+      <a class="link-arrow" href="{{ routes.account_register_url }}">{{ 'customer.register' | t }}</a>
+    {%- endform -%}
+  </div>
+  <div id="recover" class="account__recover">
+    <h2 class="h2">{{ 'customer.recover' | t }}</h2>
+    <p class="muted">{{ 'customer.recover_info' | t }}</p>
+    {%- form 'recover_customer_password', class: 'form' -%}
+      {{ form.errors | default_errors }}
+      {%- if form.posted_successfully? -%}<p class="form-success" role="status">{{ 'customer.recover_info' | t }}</p>{%- endif -%}
+      <label class="field"><span>{{ 'customer.email' | t }}</span><input type="email" name="email" autocomplete="email" required></label>
+      <button class="btn btn--line" type="submit">{{ 'customer.recover' | t }}</button>
+    {%- endform -%}
+  </div>
+  {%- if shop.checkout.guest_login -%}
+    {%- form 'guest_login', class: 'form' -%}<button class="btn btn--text" type="submit">Continuer en tant qu’invité</button>{%- endform -%}
+  {%- endif -%}
+</div>

@@ -1,0 +1,31 @@
+{%- comment -%}
+  Params: product (or variant via `target`), class. Shows compare-at only when it is higher than the price (no invented discount).
+{%- endcomment -%}
+{%- liquid
+  assign target = variant | default: product.selected_or_first_available_variant
+  if variant
+    assign p = variant.price
+    assign c = variant.compare_at_price
+    assign varies = false
+  else
+    assign p = product.price_min
+    assign c = product.compare_at_price_min
+    assign varies = product.price_varies
+    if product.variants.size == 1
+      assign c = product.variants.first.compare_at_price
+    endif
+  endif
+  assign on_sale = false
+  if c > p
+    assign on_sale = true
+    assign pct = c | minus: p | times: 100.0 | divided_by: c | round
+  endif
+-%}
+<div class="price{% if on_sale %} price--sale{% endif %} {{ class }}" data-price>
+  {%- if varies %}<span class="price__from">{{ 'product.from' | t }}</span> {% endif -%}
+  <span class="price__now"><span class="visually-hidden">{% if on_sale %}{{ 'product.sale_price' | t }}{% else %}{{ 'product.price' | t }}{% endif %}</span>{{ p | money }}</span>
+  {%- if on_sale and varies == false -%}
+    <s class="price__was"><span class="visually-hidden">{{ 'product.regular_price' | t }}</span>{{ c | money }}</s>
+    {%- if settings.card_show_discount or show_discount -%}<span class="price__pct">{{ 'product.discount' | t: percent: pct }}</span>{%- endif -%}
+  {%- endif -%}
+</div>
