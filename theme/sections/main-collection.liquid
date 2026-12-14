@@ -13,7 +13,15 @@
       assign chips_parent = l
     endif
     for c in l.links
-      if c.url == collection.url
+      # a level-2 item with links is a menu heading (e.g. « Salons & assises »): look at its links instead
+      if c.links.size > 0
+        for g in c.links
+          if g.url == collection.url
+            assign chips = l.links
+            assign chips_parent = l
+          endif
+        endfor
+      elsif c.url == collection.url
         assign chips = l.links
         assign chips_parent = l
       endif
@@ -45,9 +53,12 @@
       <nav class="subnav" aria-label="{{ 'collection.subcollections' | t }}">
         <ul class="subnav__list" role="list">
           <li><a class="subnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}>{{ 'collection.all' | t }}</a></li>
-          {%- for c in chips -%}
-            {%- if c.type == 'collection_link' and c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-            <li><a class="subnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>
+          {%- for item in chips -%}
+            {%- if item.links.size > 0 -%}{%- assign row = item.links -%}{%- else -%}{%- assign row = chips | slice: forloop.index0, 1 -%}{%- endif -%}
+            {%- for c in row -%}
+              {%- if c.type == 'collection_link' and c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+              <li><a class="subnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>
+            {%- endfor -%}
           {%- endfor -%}
         </ul>
       </nav>

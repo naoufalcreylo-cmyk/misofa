@@ -10,3 +10,5 @@ catalog/snapshots/
 # Nook reference captures contain Nook demo assets: kept local, not published
 qa/nook/
 qa/compare-*.png
+qa/before-r3/
+qa/after-r3/

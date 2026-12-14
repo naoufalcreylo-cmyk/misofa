@@ -30,8 +30,13 @@ function link(title, url, links = [], object = null) { return { title, url, link
 function buildLinklists() {
   const col = h => D.collectionByHandle[h] || null;
   const mk = (title, url, kids = [], object = null, type = 'http_link') => Object.assign(link(title, url, kids, object), { type });
-  const main = NAV.filter(n => COLS[n.handle] && COLS[n.handle].in_menu).map(n => mk(n.title, '/collections/' + n.handle,
-    n.children.filter(c => COLS[c.handle] && COLS[c.handle].in_menu).map(c => mk(c.title, '/collections/' + c.handle, [], col(c.handle), 'collection_link')), col(n.handle), 'collection_link'));
+  // children with a "group" become level-3 links under a level-2 heading item, as built in Shopify Navigation
+  const kids = n => { const out = []; for (const c of n.children.filter(c => COLS[c.handle] && COLS[c.handle].in_menu)) {
+    const l = mk(c.title, '/collections/' + c.handle, [], col(c.handle), 'collection_link');
+    if (!c.group) { out.push(l); continue; }
+    let g = out.find(x => x.title === c.group && x.links.length); if (!g) { g = mk(c.group, '/collections/' + n.handle, [], col(n.handle), 'collection_link'); g.links = []; out.push(g); }
+    g.links.push(l); g.levels = 1; } return out; };
+  const main = NAV.filter(n => COLS[n.handle] && COLS[n.handle].in_menu).map(n => mk(n.title, '/collections/' + n.handle, kids(n), col(n.handle), 'collection_link'));
   const lists = {
     'main-menu': { handle: 'main-menu', title: 'Menu principal', links: main },
     'menu-secondaire': { handle: 'menu-secondaire', title: 'Menu secondaire', links: [mk('L’univers MISOFA', '/pages/l-univers-misofa', [], null, 'page_link'), mk('Showroom', '/pages/showroom', [], null, 'page_link'), mk('Contact', '/pages/contact', [], null, 'page_link')] },

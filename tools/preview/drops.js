@@ -44,7 +44,7 @@ function makeProduct(p) {
   // QA only: MISOFA_SOLDOUT='handle,handle#1' marks a product (or one variant by index) as sold out. The catalogue holds no stock data.
   const so = (process.env.MISOFA_SOLDOUT || '').split(',').filter(Boolean);
   if (so.length) p = { ...p, variants: p.variants.map((v, i) => (so.includes(p.handle) || so.includes(p.handle + '#' + i)) ? { ...v, available: false } : v) };
-  const media = p.images.map(im => new Img(mediaSrc(im.src, im.local), { ...dimsOf(mediaSrc(im.src, im.local)), alt: im.alt, position: im.position, id: hash(im.src) }));
+  const media = p.images.map(im => { const u = im.white ? '/media/' + im.white : mediaSrc(im.src, im.local); return new Img(u, { ...dimsOf(u), alt: im.alt, position: im.position, id: hash(im.src) }); });
   const imgBySrc = Object.fromEntries(p.images.map((im, i) => [im.src, media[i]]));
   const price = Math.min(...p.variants.map(v => v.price)), price_max = Math.max(...p.variants.map(v => v.price));
   const cmp = p.variants.map(v => v.compare_at_price || 0); const MF = {}; for (const [k, v] of Object.entries(p.metafields || {})) if (v !== null && v !== '' && v !== undefined) MF[k] = { value: v, type: typeof v === 'number' ? 'number_integer' : 'single_line_text_field', toString() { return String(v); }, valueOf() { return v; } };

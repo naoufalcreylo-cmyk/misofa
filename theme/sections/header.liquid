@@ -56,9 +56,17 @@
       {%- for link in menu.links -%}
         {%- if link.type == 'collection_link' and link.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
         {%- if link.links.size > 0 -%}
+          {%- comment -%}
+            Level 2 items that hold level 3 links are column headings (e.g. « Salons & assises »). Empty
+            collections are skipped. Simple departments get a single short list.
+          {%- endcomment -%}
           {%- liquid
             assign child_count = 0
+            assign has_groups = false
             for child in link.links
+              if child.links.size > 0
+                assign has_groups = true
+              endif
               if child.type == 'collection_link' and child.object.all_products_count == 0
                 continue
               endif
@@ -69,14 +77,38 @@
             <button class="nav__top{% if link.active or link.child_active %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="mega-{{ forloop.index }}">
               <span>{{ link.title }}</span>{% render 'icon', icon: 'chevron' %}
             </button>
-            <div class="mega{% if child_count > 5 %} mega--cols{% endif %}" id="mega-{{ forloop.index }}" hidden>
-              <ul class="mega__list" role="list">
-                {%- for child in link.links -%}
-                  {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                  <li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
-                {%- endfor -%}
-              </ul>
-              <a class="mega__all" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{% render 'view-all-label', link: link %}</a>
+            <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}" id="mega-{{ forloop.index }}" hidden>
+              {%- if has_groups -%}
+                <div class="mega__groups">
+                  {%- for child in link.links -%}
+                    {%- if child.links.size > 0 -%}
+                      {%- capture items -%}
+                        {%- for g in child.links -%}
+                          {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                          <li><a class="mega__link" href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+                        {%- endfor -%}
+                      {%- endcapture -%}
+                      {%- if items != blank -%}
+                        <div class="mega__group">
+                          <p class="mega__heading" id="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ child.title }}</p>
+                          <ul class="mega__list" role="list" aria-labelledby="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ items }}</ul>
+                        </div>
+                      {%- endif -%}
+                    {%- else -%}
+                      {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                      <div class="mega__group"><ul class="mega__list" role="list"><li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li></ul></div>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
+              {%- else -%}
+                <ul class="mega__list" role="list">
+                  {%- for child in link.links -%}
+                    {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                    <li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+                  {%- endfor -%}
+                </ul>
+              {%- endif -%}
+              <a class="mega__all" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{% render 'view-all-label', link: link %}{% render 'icon', icon: 'arrow' %}</a>
             </div>
           </li>
         {%- else -%}
@@ -106,8 +138,18 @@
               <summary class="mnav__top">{{ link.title }}{% render 'icon', icon: 'plus' %}</summary>
               <ul class="mnav__sub" role="list">
                 {%- for child in link.links -%}
-                  {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                  <li><a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}{% if child.object.all_products_count %}<span class="mnav__count">{{ child.object.all_products_count }}</span>{% endif %}</a></li>
+                  {%- if child.links.size > 0 -%}
+                    {%- capture items -%}
+                      {%- for g in child.links -%}
+                        {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                        <li><a href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}{% if g.object.all_products_count %}<span class="mnav__count">{{ g.object.all_products_count }}</span>{% endif %}</a></li>
+                      {%- endfor -%}
+                    {%- endcapture -%}
+                    {%- if items != blank -%}<li class="mnav__heading">{{ child.title }}</li>{{ items }}{%- endif -%}
+                  {%- else -%}
+                    {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                    <li><a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}{% if child.object.all_products_count %}<span class="mnav__count">{{ child.object.all_products_count }}</span>{% endif %}</a></li>
+                  {%- endif -%}
                 {%- endfor -%}
                 <li><a class="mnav__all" href="{{ link.url }}">{% render 'view-all-label', link: link %}</a></li>
               </ul>

@@ -22,18 +22,25 @@ Ce guide explique comment modifier le site au quotidien, sans toucher au code. T
 Dans *Personnaliser*, sur la page d'accueil, chaque bloc se modifie dans la colonne de gauche.
 
 1. **Grande image** : photo paysage pleine largeur, texte en bas à gauche (surtitre, titre, un lien, un second facultatif), assombrissement réglable, légende « En photo » avec lien vers la pièce photographiée. Réglez le **point focal** de la photo (*Contenu > Fichiers*) pour garder la pièce visible sur mobile ; une photo mobile distincte est possible. Photo de 2000 px de large conseillée.
-2. **Rayons** : jusqu'à 8 raccourcis (collection, libellé court, photo). Utilisez des photos détourées sur **fond blanc**, toutes au même format (les fichiers `dept-…jpg` fournis font 1200 × 900 px). Un rayon dont la collection est vide n'est pas affiché.
-3. **Choisir une configuration** (« Angle, U ou canapé ? ») : un bloc par collection, avec photo et une phrase qui décrit la forme. Le nombre de modèles et le prix « À partir de » sont calculés automatiquement à partir de la collection. Une collection vide est masquée.
-4. **La sélection** (« Autour du canapé ») : un onglet par collection (8 pièces par onglet). Choisissez des collections qui ne reprennent pas les produits des autres blocs.
-5. **Composer un intérieur** : une photo d'ambiance et des points cliquables. Pour chaque point, choisissez le produit et sa position (X et Y en % de la photo). **Ne placez un point que sur un produit réellement présent sur la photo.** Les blocs « Pour compléter » ajoutent des pièces qui ne sont pas sur la photo. Laissez cochée la mention « Chaque pièce est vendue séparément » : aucune pièce n'est incluse dans le prix d'une autre.
-6. **Conseils avant l'achat** : des questions dépliables. Elles contiennent des **conseils généraux** (mesurer la pièce, l'accès, la taille de table…), pas des engagements de MISOFA. N'y écrivez une promesse (délai, livraison, garantie) que si elle est confirmée. L'encadré « Avec MISOFA » renvoie vers WhatsApp et le téléphone.
-7. **Showroom** : titre et texte, une grande photo, puis trois colonnes : adresse et itinéraire, horaires, demander conseil (WhatsApp, téléphone, e-mail). Les coordonnées viennent des Paramètres du thème.
+2. **Explorer les collections** : jusqu'à 8 raccourcis (collection, libellé court, photo). Utilisez des photos détourées sur **fond blanc**, toutes au même format (les fichiers `dept-…jpg` fournis font 1200 × 900 px). Un rayon dont la collection est vide n'est pas affiché.
+3. **Pièces à la une** (section utilisée 4 fois : « La sélection MISOFA », « Le salon, selon vos envies », « Pour la chambre », « Les pièces qui complètent l'intérieur »). Réglages :
+   - **Composition** : *Grille* (4 colonnes), *Collections en ligne, puis grille*, *Collections en colonne, grille à côté*, ou *Photo d'intérieur et 4 pièces*.
+   - **Pièces choisies une à une** (jusqu'à 12), ou à défaut les premières pièces d'une collection. **Ne choisissez pas une pièce déjà présente dans une autre section de la page.**
+   - **Blocs Collection** : un lien vers une collection, avec le nombre de modèles et le prix « À partir de », calculés automatiquement. Une collection vide n'est jamais affichée.
+   - **Photo d'intérieur** et **Pièce visible sur la photo** : la légende « En photo : … » ne doit nommer que la pièce réellement photographiée.
+   - N'appelez pas une sélection « meilleures ventes » sans chiffres de ventes.
+4. **Autour de la table** (section *Composer un intérieur*) : la photo de la salle à manger avec des points cliquables, et à côté les mêmes pièces en cartes, marquées « Sur la photo ». **Ne placez un point que sur un produit réellement présent sur la photo.** Les blocs *Autre pièce* ajoutent des pièces hors photo (sans étiquette) ; les blocs *Lien collection* affichent les boutons Tables à manger, Chaises, Buffets. Laissez cochée la mention « Chaque pièce est vendue séparément ».
+5. **Showroom** : voir ci-dessous.
+6. **Conseils avant l'achat** (en bas de page) : des questions dépliables. Elles contiennent des **conseils généraux** (mesurer la pièce, l'accès, la taille de table…), pas des engagements de MISOFA. N'y écrivez une promesse (délai, livraison, garantie) que si elle est confirmée. L'encadré « Avec MISOFA » renvoie vers WhatsApp et le téléphone.
+7. **Showroom** (avant les conseils) : titre et texte, une grande photo, puis trois colonnes : adresse et itinéraire, horaires, demander conseil (WhatsApp, téléphone, e-mail). Les coordonnées viennent des Paramètres du thème.
 
 Les sections *Composition éditoriale* et *Pièce en vue* existent toujours : vous pouvez les rajouter avec *Ajouter une section*.
 
 Le **bandeau d'information** (en haut de toutes les pages) se modifie dans l'en-tête.
 
-**En-tête** : ligne 1 = logo, champ de recherche « Que recherchez-vous ? », compte (si les comptes clients sont activés) et panier ; ligne 2 = rayons du menu principal (avec menu déroulant) puis le menu secondaire. Les menus déroulants affichent **uniquement du texte** : la liste des collections du rayon (sur deux colonnes au-delà de cinq), puis un lien « Voir tout le salon » (ou « Voir toute la chambre »…). Leur taille suit le nombre de liens. Sur mobile, chaque rayon se déplie en liste. Les liens se modifient dans le menu principal.
+**En-tête** : ligne 1 = logo, champ de recherche « Que recherchez-vous ? », compte (si les comptes clients sont activés) et panier ; ligne 2 = rayons du menu principal (avec menu déroulant) puis le menu secondaire. Les menus déroulants affichent **uniquement du texte**, sur un panneau blanc opaque aligné sous le rayon, puis un lien « Voir tout le salon » (ou « Voir toute la chambre »…). Leur taille suit le nombre de liens. Pour **regrouper** des liens en colonnes titrées (Salon : « Salons & assises » et « Tables & meubles »), glissez les collections sous un lien intermédiaire dans le menu principal : ce lien devient le titre de la colonne. Sur mobile, chaque rayon se déplie en liste, avec les mêmes titres de groupe.
+
+**Photos des produits** : les fiches importées utilisent des photos sur fond blanc au format 4:3 (fichiers `white-…jpg`, voir docs/02). Pour un nouveau produit, utilisez de préférence une photo studio détourée sur fond blanc, la pièce entière, sans coupe.
 
 ## 3. Les produits
 

@@ -1,0 +1,133 @@
+{%- comment -%}
+  Product selection on the white product presentation. One section, four compositions:
+    grid     — heading, then a 4-column grid (2 on mobile).
+    top      — heading, a row of collection links (count + lowest price), then the grid.
+    aside    — collection links in a side column, the grid beside it.
+    feature  — one editorial photo (optionally linked to the piece it shows) beside a 2 × 2 grid.
+  Products: chosen one by one, or the first pieces of a collection. Collection links skip empty collections.
+  No sales ranking is implied: the merchant chooses the pieces.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign list = s.products
+  if list == blank and s.collection != blank
+    assign list = s.collection.products
+  endif
+  assign links = section.blocks | where: 'type', 'collection'
+  assign layout = s.layout
+  if layout == 'feature' and s.image == blank
+    assign layout = 'grid'
+  endif
+  case layout
+    when 'aside'
+      assign cols = 3
+      assign sizes = '(min-width: 1400px) 300px, (min-width: 1024px) 22vw, (min-width: 750px) 45vw, 46vw'
+    when 'feature'
+      assign cols = 2
+      assign sizes = '(min-width: 1400px) 330px, (min-width: 1024px) 24vw, (min-width: 750px) 45vw, 46vw'
+    else
+      assign cols = 4
+      assign sizes = '(min-width: 1400px) 330px, (min-width: 1024px) 23vw, (min-width: 750px) 45vw, 46vw'
+  endcase
+-%}
+{%- capture link_list -%}
+  {%- for block in links -%}
+    {%- assign c = block.settings.collection -%}
+    {%- if c == blank or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+    {%- liquid
+      assign min_price = nil
+      for p in c.products limit: 50
+        if min_price == nil or p.price_min < min_price
+          assign min_price = p.price_min
+        endif
+      endfor
+      assign min_fmt = min_price | money_without_trailing_zeros
+    -%}
+    <li class="fp-links__item" {{ block.shopify_attributes }}>
+      <a class="fp-link" href="{{ c.url }}">
+        <span class="fp-link__title">{{ block.settings.label | default: c.title }}</span>
+        {%- if layout == 'top' and block.settings.text != blank -%}<span class="fp-link__text">{{ block.settings.text }}</span>{%- endif -%}
+        <span class="fp-link__meta">{{ 'general.models' | t: count: c.products_count }}{% if s.show_from_price %} · {{ 'product.from_price' | t: price: min_fmt }}{% endif %}</span>
+        {%- render 'icon', icon: 'arrow' -%}
+      </a>
+    </li>
+  {%- endfor -%}
+{%- endcapture -%}
+<section class="section fp fp--{{ layout }}{% if s.image_right %} fp--img-right{% endif %}" aria-labelledby="fp-{{ section.id }}">
+  <div class="wrap">
+    <div class="fp__layout">
+      <div class="fp__head">
+        <div class="fp__titles">
+          {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+          <h2 class="h2" id="fp-{{ section.id }}">{{ s.heading }}</h2>
+          {%- if s.text != blank -%}<p class="fp__text">{{ s.text }}</p>{%- endif -%}
+        </div>
+        {%- if link_list != blank and layout != 'top' -%}
+          <ul class="fp-links" role="list">{{ link_list }}</ul>
+        {%- endif -%}
+        {%- if s.link_label != blank and s.link_url != blank -%}
+          <a class="link-arrow fp__all" href="{{ s.link_url }}">{{ s.link_label }} {% render 'icon', icon: 'arrow' %}</a>
+        {%- endif -%}
+      </div>
+      {%- if link_list != blank and layout == 'top' -%}
+        <ul class="fp-links fp-links--row" role="list">{{ link_list }}</ul>
+      {%- endif -%}
+      <div class="fp__body">
+        {%- if layout == 'feature' -%}
+          <figure class="fp__feature" style="--focal: {{ s.image.presentation.focal_point | default: '50% 50%' }}">
+            {%- render 'media', image: s.image, sizes: '(min-width: 1400px) 640px, (min-width: 1024px) 45vw, 100vw', class: 'fp__feature-img', alt: s.image.alt -%}
+            {%- if s.caption_product != blank -%}
+              {%- assign cp = s.caption_product -%}
+              <figcaption class="fp__caption">{{ 'header.in_picture' | t }} : <a href="{{ cp.url }}">{{ cp.type | downcase }} {{ cp.metafields.misofa.modele.value | default: cp.title }}</a></figcaption>
+            {%- endif -%}
+          </figure>
+        {%- endif -%}
+        {%- if list != blank -%}
+          <ul class="grid fp__grid fp__grid--{{ cols }}" role="list">
+            {%- for p in list limit: s.limit -%}
+              <li>{% render 'product-card', product: p, sizes: sizes, loading: 'lazy' %}</li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Pièces à la une",
+  "class": "shopify-section--fp",
+  "settings": [
+    { "type": "select", "id": "layout", "label": "Composition", "default": "grid", "options": [
+      { "value": "grid", "label": "Grille (4 colonnes)" },
+      { "value": "top", "label": "Collections en ligne, puis grille" },
+      { "value": "aside", "label": "Collections en colonne, grille à côté" },
+      { "value": "feature", "label": "Photo d’intérieur et 4 pièces" }
+    ] },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "La sélection MISOFA" },
+    { "type": "text", "id": "text", "label": "Phrase courte" },
+    { "type": "header", "content": "Pièces" },
+    { "type": "product_list", "id": "products", "label": "Pièces choisies une à une", "limit": 12, "info": "Choisissez des pièces qui ne figurent pas déjà dans une autre section de la page." },
+    { "type": "collection", "id": "collection", "label": "Ou les premières pièces d’une collection" },
+    { "type": "range", "id": "limit", "label": "Nombre de pièces affichées", "min": 2, "max": 12, "step": 1, "default": 8 },
+    { "type": "header", "content": "Photo (composition « Photo d’intérieur »)" },
+    { "type": "image_picker", "id": "image", "label": "Photo d’intérieur" },
+    { "type": "product", "id": "caption_product", "label": "Pièce visible sur la photo", "info": "Affiche « En photo : … » avec un lien. Seulement si la pièce est bien celle de la photo." },
+    { "type": "checkbox", "id": "image_right", "label": "Photo à droite", "default": false },
+    { "type": "header", "content": "Liens" },
+    { "type": "checkbox", "id": "show_from_price", "label": "Afficher le prix « À partir de » des collections", "default": true },
+    { "type": "text", "id": "link_label", "label": "Lien sous le titre" },
+    { "type": "url", "id": "link_url", "label": "Adresse du lien" }
+  ],
+  "blocks": [
+    { "type": "collection", "name": "Collection", "settings": [
+      { "type": "collection", "id": "collection", "label": "Collection" },
+      { "type": "text", "id": "label", "label": "Libellé" },
+      { "type": "text", "id": "text", "label": "Phrase (composition « Collections en ligne »)" }
+    ] }
+  ],
+  "max_blocks": 8,
+  "presets": [ { "name": "Pièces à la une" } ]
+}
+{% endschema %}

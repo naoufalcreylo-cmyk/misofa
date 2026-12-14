@@ -1,5 +1,6 @@
 // Fills the sheet-photo URLs of the product CSV once the photos are uploaded to Shopify (Content > Files).
-//   1. Upload every media/misofa-image*.jpg to Shopify Files (keep the file names).
+//   1. Upload to Shopify Files (keep the file names) every media/ file the CSV names: the sheet photos
+//      (misofa-image*.jpg) and the white product images (white-*.jpg, tools/make-white-images.js).
 //   2. Copy the URL of one of them, e.g. https://cdn.shopify.com/s/files/1/0123/4567/8901/files/misofa-image10.jpg
 //   3. node tools/apply-files-base.js "https://cdn.shopify.com/s/files/1/0123/4567/8901/files/"
 //   -> catalog/shopify-products.ready.csv (the source CSV is left untouched; the import uses the .ready file)

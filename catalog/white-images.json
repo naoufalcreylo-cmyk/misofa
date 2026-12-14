@@ -1,0 +1,3005 @@
+[
+ {
+  "handle": "salon-puzzle",
+  "src": "misofa-image10.jpg",
+  "white": "white-misofa-image10.jpg",
+  "canvas": "1056x792",
+  "backdrop": "241,241,241",
+  "scale": 1
+ },
+ {
+  "handle": "salon-elite",
+  "src": "misofa-image3.jpg",
+  "white": "white-misofa-image3.jpg",
+  "canvas": "1052x789",
+  "backdrop": "245,245,244",
+  "scale": 1
+ },
+ {
+  "handle": "salon-charmy",
+  "src": "misofa-image2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-karen",
+  "src": "misofa-image6.jpg",
+  "white": "white-misofa-image6.jpg",
+  "canvas": "980x735",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "salon-betty",
+  "src": "misofa-image9.jpg",
+  "white": "white-misofa-image9.jpg",
+  "canvas": "1064x798",
+  "backdrop": "222,222,222",
+  "scale": 1
+ },
+ {
+  "handle": "salon-betty",
+  "src": "site-15677_0.jpg",
+  "white": "white-site-15677_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.98
+ },
+ {
+  "handle": "salon-betty",
+  "src": "site-15677_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-betty",
+  "src": "site-15677_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-betty",
+  "src": "site-15677_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-betty",
+  "src": "site-15677_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-me-time-gm",
+  "src": "misofa-image8.jpg",
+  "white": "white-misofa-image8.jpg",
+  "canvas": "1060x795",
+  "backdrop": "238,238,238",
+  "scale": 1
+ },
+ {
+  "handle": "salon-viera",
+  "src": "misofa-image5.jpg",
+  "white": "white-misofa-image5.jpg",
+  "canvas": "1056x792",
+  "backdrop": "218,220,222",
+  "scale": 1
+ },
+ {
+  "handle": "salon-viera",
+  "src": "site-15652_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-viera",
+  "src": "site-15652_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-viera",
+  "src": "site-15652_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-viera",
+  "src": "site-15652_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-bentley",
+  "src": "misofa-image11.jpg",
+  "white": "white-misofa-image11.jpg",
+  "canvas": "1092x819",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "salon-arno",
+  "src": "misofa-image7.jpg",
+  "skipped": "piece touches the frame: right"
+ },
+ {
+  "handle": "salon-arno",
+  "src": "site-15644_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-arno",
+  "src": "site-15644_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-arno",
+  "src": "site-15644_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-arno",
+  "src": "site-15644_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-loren",
+  "src": "misofa-image33.jpg",
+  "white": "white-misofa-image33.jpg",
+  "canvas": "1084x813",
+  "backdrop": "239,239,238",
+  "scale": 1
+ },
+ {
+  "handle": "salon-loren",
+  "src": "site-15725_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-loren",
+  "src": "site-15725_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-loren",
+  "src": "site-15725_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-loren",
+  "src": "site-15725_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-hollywood",
+  "src": "misofa-image40.jpg",
+  "white": "white-misofa-image40.jpg",
+  "canvas": "1108x831",
+  "backdrop": "238,238,238",
+  "scale": 1
+ },
+ {
+  "handle": "salon-balero-gm",
+  "src": "misofa-image23.jpg",
+  "white": "white-misofa-image23.jpg",
+  "canvas": "1064x798",
+  "backdrop": "245,245,245",
+  "scale": 1
+ },
+ {
+  "handle": "salon-me-time",
+  "src": "misofa-image32.jpg",
+  "skipped": "source too small (299x185, would need a 308px canvas)"
+ },
+ {
+  "handle": "salon-me-time",
+  "src": "site-15701_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-me-time",
+  "src": "site-15701_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-me-time",
+  "src": "site-15701_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-me-time",
+  "src": "site-15701_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "misofa-image20.jpg",
+  "white": "white-misofa-image20.jpg",
+  "canvas": "1040x780",
+  "backdrop": "241,241,241",
+  "scale": 1
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "site-15660_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "site-15660_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "site-15660_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "site-15660_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-l",
+  "src": "site-15660_5.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-orlando",
+  "src": "misofa-image52.jpg",
+  "white": "white-misofa-image52.jpg",
+  "canvas": "1568x1176",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "salon-orlando",
+  "src": "site-15686_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-orlando",
+  "src": "site-15686_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-orlando",
+  "src": "site-15686_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-limou-pm",
+  "src": "misofa-image13.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-legno",
+  "src": "misofa-image21.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-limou-gm",
+  "src": "misofa-image45.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-balero-pm",
+  "src": "misofa-image15.jpg",
+  "white": "white-misofa-image15.jpg",
+  "canvas": "1232x924",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "salon-balero-pm",
+  "src": "site-17769_0.jpg",
+  "skipped": "piece touches the frame: right"
+ },
+ {
+  "handle": "salon-balero-u",
+  "src": "misofa-image25.jpg",
+  "white": "white-misofa-image25.jpg",
+  "canvas": "1116x837",
+  "backdrop": "229,229,229",
+  "scale": 1
+ },
+ {
+  "handle": "salon-divano-en-u",
+  "src": "site-17814_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-en-u",
+  "src": "site-17814_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-divano-en-u",
+  "src": "site-17814_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-orlando-u",
+  "src": "misofa-image16.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "misofa-image43.jpg",
+  "white": "white-misofa-image43.jpg",
+  "canvas": "1576x1182",
+  "backdrop": "248,248,248",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_5.jpg",
+  "white": "white-site-15393_5.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.84
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_6.jpg",
+  "white": "white-site-15393_6.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.77
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_7.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-origa",
+  "src": "site-15393_8.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-osaka",
+  "src": "misofa-image24.jpg",
+  "white": "white-misofa-image24.jpg",
+  "canvas": "1544x1158",
+  "backdrop": "245,245,244",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-osaka",
+  "src": "site-17849_0.jpg",
+  "white": "white-site-17849_0.jpg",
+  "canvas": "1544x1158",
+  "backdrop": "245,245,244",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-loop-rond",
+  "src": "misofa-image36.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-loop-rond",
+  "src": "site-15349_0.jpg",
+  "white": "white-site-15349_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "253,253,253",
+  "scale": 0.94
+ },
+ {
+  "handle": "chaise-loop-rond",
+  "src": "site-15349_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-loop-rond",
+  "src": "site-15349_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-mila",
+  "src": "misofa-image26.jpg",
+  "white": "white-misofa-image26.jpg",
+  "canvas": "1572x1179",
+  "backdrop": "234,233,228",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "misofa-image42.jpg",
+  "skipped": "piece touches the frame: left"
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "site-15255_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "site-15255_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "site-15255_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "site-15255_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-dalia",
+  "src": "site-15255_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-kyoto",
+  "src": "misofa-image31.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-kyoto",
+  "src": "site-17828_0.jpg",
+  "white": "white-site-17828_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.89
+ },
+ {
+  "handle": "chaise-kyoto",
+  "src": "site-17828_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "misofa-image12.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "site-15385_0.jpg",
+  "white": "white-site-15385_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.76
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "site-15385_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "site-15385_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "site-15385_3.jpg",
+  "skipped": "source too small (300x300, would need a 476px canvas)"
+ },
+ {
+  "handle": "chaise-vita",
+  "src": "site-15385_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-warren",
+  "src": "misofa-image17.jpg",
+  "white": "white-misofa-image17.jpg",
+  "canvas": "1420x1065",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-warren",
+  "src": "site-15423_0.jpg",
+  "skipped": "source too small (300x300, would need a 484px canvas)"
+ },
+ {
+  "handle": "chaise-warren",
+  "src": "site-15423_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-warren",
+  "src": "site-15423_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-warren",
+  "src": "site-15423_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "misofa-image38.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "site-15356_0.jpg",
+  "white": "white-site-15356_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.89
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "site-15356_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "site-15356_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "site-15356_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-clara",
+  "src": "site-15356_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-elvano",
+  "src": "misofa-image19.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-elvano",
+  "src": "site-17841_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-como",
+  "src": "misofa-image86.jpg",
+  "white": "white-misofa-image86.jpg",
+  "canvas": "1088x816",
+  "backdrop": "234,234,234",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-vivo",
+  "src": "misofa-image30.jpg",
+  "white": "white-misofa-image30.jpg",
+  "canvas": "1224x918",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-vivo",
+  "src": "site-15295_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vivo",
+  "src": "site-15295_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vivo",
+  "src": "site-15295_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-vivo",
+  "src": "site-15295_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-boss",
+  "src": "misofa-image14.jpg",
+  "skipped": "source too small (330x254, would need a 392px canvas)"
+ },
+ {
+  "handle": "chaise-elio",
+  "src": "misofa-image48.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-elio",
+  "src": "site-17836_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-cady",
+  "src": "site-17832_0.jpg",
+  "white": "white-site-17832_0.jpg",
+  "canvas": "1372x1029",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-cady",
+  "src": "site-17832_2.jpg",
+  "white": "white-site-17832_2.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-cady",
+  "src": "site-17832_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-cady",
+  "src": "site-17832_4.jpg",
+  "white": "white-site-17832_4.jpg",
+  "canvas": "1100x825",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-cady",
+  "src": "misofa-image41.jpg",
+  "white": "white-misofa-image41.jpg",
+  "canvas": "1312x984",
+  "backdrop": "245,245,245",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-mila-en-metal",
+  "src": "misofa-image70.jpg",
+  "white": "white-misofa-image70.jpg",
+  "canvas": "824x618",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "chaise-roma",
+  "src": "misofa-image83.jpg",
+  "white": "white-misofa-image83.jpg",
+  "canvas": "1492x1119",
+  "backdrop": "229,229,229",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-hexagone",
+  "src": "misofa-image18.jpg",
+  "white": "white-misofa-image18.jpg",
+  "canvas": "1436x1077",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-valia",
+  "src": "misofa-image56.jpg",
+  "white": "white-misofa-image56.jpg",
+  "canvas": "1516x1137",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-nelly",
+  "src": "misofa-image49.jpg",
+  "white": "white-misofa-image49.jpg",
+  "canvas": "1020x765",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-lunela",
+  "src": "misofa-image39.jpg",
+  "white": "white-misofa-image39.jpg",
+  "canvas": "1564x1173",
+  "backdrop": "237,237,239",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-lunela",
+  "src": "site-17749_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-enzo",
+  "src": "misofa-image37.jpg",
+  "white": "white-misofa-image37.jpg",
+  "canvas": "1288x966",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-enzo",
+  "src": "site-16422_0.jpg",
+  "white": "white-site-16422_0.jpg",
+  "canvas": "1288x966",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-enzo",
+  "src": "site-16422_1.jpg",
+  "white": "white-site-16422_1.jpg",
+  "canvas": "1288x966",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-enzo",
+  "src": "site-16422_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-enzo",
+  "src": "site-16422_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-fyona",
+  "src": "misofa-image47.jpg",
+  "white": "white-misofa-image47.jpg",
+  "canvas": "1308x981",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-fyona",
+  "src": "site-16595_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-fyona",
+  "src": "site-16595_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-fyona",
+  "src": "site-16595_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-leny",
+  "src": "misofa-image54.jpg",
+  "white": "white-misofa-image54.jpg",
+  "canvas": "1444x1083",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-madera",
+  "src": "misofa-image34.jpg",
+  "white": "white-misofa-image34.jpg",
+  "canvas": "1224x918",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-opera",
+  "src": "misofa-image98.jpg",
+  "white": "white-misofa-image98.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "234,233,231",
+  "scale": 0.82
+ },
+ {
+  "handle": "table-basse-mariah",
+  "src": "misofa-image71.jpg",
+  "white": "white-misofa-image71.jpg",
+  "canvas": "1456x1092",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-mariah",
+  "src": "misofa-image35.jpg",
+  "white": "white-misofa-image35.jpg",
+  "canvas": "1132x849",
+  "backdrop": "245,245,245",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "misofa-image69.jpg",
+  "skipped": "piece touches the frame: left"
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "site-16414_0.jpg",
+  "white": "white-site-16414_0.jpg",
+  "canvas": "1496x1122",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "site-16414_1.jpg",
+  "white": "white-site-16414_1.jpg",
+  "canvas": "1496x1122",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "site-16414_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "site-16414_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-opale",
+  "src": "misofa-image114.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-olisa",
+  "src": "misofa-image22.jpg",
+  "skipped": "source too small (229x158, would need a 244px canvas)"
+ },
+ {
+  "handle": "table-basse-harmony-2",
+  "src": "misofa-image59.jpg",
+  "white": "white-misofa-image59.jpg",
+  "canvas": "1120x840",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-treflo",
+  "src": "misofa-image53.jpg",
+  "white": "white-misofa-image53.jpg",
+  "canvas": "1132x849",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-vega",
+  "src": "misofa-image51.jpg",
+  "white": "white-misofa-image51.jpg",
+  "canvas": "1416x1062",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-harmony-ronde-1",
+  "src": "misofa-image27.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-harmony-ronde-1",
+  "src": "site-16715_0.jpg",
+  "white": "white-site-16715_0.jpg",
+  "canvas": "1288x966",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-harmony-ronde-1",
+  "src": "site-16715_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-arcano",
+  "src": "misofa-image28.jpg",
+  "white": "white-misofa-image28.jpg",
+  "canvas": "1268x951",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-arcano",
+  "src": "misofa-image100.jpg",
+  "skipped": "source too small (291x174, would need a 380px canvas)"
+ },
+ {
+  "handle": "table-basse-arcano",
+  "src": "misofa-image95.jpg",
+  "white": "white-misofa-image95.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "248,248,247",
+  "scale": 0.92
+ },
+ {
+  "handle": "table-basse-scala",
+  "src": "misofa-image46.jpg",
+  "skipped": "piece touches the frame: bottom"
+ },
+ {
+  "handle": "table-basse-scala",
+  "src": "site-16535_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-scala",
+  "src": "site-16535_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-scala",
+  "src": "site-16535_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-scala",
+  "src": "site-16535_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-gloria",
+  "src": "misofa-image44.jpg",
+  "skipped": "source too small (260x173, would need a 264px canvas)"
+ },
+ {
+  "handle": "table-basse-gloria",
+  "src": "misofa-image29.jpg",
+  "white": "white-misofa-image29.jpg",
+  "canvas": "1544x1158",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-virola",
+  "src": "misofa-image61.jpg",
+  "white": "white-misofa-image61.jpg",
+  "canvas": "1480x1110",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-virola",
+  "src": "site-16450_0.jpg",
+  "white": "white-site-16450_0.jpg",
+  "canvas": "1480x1110",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-virola",
+  "src": "site-16450_1.jpg",
+  "white": "white-site-16450_1.jpg",
+  "canvas": "1480x1110",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-virola",
+  "src": "site-16450_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-virola",
+  "src": "site-16450_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-galet-1",
+  "src": "misofa-image112.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-galet-2",
+  "src": "misofa-image112.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-galet-3",
+  "src": "misofa-image112.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-sheny",
+  "src": "misofa-image58.jpg",
+  "white": "white-misofa-image58.jpg",
+  "canvas": "1468x1101",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-sheny",
+  "src": "site-16518_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-sheny",
+  "src": "site-16518_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-sheny",
+  "src": "site-16518_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-denise",
+  "src": "misofa-image81.jpg",
+  "white": "white-misofa-image81.jpg",
+  "canvas": "1400x1050",
+  "backdrop": "237,237,237",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-denise",
+  "src": "site-16584_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-denise",
+  "src": "site-16584_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-block",
+  "src": "misofa-image55.jpg",
+  "white": "white-misofa-image55.jpg",
+  "canvas": "1240x930",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-block",
+  "src": "site-16614_0.jpg",
+  "white": "white-site-16614_0.jpg",
+  "canvas": "1348x1011",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-block",
+  "src": "site-16614_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-block",
+  "src": "site-16614_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-block",
+  "src": "site-16614_4.jpg",
+  "white": "white-site-16614_4.jpg",
+  "canvas": "1348x1011",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-step",
+  "src": "misofa-image60.jpg",
+  "skipped": "source too small (276x154, would need a 300px canvas)"
+ },
+ {
+  "handle": "table-basse-linea",
+  "src": "misofa-image72.jpg",
+  "skipped": "piece touches the frame: bottom"
+ },
+ {
+  "handle": "table-basse-prada",
+  "src": "misofa-image50.jpg",
+  "white": "white-misofa-image50.jpg",
+  "canvas": "1292x969",
+  "backdrop": "241,241,240",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "misofa-image104.jpg",
+  "white": "white-misofa-image104.jpg",
+  "canvas": "1112x834",
+  "backdrop": "246,246,246",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "site-15517_0.jpg",
+  "skipped": "piece touches the frame: bottom"
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "site-15517_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "site-15517_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "site-15517_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-manhattan",
+  "src": "site-15517_4.jpg",
+  "skipped": "piece touches the frame: bottom"
+ },
+ {
+  "handle": "table-a-manger-boheme",
+  "src": "misofa-image78.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-diva",
+  "src": "misofa-image82.jpg",
+  "white": "white-misofa-image82.jpg",
+  "canvas": "1416x1062",
+  "backdrop": "228,228,227",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-diva",
+  "src": "site-15570_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-diva",
+  "src": "site-15570_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-diva",
+  "src": "site-15570_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-diva",
+  "src": "misofa-image77.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-illy",
+  "src": "misofa-image85.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-lucia",
+  "src": "misofa-image64.jpg",
+  "white": "white-misofa-image64.jpg",
+  "canvas": "1324x993",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-clara",
+  "src": "misofa-image74.jpg",
+  "white": "white-misofa-image74.jpg",
+  "canvas": "1248x936",
+  "backdrop": "231,231,231",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-clara",
+  "src": "misofa-image75.jpg",
+  "white": "white-misofa-image75.jpg",
+  "canvas": "1052x789",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-syra",
+  "src": "misofa-image57.jpg",
+  "white": "white-misofa-image57.jpg",
+  "canvas": "976x732",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-venise",
+  "src": "misofa-image62.jpg",
+  "white": "white-misofa-image62.jpg",
+  "canvas": "1216x912",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-echec",
+  "src": "misofa-image67.jpg",
+  "white": "white-misofa-image67.jpg",
+  "canvas": "1072x804",
+  "backdrop": "242,242,242",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "misofa-image106.jpg",
+  "white": "white-misofa-image106.jpg",
+  "canvas": "1096x822",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "site-15508_0.jpg",
+  "white": "white-site-15508_0.jpg",
+  "canvas": "1508x1131",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "site-15508_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "site-15508_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "site-15508_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-treflo",
+  "src": "site-15508_4.jpg",
+  "white": "white-site-15508_4.jpg",
+  "canvas": "1508x1131",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "misofa-image87.jpg",
+  "white": "white-misofa-image87.jpg",
+  "canvas": "1196x897",
+  "backdrop": "229,229,227",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15603_0.jpg",
+  "white": "white-site-15603_0.jpg",
+  "canvas": "1320x990",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15603_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15603_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15603_3.jpg",
+  "white": "white-site-15603_3.jpg",
+  "canvas": "1320x990",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15603_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15591_0.jpg",
+  "white": "white-site-15591_0.jpg",
+  "canvas": "1448x1086",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15591_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15591_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15591_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "site-15591_4.jpg",
+  "white": "white-site-15591_4.jpg",
+  "canvas": "1448x1086",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-zenith",
+  "src": "misofa-image80.jpg",
+  "white": "white-misofa-image80.jpg",
+  "canvas": "1052x789",
+  "backdrop": "253,253,253",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-boheme-ronde",
+  "src": "misofa-image68.jpg",
+  "skipped": "piece touches the frame: right"
+ },
+ {
+  "handle": "table-a-manger-clara-ronde",
+  "src": "misofa-image105.jpg",
+  "white": "white-misofa-image105.jpg",
+  "canvas": "1188x891",
+  "backdrop": "246,246,246",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-syra-pm",
+  "src": "misofa-image65.jpg",
+  "white": "white-misofa-image65.jpg",
+  "canvas": "1232x924",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-area",
+  "src": "misofa-image88.jpg",
+  "white": "white-misofa-image88.jpg",
+  "canvas": "1164x873",
+  "backdrop": "249,249,248",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-area",
+  "src": "site-15481_0.jpg",
+  "skipped": "piece touches the frame: left,right"
+ },
+ {
+  "handle": "table-a-manger-area",
+  "src": "site-15481_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-area",
+  "src": "site-15481_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-area",
+  "src": "site-15481_3.jpg",
+  "skipped": "piece touches the frame: left,right"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "misofa-image74.jpg",
+  "white": "white-misofa-image74.jpg",
+  "canvas": "1248x936",
+  "backdrop": "231,231,231",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_0.jpg",
+  "skipped": "piece touches the frame: right"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-opale",
+  "src": "site-17505_5.jpg",
+  "skipped": "piece touches the frame: right"
+ },
+ {
+  "handle": "table-a-manger-briella",
+  "src": "misofa-image79.jpg",
+  "white": "white-misofa-image79.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "245,245,244",
+  "scale": 0.91
+ },
+ {
+  "handle": "table-a-manger-briella",
+  "src": "site-15499_0.jpg",
+  "white": "white-site-15499_0.jpg",
+  "canvas": "1424x1068",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-briella",
+  "src": "site-15499_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-briella",
+  "src": "site-15499_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-briella",
+  "src": "site-15499_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "misofa-image73.jpg",
+  "white": "white-misofa-image73.jpg",
+  "canvas": "1288x966",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_0.jpg",
+  "white": "white-site-15544_0.jpg",
+  "canvas": "1264x948",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-flavia",
+  "src": "site-15544_5.jpg",
+  "white": "white-site-15544_5.jpg",
+  "canvas": "1264x948",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-d-appoint-hexagone",
+  "src": "misofa-image117.jpg",
+  "white": "white-misofa-image117.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "244,244,244",
+  "scale": 0.92
+ },
+ {
+  "handle": "table-d-appoint-zeno-gm",
+  "src": "misofa-image84.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-zeno-pm",
+  "src": "misofa-image84.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-mariah",
+  "src": "misofa-image113.jpg",
+  "white": "white-misofa-image113.jpg",
+  "canvas": "1068x801",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "table-d-appoint-denise",
+  "src": "misofa-image90.jpg",
+  "white": "white-misofa-image90.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "238,238,238",
+  "scale": 0.87
+ },
+ {
+  "handle": "table-d-appoint-denise",
+  "src": "site-16655_0.jpg",
+  "white": "white-site-16655_0.jpg",
+  "canvas": "1372x1029",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-d-appoint-denise",
+  "src": "site-16655_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-denise",
+  "src": "site-16655_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "misofa-image111.jpg",
+  "white": "white-misofa-image111.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "253,253,254",
+  "scale": 0.95
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_0.jpg",
+  "white": "white-site-16438_0.jpg",
+  "canvas": "1352x1014",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_2.jpg",
+  "white": "white-site-16438_2.jpg",
+  "canvas": "1352x1014",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_5.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_6.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-star",
+  "src": "site-16438_7.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-noya-gm",
+  "src": "misofa-image76.jpg",
+  "white": "white-misofa-image76.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "234,234,234",
+  "scale": 0.97
+ },
+ {
+  "handle": "table-d-appoint-noya-pm",
+  "src": "misofa-image76.jpg",
+  "white": "white-misofa-image76.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "234,234,234",
+  "scale": 0.97
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "misofa-image109.jpg",
+  "white": "white-misofa-image109.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.81
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "site-16694_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "site-16694_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "site-16559_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "site-16559_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "site-16559_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-jasmin",
+  "src": "misofa-image116.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-valia",
+  "src": "misofa-image99.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-vega",
+  "src": "misofa-image92.jpg",
+  "white": "white-misofa-image92.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.92
+ },
+ {
+  "handle": "table-d-appoint-vega",
+  "src": "site-16734_0.jpg",
+  "white": "white-site-16734_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.97
+ },
+ {
+  "handle": "table-d-appoint-vega",
+  "src": "site-16734_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-vega",
+  "src": "site-16734_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-sandro",
+  "src": "misofa-image107.jpg",
+  "white": "white-misofa-image107.jpg",
+  "canvas": "1420x1065",
+  "backdrop": "254,253,255",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-bari",
+  "src": "misofa-image93.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-calyra",
+  "src": "misofa-image118.jpg",
+  "white": "white-misofa-image118.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "249,249,249",
+  "scale": 0.97
+ },
+ {
+  "handle": "buffet-calyra",
+  "src": "site-15944_0.jpg",
+  "white": "white-site-15944_0.jpg",
+  "canvas": "1476x1107",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-calyra",
+  "src": "site-15944_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-calyra",
+  "src": "site-15944_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "meuble-tv-abelia",
+  "src": "misofa-image121.jpg",
+  "white": "white-misofa-image121.jpg",
+  "canvas": "984x738",
+  "backdrop": "247,247,247",
+  "scale": 1
+ },
+ {
+  "handle": "meuble-tv-abelia",
+  "src": "site-15922_0.jpg",
+  "white": "white-site-15922_0.jpg",
+  "canvas": "984x738",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "meuble-tv-abelia",
+  "src": "site-15922_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "meuble-tv-abelia",
+  "src": "site-15922_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "meuble-tv-abelia",
+  "src": "site-15922_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-nicola",
+  "src": "misofa-image101.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-orga",
+  "src": "misofa-image115.jpg",
+  "skipped": "source missing"
+ },
+ {
+  "handle": "buffet-orga",
+  "src": "site-15906_0.jpg",
+  "white": "white-site-15906_0.jpg",
+  "canvas": "1448x1086",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-orga",
+  "src": "site-15906_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-orga",
+  "src": "site-15906_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-orga",
+  "src": "site-15906_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-cezar",
+  "src": "misofa-image110.jpg",
+  "white": "white-misofa-image110.jpg",
+  "canvas": "1304x978",
+  "backdrop": "239,239,239",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-irony",
+  "src": "misofa-image120.jpg",
+  "white": "white-misofa-image120.jpg",
+  "canvas": "1492x1119",
+  "backdrop": "238,238,238",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-pyramide",
+  "src": "misofa-image119.jpg",
+  "skipped": "piece touches the frame: left"
+ },
+ {
+  "handle": "meuble-tv-pyramide",
+  "src": "misofa-image96.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-wavy",
+  "src": "misofa-image94.jpg",
+  "white": "white-misofa-image94.jpg",
+  "canvas": "1164x873",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "console-wavy",
+  "src": "site-16346_0.jpg",
+  "white": "white-site-16346_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.87
+ },
+ {
+  "handle": "console-wavy",
+  "src": "site-16346_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "buffet-lunara",
+  "src": "misofa-image91.jpg",
+  "white": "white-misofa-image91.jpg",
+  "canvas": "1156x867",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "buffet-lunara",
+  "src": "site-16690_0.jpg",
+  "white": "white-site-16690_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.84
+ },
+ {
+  "handle": "buffet-lunara",
+  "src": "site-16690_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-snow",
+  "src": "site-17883_0.jpg",
+  "white": "white-site-17883_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "236,236,236",
+  "scale": 0.57
+ },
+ {
+  "handle": "fauteuil-snow",
+  "src": "site-17883_1.jpg",
+  "white": "white-site-17883_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "236,236,236",
+  "scale": 0.57
+ },
+ {
+  "handle": "fauteuil-serenity",
+  "src": "site-17879_0.jpg",
+  "white": "white-site-17879_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.44
+ },
+ {
+  "handle": "fauteuil-serenity",
+  "src": "site-17879_1.jpg",
+  "white": "white-site-17879_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.44
+ },
+ {
+  "handle": "fauteuil-serenity",
+  "src": "site-17879_2.jpg",
+  "white": "white-site-17879_2.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.43
+ },
+ {
+  "handle": "fauteuil-bono",
+  "src": "site-17875_0.jpg",
+  "skipped": "piece touches the frame: left,right"
+ },
+ {
+  "handle": "fauteuil-bono",
+  "src": "site-17875_1.jpg",
+  "skipped": "piece touches the frame: left,right"
+ },
+ {
+  "handle": "chaise-altea",
+  "src": "site-17845_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "chaise-altea",
+  "src": "site-17845_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-elite-3-places",
+  "src": "site-17765_0.jpg",
+  "white": "white-site-17765_0.jpg",
+  "canvas": "1224x918",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-elite-3-places",
+  "src": "site-17765_1.jpg",
+  "white": "white-site-17765_1.jpg",
+  "canvas": "1224x918",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "fauteuil-elite-1-place",
+  "src": "site-17761_0.jpg",
+  "white": "white-site-17761_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.91
+ },
+ {
+  "handle": "fauteuil-elite-1-place",
+  "src": "site-17761_1.jpg",
+  "white": "white-site-17761_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.91
+ },
+ {
+  "handle": "abat-jour",
+  "src": "site-17009_0.jpg",
+  "white": "white-site-17009_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.88
+ },
+ {
+  "handle": "abat-jour",
+  "src": "site-17009_1.jpg",
+  "white": "white-site-17009_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.88
+ },
+ {
+  "handle": "abat-jour",
+  "src": "site-17009_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-clara",
+  "src": "site-16756_0.jpg",
+  "white": "white-site-16756_0.jpg",
+  "canvas": "1484x1113",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-clara",
+  "src": "site-16756_1.jpg",
+  "white": "white-site-16756_1.jpg",
+  "canvas": "1484x1113",
+  "backdrop": "254,254,254",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-clara",
+  "src": "site-16756_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-marea",
+  "src": "site-16747_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-marea",
+  "src": "site-16747_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-marea",
+  "src": "site-16747_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-marea",
+  "src": "site-16747_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-marea",
+  "src": "site-16747_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-smart-duo",
+  "src": "site-16720_0.jpg",
+  "white": "white-site-16720_0.jpg",
+  "canvas": "1352x1014",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-smart-duo",
+  "src": "site-16720_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-smart-duo",
+  "src": "site-16720_2.jpg",
+  "white": "white-site-16720_2.jpg",
+  "canvas": "1352x1014",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-basse-smart-duo",
+  "src": "site-16720_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-enoki",
+  "src": "site-16706_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-enoki",
+  "src": "site-16706_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-enoki",
+  "src": "site-16706_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-maria",
+  "src": "site-16667_0.jpg",
+  "white": "white-site-16667_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.82
+ },
+ {
+  "handle": "console-maria",
+  "src": "site-16667_1.jpg",
+  "white": "white-site-16667_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.82
+ },
+ {
+  "handle": "console-maria",
+  "src": "site-16667_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-basse-stella",
+  "src": "site-16628_0.jpg",
+  "white": "white-site-16628_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.85
+ },
+ {
+  "handle": "table-basse-stella",
+  "src": "site-16628_1.jpg",
+  "white": "white-site-16628_1.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.85
+ },
+ {
+  "handle": "table-basse-stella",
+  "src": "site-16628_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-moon",
+  "src": "site-16463_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-moon",
+  "src": "site-16463_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-moon",
+  "src": "site-16463_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-d-appoint-moon",
+  "src": "site-16463_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-luxio",
+  "src": "site-16395_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-luxio",
+  "src": "site-16395_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-luxio",
+  "src": "site-16395_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-luxio",
+  "src": "site-16395_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-1",
+  "src": "site-16387_0.jpg",
+  "white": "white-site-16387_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.89
+ },
+ {
+  "handle": "table-de-chevet-fancy-1",
+  "src": "site-16387_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-1",
+  "src": "site-16387_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-1",
+  "src": "site-16387_3.jpg",
+  "white": "white-site-16387_3.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.89
+ },
+ {
+  "handle": "table-de-chevet-fancy-1",
+  "src": "site-16387_4.jpg",
+  "white": "white-site-16387_4.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.89
+ },
+ {
+  "handle": "table-de-chevet-nico",
+  "src": "site-16378_0.jpg",
+  "white": "white-site-16378_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.77
+ },
+ {
+  "handle": "table-de-chevet-nico",
+  "src": "site-16378_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-nico",
+  "src": "site-16378_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-nico",
+  "src": "site-16378_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-nico",
+  "src": "site-16378_4.jpg",
+  "white": "white-site-16378_4.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.8
+ },
+ {
+  "handle": "table-de-chevet-oscar",
+  "src": "site-16371_0.jpg",
+  "white": "white-site-16371_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.84
+ },
+ {
+  "handle": "table-de-chevet-oscar",
+  "src": "site-16371_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-oscar",
+  "src": "site-16371_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy2",
+  "src": "site-16365_0.jpg",
+  "white": "white-site-16365_0.jpg",
+  "canvas": "1336x1002",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-de-chevet-fancy2",
+  "src": "site-16365_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy2",
+  "src": "site-16365_2.jpg",
+  "white": "white-site-16365_2.jpg",
+  "canvas": "1336x1002",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-de-chevet-fancy-4",
+  "src": "site-16359_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-4",
+  "src": "site-16359_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-3",
+  "src": "site-16352_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-3",
+  "src": "site-16352_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-de-chevet-fancy-3",
+  "src": "site-16352_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-butterfly",
+  "src": "site-16214_0.jpg",
+  "white": "white-site-16214_0.jpg",
+  "canvas": "1308x981",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "lit-butterfly",
+  "src": "site-16214_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-butterfly",
+  "src": "site-16214_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-butterfly",
+  "src": "site-16214_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-butterfly",
+  "src": "site-16214_4.jpg",
+  "white": "white-site-16214_4.jpg",
+  "canvas": "1308x981",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_0.jpg",
+  "white": "white-site-16205_0.jpg",
+  "canvas": "1208x906",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_4.jpg",
+  "white": "white-site-16205_4.jpg",
+  "canvas": "1208x906",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "lit-alba",
+  "src": "site-16205_5.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-cloud",
+  "src": "site-16195_0.jpg",
+  "white": "white-site-16195_0.jpg",
+  "canvas": "1248x936",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "lit-cloud",
+  "src": "site-16195_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-cloud",
+  "src": "site-16195_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-cloud",
+  "src": "site-16195_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "lit-cloud",
+  "src": "site-16195_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-moon",
+  "src": "site-16151_0.jpg",
+  "white": "white-site-16151_0.jpg",
+  "canvas": "1068x801",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-moon",
+  "src": "site-16151_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-moon",
+  "src": "site-16151_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-moon",
+  "src": "site-16151_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_0.jpg",
+  "white": "white-site-16142_0.jpg",
+  "canvas": "1324x993",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-moon",
+  "src": "site-16142_5.jpg",
+  "white": "white-site-16142_5.jpg",
+  "canvas": "1324x993",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "pouf-limou",
+  "src": "site-16135_0.jpg",
+  "white": "white-site-16135_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.91
+ },
+ {
+  "handle": "pouf-limou",
+  "src": "site-16135_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "pouf-limou",
+  "src": "site-16135_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "pouf-limou",
+  "src": "site-16135_3.jpg",
+  "white": "white-site-16135_3.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.91
+ },
+ {
+  "handle": "canape-berkeley",
+  "src": "site-16128_0.jpg",
+  "white": "white-site-16128_0.jpg",
+  "canvas": "1120x840",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-berkeley",
+  "src": "site-16128_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-berkeley",
+  "src": "site-16128_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-berkeley",
+  "src": "site-16128_3.jpg",
+  "white": "white-site-16128_3.jpg",
+  "canvas": "1120x840",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "fauteuil-berkeley",
+  "src": "site-16117_0.jpg",
+  "white": "white-site-16117_0.jpg",
+  "canvas": "1528x1146",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "fauteuil-berkeley",
+  "src": "site-16117_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-berkeley",
+  "src": "site-16117_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-berkeley",
+  "src": "site-16117_3.jpg",
+  "white": "white-site-16117_3.jpg",
+  "canvas": "1528x1146",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-wave",
+  "src": "site-16061_0.jpg",
+  "white": "white-site-16061_0.jpg",
+  "canvas": "1228x921",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-wave",
+  "src": "site-16061_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-wave",
+  "src": "site-16061_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-wave",
+  "src": "site-16061_3.jpg",
+  "white": "white-site-16061_3.jpg",
+  "canvas": "1228x921",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-cooper-3-places",
+  "src": "site-16060_0.jpg",
+  "white": "white-site-16060_0.jpg",
+  "canvas": "1068x801",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-cooper-3-places",
+  "src": "site-16060_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-cooper-3-places",
+  "src": "site-16060_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-cooper-3-places",
+  "src": "site-16060_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "fauteuil-emmy-1-place",
+  "src": "site-16056_5.jpg",
+  "skipped": "piece touches the frame: left"
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_0.jpg",
+  "white": "white-site-16047_0.jpg",
+  "canvas": "1176x882",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-elite",
+  "src": "site-16047_5.jpg",
+  "white": "white-site-16047_5.jpg",
+  "canvas": "1176x882",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_5.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "canape-evora",
+  "src": "site-16027_6.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-nobili",
+  "src": "site-16002_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-nobili",
+  "src": "site-16002_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "armoire-abelia",
+  "src": "site-15994_0.jpg",
+  "white": "white-site-15994_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.87
+ },
+ {
+  "handle": "armoire-abelia",
+  "src": "site-15994_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "armoire-abelia",
+  "src": "site-15994_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "armoire-abelia",
+  "src": "site-15994_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "armoire-abelia",
+  "src": "site-15994_4.jpg",
+  "white": "white-site-15994_4.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "254,254,254",
+  "scale": 0.87
+ },
+ {
+  "handle": "bibliotheque-klay",
+  "src": "site-15986_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-klay",
+  "src": "site-15986_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-hive",
+  "src": "site-15979_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-hive",
+  "src": "site-15979_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-hive",
+  "src": "site-15979_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-hive",
+  "src": "site-15979_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-pyramide",
+  "src": "site-15972_0.jpg",
+  "white": "white-site-15972_0.jpg",
+  "canvas": "1368x1026",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-pyramide",
+  "src": "site-15972_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-pyramide",
+  "src": "site-15972_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-pyramide",
+  "src": "site-15972_3.jpg",
+  "white": "white-site-15972_3.jpg",
+  "canvas": "1368x1026",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-elara",
+  "src": "site-15936_0.jpg",
+  "white": "white-site-15936_0.jpg",
+  "canvas": "1508x1131",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-elara",
+  "src": "site-15936_1.jpg",
+  "white": "white-site-15936_1.jpg",
+  "canvas": "1508x1131",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-elara",
+  "src": "site-15936_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-elara",
+  "src": "site-15936_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-elara",
+  "src": "site-15936_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-mini-pyramid",
+  "src": "site-15930_0.jpg",
+  "white": "white-site-15930_0.jpg",
+  "canvas": "1512x1134",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-mini-pyramid",
+  "src": "site-15930_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-mini-pyramid",
+  "src": "site-15930_2.jpg",
+  "white": "white-site-15930_2.jpg",
+  "canvas": "1512x1134",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "console-abelia",
+  "src": "site-15914_0.jpg",
+  "white": "white-site-15914_0.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.99
+ },
+ {
+  "handle": "console-abelia",
+  "src": "site-15914_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-abelia",
+  "src": "site-15914_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-abelia",
+  "src": "site-15914_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "console-abelia",
+  "src": "site-15914_4.jpg",
+  "white": "white-site-15914_4.jpg",
+  "canvas": "1600x1200",
+  "backdrop": "255,255,255",
+  "scale": 0.99
+ },
+ {
+  "handle": "bibliotheque-bo-dad",
+  "src": "site-15904_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-bo-dad",
+  "src": "site-15904_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-bo-dad",
+  "src": "site-15904_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-bo-dad",
+  "src": "site-15904_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-ruche",
+  "src": "site-15785_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-ruche",
+  "src": "site-15785_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-ruche",
+  "src": "site-15785_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-ruche",
+  "src": "site-15785_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "bibliotheque-ruche",
+  "src": "site-15785_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_4.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "salon-casablanca-u",
+  "src": "site-15635_5.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-cross",
+  "src": "site-15562_0.jpg",
+  "white": "white-site-15562_0.jpg",
+  "canvas": "1196x897",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-cross",
+  "src": "site-15562_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-cross",
+  "src": "site-15562_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-cross",
+  "src": "site-15562_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-cross",
+  "src": "site-15562_4.jpg",
+  "white": "white-site-15562_4.jpg",
+  "canvas": "1196x897",
+  "backdrop": "252,252,252",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-denise",
+  "src": "site-15535_0.jpg",
+  "white": "white-site-15535_0.jpg",
+  "canvas": "1256x942",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "table-a-manger-denise",
+  "src": "site-15535_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-denise",
+  "src": "site-15535_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-denise",
+  "src": "site-15535_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "table-a-manger-denise",
+  "src": "site-15535_4.jpg",
+  "white": "white-site-15535_4.jpg",
+  "canvas": "1256x942",
+  "backdrop": "255,255,255",
+  "scale": 1
+ },
+ {
+  "handle": "miroir-vibes",
+  "src": "site-15453_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-vibes",
+  "src": "site-15453_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-vibes",
+  "src": "site-15453_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-vibes",
+  "src": "site-15453_3.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-wavy",
+  "src": "site-15445_0.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-wavy",
+  "src": "site-15445_1.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-wavy",
+  "src": "site-15445_2.jpg",
+  "skipped": "interior photo"
+ },
+ {
+  "handle": "miroir-wavy",
+  "src": "site-15445_3.jpg",
+  "white": "white-site-15445_3.jpg",
+  "canvas": "1296x972",
+  "backdrop": "255,255,255",
+  "scale": 1
+ }
+]

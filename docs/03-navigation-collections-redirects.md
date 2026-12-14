@@ -25,14 +25,16 @@ The CSV import cannot create collections, so create each one in *Products > Coll
 
 **main-menu** ("Menu principal"): the handle must stay `main-menu`, because breadcrumbs and collection chips read it.
 ```
-Salon            → /collections/salon
-  Salons d'angle → /collections/salons-d-angle
-  Salons en U    → /collections/salons-en-u
-  Canapés        → /collections/canapes
-  Fauteuils & poufs → /collections/fauteuils
-  Tables basses  → /collections/tables-basses
-  Tables d'appoint → /collections/tables-d-appoint
-  Meubles TV     → /collections/meubles-tv
+Salon                  → /collections/salon
+  Salons & assises     → /collections/salon   (heading: level 2 item holding level 3 links)
+    Salons d'angle     → /collections/salons-d-angle
+    Salons en U        → /collections/salons-en-u
+    Canapés            → /collections/canapes
+    Fauteuils & poufs  → /collections/fauteuils
+  Tables & meubles     → /collections/salon   (heading)
+    Tables basses      → /collections/tables-basses
+    Tables d'appoint   → /collections/tables-d-appoint
+    Meubles TV         → /collections/meubles-tv
 Salle à manger   → /collections/salle-a-manger
   Tables à manger / Chaises / Buffets
 Chambre          → /collections/chambre
@@ -42,6 +44,7 @@ Rangements       → /collections/rangements
 Décoration       → /collections/decoration
   Miroirs / Luminaires
 ```
+- **Headings.** A level 2 item that holds level 3 links is shown as a column heading in the dropdown (« Salons & assises », « Tables & meubles ») and as a small label in the mobile accordion. Its own link is not shown; point it at the department collection. Departments without headings (Salle à manger, Chambre…) get a single short list. The collection subnav and the breadcrumbs skip headings and use their links.
 - Each universe link points to its own collection. That collection is the "Voir tout (n)" link in the mega menu and "Tout Salon" in the mobile accordion.
 - Add Extérieur only when it has products.
 

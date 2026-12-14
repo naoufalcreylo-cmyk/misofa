@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T15:42:39.006Z",
+ "built": "2026-12-14T20:39:21.047Z",
  "sources": {
   "sheet": "Google Sheet 1SBGbDnITN5TSaChenxX8WkLoPApI9U3X375AiDM-ZM4 (export XLSX)",
   "site": "misofa.ma /wp-json/wc/store/v1/products"
@@ -14,21 +14,24 @@
      "handle": "salons-d-angle",
      "types": [
       "Salon d'angle"
-     ]
+     ],
+     "group": "Salons & assises"
     },
     {
      "title": "Salons en U",
      "handle": "salons-en-u",
      "types": [
       "Salon en U"
-     ]
+     ],
+     "group": "Salons & assises"
     },
     {
      "title": "Canapés",
      "handle": "canapes",
      "types": [
       "Canapé"
-     ]
+     ],
+     "group": "Salons & assises"
     },
     {
      "title": "Fauteuils & poufs",
@@ -36,28 +39,32 @@
      "types": [
       "Fauteuil",
       "Pouf"
-     ]
+     ],
+     "group": "Salons & assises"
     },
     {
      "title": "Tables basses",
      "handle": "tables-basses",
      "types": [
       "Table basse"
-     ]
+     ],
+     "group": "Tables & meubles"
     },
     {
      "title": "Tables d’appoint",
      "handle": "tables-d-appoint",
      "types": [
       "Table d'appoint"
-     ]
+     ],
+     "group": "Tables & meubles"
     },
     {
      "title": "Meubles TV",
      "handle": "meubles-tv",
      "types": [
       "Meuble TV"
-     ]
+     ],
+     "group": "Tables & meubles"
     }
    ]
   },
@@ -236,7 +243,8 @@
      "source": "tableau Feuil1!R2",
      "local": "sources/sheet/x/xl/media/image10.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image10.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -294,7 +302,8 @@
      "source": "tableau Feuil1!R8",
      "local": "sources/sheet/x/xl/media/image3.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image3.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -410,7 +419,8 @@
      "source": "tableau Feuil1!R20",
      "local": "sources/sheet/x/xl/media/image6.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image6.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -469,7 +479,8 @@
      "source": "tableau Feuil1!R26",
      "local": "sources/sheet/x/xl/media/image9.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image9.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-3-4.png",
@@ -480,7 +491,8 @@
      "height": 1254,
      "local": "sources/site/full/15677_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15677_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-1-4.png",
@@ -582,7 +594,8 @@
      "source": "tableau Feuil1!R32",
      "local": "sources/sheet/x/xl/media/image8.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image8.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -641,7 +654,8 @@
      "source": "tableau Feuil1!R38",
      "local": "sources/sheet/x/xl/media/image5.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image5.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-1-2.png",
@@ -743,7 +757,8 @@
      "source": "tableau Feuil1!R44",
      "local": "sources/sheet/x/xl/media/image11.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image11.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -905,7 +920,8 @@
      "source": "tableau Feuil1!R56",
      "local": "sources/sheet/x/xl/media/image33.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image33.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/8-4-2.png",
@@ -1007,7 +1023,8 @@
      "source": "tableau Feuil1!R62",
      "local": "sources/sheet/x/xl/media/image40.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image40.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -1065,7 +1082,8 @@
      "source": "tableau Feuil1!R68",
      "local": "sources/sheet/x/xl/media/image23.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image23.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -1227,7 +1245,8 @@
      "source": "tableau Feuil1!R80",
      "local": "sources/sheet/x/xl/media/image20.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image20.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/0-4.png",
@@ -1341,7 +1360,8 @@
      "source": "tableau Feuil1!R86",
      "local": "sources/sheet/x/xl/media/image52.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image52.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-2-2.png",
@@ -1607,7 +1627,8 @@
      "source": "tableau Feuil1!R110",
      "local": "sources/sheet/x/xl/media/image15.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image15.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/06/x.png",
@@ -1676,7 +1697,8 @@
      "source": "tableau Feuil2!R2",
      "local": "sources/sheet/x/xl/media/image25.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image25.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas > Sectional Sofas",
@@ -1877,7 +1899,8 @@
      "source": "tableau Feuil3!R2",
      "local": "sources/sheet/x/xl/media/image43.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image43.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2025.png",
@@ -1932,7 +1955,8 @@
      "height": 1254,
      "local": "sources/site/full/15393_5.jpg",
      "position": 6,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15393_5.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6.png",
@@ -1943,7 +1967,8 @@
      "height": 1254,
      "local": "sources/site/full/15393_6.jpg",
      "position": 7,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15393_6.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-2.png",
@@ -2024,7 +2049,8 @@
      "source": "tableau Feuil3!R8",
      "local": "sources/sheet/x/xl/media/image24.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image24.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/Osaka.jpg.jpeg",
@@ -2035,7 +2061,8 @@
      "height": 1254,
      "local": "sources/site/full/17849_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17849_0.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -2089,14 +2116,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image36.png",
-     "alt": "Chaise LOOP ROND",
-     "source": "tableau Feuil3!R14",
-     "local": "sources/sheet/x/xl/media/image36.png",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/edfr.png",
      "alt": "Chaise LOOP ROND — photo 2",
      "source": "site#15349 image 1",
@@ -2104,8 +2123,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/15349_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-15349_0.jpg"
+    },
+    {
+     "src": "sheet/image36.png",
+     "alt": "Chaise LOOP ROND",
+     "source": "tableau Feuil3!R14",
+     "local": "sources/sheet/x/xl/media/image36.png",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/8-1-scaled.jpg",
@@ -2185,7 +2213,8 @@
      "source": "tableau Feuil3!R20",
      "local": "sources/sheet/x/xl/media/image26.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image26.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -2353,14 +2382,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image31.png",
-     "alt": "Chaise KYOTO",
-     "source": "tableau Feuil3!R32",
-     "local": "sources/sheet/x/xl/media/image31.png",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/IMG-20260815-WA0008.jpg.jpeg",
      "alt": "Chaise KYOTO — photo 2",
      "source": "site#17828 image 1",
@@ -2368,8 +2389,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/17828_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-17828_0.jpg"
+    },
+    {
+     "src": "sheet/image31.png",
+     "alt": "Chaise KYOTO",
+     "source": "tableau Feuil3!R32",
+     "local": "sources/sheet/x/xl/media/image31.png",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/KYOTO-2.jpg.jpeg",
@@ -2434,14 +2464,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image12.png",
-     "alt": "Chaise VITA",
-     "source": "tableau Feuil3!R38",
-     "local": "sources/sheet/x/xl/media/image12.png",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/365.png",
      "alt": "Chaise VITA — photo 2",
      "source": "site#15385 image 1",
@@ -2449,8 +2471,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/15385_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-15385_0.jpg"
+    },
+    {
+     "src": "sheet/image12.png",
+     "alt": "Chaise VITA",
+     "source": "tableau Feuil3!R38",
+     "local": "sources/sheet/x/xl/media/image12.png",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/12-1-scaled.jpg",
@@ -2553,7 +2584,8 @@
      "source": "tableau Feuil3!R44",
      "local": "sources/sheet/x/xl/media/image17.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image17.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/15.png",
@@ -2651,14 +2683,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image38.png",
-     "alt": "Chaise CLARA",
-     "source": "tableau Feuil3!R50",
-     "local": "sources/sheet/x/xl/media/image38.png",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/zg.png",
      "alt": "Chaise CLARA — photo 2",
      "source": "site#15356 image 1",
@@ -2666,8 +2690,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/15356_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-15356_0.jpg"
+    },
+    {
+     "src": "sheet/image38.png",
+     "alt": "Chaise CLARA",
+     "source": "tableau Feuil3!R50",
+     "local": "sources/sheet/x/xl/media/image38.png",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/9-1.png",
@@ -2839,7 +2872,8 @@
      "source": "tableau Feuil3!R62",
      "local": "sources/sheet/x/xl/media/image86.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image86.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -2898,7 +2932,8 @@
      "source": "tableau Feuil3!R68",
      "local": "sources/sheet/x/xl/media/image30.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image30.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/imm.png",
@@ -3132,7 +3167,8 @@
      "height": 1254,
      "local": "sources/site/full/17832_0.jpg",
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17832_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/CADY.jpg.jpeg",
@@ -3143,7 +3179,8 @@
      "height": 1254,
      "local": "sources/site/full/17832_2.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17832_2.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/cady5.jpg.jpeg",
@@ -3165,7 +3202,8 @@
      "height": 1254,
      "local": "sources/site/full/17832_4.jpg",
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17832_4.jpg"
     },
     {
      "src": "sheet/image41.png",
@@ -3173,7 +3211,8 @@
      "source": "tableau Feuil3!R86",
      "local": "sources/sheet/x/xl/media/image41.png",
      "position": 5,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image41.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -3231,7 +3270,8 @@
      "source": "tableau Feuil3!R92",
      "local": "sources/sheet/x/xl/media/image70.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image70.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -3289,7 +3329,8 @@
      "source": "tableau Feuil3!R98",
      "local": "sources/sheet/x/xl/media/image83.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image83.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Kitchen & Dining Room Chairs",
@@ -3347,7 +3388,8 @@
      "source": "tableau Feuil4!R2",
      "local": "sources/sheet/x/xl/media/image18.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image18.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3405,7 +3447,8 @@
      "source": "tableau Feuil4!R8",
      "local": "sources/sheet/x/xl/media/image56.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image56.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3463,7 +3506,8 @@
      "source": "tableau Feuil4!R14",
      "local": "sources/sheet/x/xl/media/image49.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image49.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3522,7 +3566,8 @@
      "source": "tableau Feuil4!R20",
      "local": "sources/sheet/x/xl/media/image39.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image39.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/06/t.png",
@@ -3592,7 +3637,8 @@
      "source": "tableau Feuil4!R26",
      "local": "sources/sheet/x/xl/media/image37.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image37.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-1-7.png",
@@ -3603,7 +3649,8 @@
      "height": 1254,
      "local": "sources/site/full/16422_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16422_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-1-8.png",
@@ -3614,7 +3661,8 @@
      "height": 1254,
      "local": "sources/site/full/16422_1.jpg",
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16422_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-2-9.png",
@@ -3695,7 +3743,8 @@
      "source": "tableau Feuil4!R32",
      "local": "sources/sheet/x/xl/media/image47.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image47.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/29-2.png",
@@ -3786,7 +3835,8 @@
      "source": "tableau Feuil4!R38",
      "local": "sources/sheet/x/xl/media/image54.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image54.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3844,7 +3894,8 @@
      "source": "tableau Feuil4!R44",
      "local": "sources/sheet/x/xl/media/image34.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image34.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3902,7 +3953,8 @@
      "source": "tableau Feuil4!R50",
      "local": "sources/sheet/x/xl/media/image98.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image98.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -3977,7 +4029,8 @@
      "source": "tableau Feuil4!R56",
      "local": "sources/sheet/x/xl/media/image71.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image71.jpg"
     },
     {
      "src": "sheet/image35.png",
@@ -3985,7 +4038,8 @@
      "source": "tableau Feuil4!R128",
      "local": "sources/sheet/x/xl/media/image35.png",
      "position": 2,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image35.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4072,7 +4126,8 @@
      "height": 1254,
      "local": "sources/site/full/16414_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16414_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-1-12.png",
@@ -4083,7 +4138,8 @@
      "height": 1254,
      "local": "sources/site/full/16414_1.jpg",
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16414_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-2-9.png",
@@ -4229,7 +4285,8 @@
      "source": "tableau Feuil4!R80",
      "local": "sources/sheet/x/xl/media/image59.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image59.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4287,7 +4344,8 @@
      "source": "tableau Feuil4!R92",
      "local": "sources/sheet/x/xl/media/image53.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image53.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4345,7 +4403,8 @@
      "source": "tableau Feuil4!R98",
      "local": "sources/sheet/x/xl/media/image51.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image51.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4399,14 +4458,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image27.png",
-     "alt": "Table basse HARMONY RONDE 1",
-     "source": "tableau Feuil4!R104",
-     "local": "sources/sheet/x/xl/media/image27.png",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/76-1.png",
      "alt": "Table basse HARMONY RONDE 1 — photo 2",
      "source": "site#16715 image 1",
@@ -4414,8 +4465,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/16715_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-16715_0.jpg"
+    },
+    {
+     "src": "sheet/image27.png",
+     "alt": "Table basse HARMONY RONDE 1",
+     "source": "tableau Feuil4!R104",
+     "local": "sources/sheet/x/xl/media/image27.png",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/76-2.png",
@@ -4518,7 +4578,8 @@
      "source": "tableau Feuil4!R110",
      "local": "sources/sheet/x/xl/media/image28.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image28.jpg"
     },
     {
      "src": "sheet/image100.png",
@@ -4534,7 +4595,8 @@
      "source": "tableau Feuil4!R122",
      "local": "sources/sheet/x/xl/media/image95.png",
      "position": 3,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image95.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4754,7 +4816,8 @@
      "source": "tableau Feuil4!R158",
      "local": "sources/sheet/x/xl/media/image29.png",
      "position": 2,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image29.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -4813,7 +4876,8 @@
      "source": "tableau Feuil4!R164",
      "local": "sources/sheet/x/xl/media/image61.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image61.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-7.png",
@@ -4824,7 +4888,8 @@
      "height": 1254,
      "local": "sources/site/full/16450_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16450_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-8.png",
@@ -4835,7 +4900,8 @@
      "height": 1254,
      "local": "sources/site/full/16450_1.jpg",
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16450_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-2-8.png",
@@ -5090,7 +5156,8 @@
      "source": "tableau Feuil4!R188",
      "local": "sources/sheet/x/xl/media/image58.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image58.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/17-1-2.png",
@@ -5182,7 +5249,8 @@
      "source": "tableau Feuil4!R194",
      "local": "sources/sheet/x/xl/media/image81.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image81.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/26-1.png",
@@ -5263,7 +5331,8 @@
      "source": "tableau Feuil4!R200",
      "local": "sources/sheet/x/xl/media/image55.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image55.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/61-1.png",
@@ -5274,7 +5343,8 @@
      "height": 1254,
      "local": "sources/site/full/16614_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16614_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/61-2.png",
@@ -5307,7 +5377,8 @@
      "height": 1254,
      "local": "sources/site/full/16614_4.jpg",
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16614_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -5481,7 +5552,8 @@
      "source": "tableau Feuil4!R218",
      "local": "sources/sheet/x/xl/media/image50.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image50.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Coffee Tables",
@@ -5540,7 +5612,8 @@
      "source": "tableau Feuil5!R2",
      "local": "sources/sheet/x/xl/media/image104.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image104.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/8-4.png",
@@ -5729,7 +5802,8 @@
      "source": "tableau Feuil5!R14",
      "local": "sources/sheet/x/xl/media/image82.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image82.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/14-3-1.png",
@@ -5886,7 +5960,8 @@
      "source": "tableau Feuil5!R32",
      "local": "sources/sheet/x/xl/media/image64.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image64.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -5961,7 +6036,8 @@
      "source": "tableau Feuil5!R38",
      "local": "sources/sheet/x/xl/media/image74.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image74.jpg"
     },
     {
      "src": "sheet/image75.png",
@@ -5969,7 +6045,8 @@
      "source": "tableau Feuil5!R116",
      "local": "sources/sheet/x/xl/media/image75.png",
      "position": 2,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image75.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6027,7 +6104,8 @@
      "source": "tableau Feuil5!R44",
      "local": "sources/sheet/x/xl/media/image57.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image57.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6085,7 +6163,8 @@
      "source": "tableau Feuil5!R50",
      "local": "sources/sheet/x/xl/media/image62.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image62.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6143,7 +6222,8 @@
      "source": "tableau Feuil5!R56",
      "local": "sources/sheet/x/xl/media/image67.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image67.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6202,7 +6282,8 @@
      "source": "tableau Feuil5!R62",
      "local": "sources/sheet/x/xl/media/image106.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image106.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/7-2.png",
@@ -6213,7 +6294,8 @@
      "height": 1254,
      "local": "sources/site/full/15508_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15508_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/7-2-1.png",
@@ -6257,7 +6339,8 @@
      "height": 1254,
      "local": "sources/site/full/15508_4.jpg",
      "position": 6,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15508_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6333,7 +6416,8 @@
      "source": "tableau Feuil5!R68",
      "local": "sources/sheet/x/xl/media/image87.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image87.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/17-3.png",
@@ -6344,7 +6428,8 @@
      "height": 1254,
      "local": "sources/site/full/15603_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15603_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/17-1.png",
@@ -6377,7 +6462,8 @@
      "height": 1254,
      "local": "sources/site/full/15603_3.jpg",
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15603_3.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/17.png",
@@ -6399,7 +6485,8 @@
      "height": 1254,
      "local": "sources/site/full/15591_0.jpg",
      "position": 7,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15591_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/16-1.png",
@@ -6443,7 +6530,8 @@
      "height": 1254,
      "local": "sources/site/full/15591_4.jpg",
      "position": 11,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15591_4.jpg"
     },
     {
      "src": "sheet/image80.png",
@@ -6451,7 +6539,8 @@
      "source": "tableau Feuil5!R92",
      "local": "sources/sheet/x/xl/media/image80.png",
      "position": 12,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image80.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6567,7 +6656,8 @@
      "source": "tableau Feuil5!R80",
      "local": "sources/sheet/x/xl/media/image105.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image105.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6625,7 +6715,8 @@
      "source": "tableau Feuil5!R86",
      "local": "sources/sheet/x/xl/media/image65.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image65.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -6684,7 +6775,8 @@
      "source": "tableau Feuil5!R98",
      "local": "sources/sheet/x/xl/media/image88.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image88.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-or.png",
@@ -6787,7 +6879,8 @@
      "source": "tableau Feuil5!R104",
      "local": "sources/sheet/x/xl/media/image74.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image74.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-6.png",
@@ -6912,7 +7005,8 @@
      "source": "tableau Feuil5!R110",
      "local": "sources/sheet/x/xl/media/image79.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image79.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-5.png",
@@ -6923,7 +7017,8 @@
      "height": 1254,
      "local": "sources/site/full/15499_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15499_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-1.png",
@@ -7015,7 +7110,8 @@
      "source": "tableau Feuil5!R122",
      "local": "sources/sheet/x/xl/media/image73.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image73.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/11-5.png",
@@ -7026,7 +7122,8 @@
      "height": 1254,
      "local": "sources/site/full/15544_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15544_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/11-1-1.png",
@@ -7081,7 +7178,8 @@
      "height": 1254,
      "local": "sources/site/full/15544_5.jpg",
      "position": 7,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15544_5.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -7139,7 +7237,8 @@
      "source": "tableau Feuille 1!R2",
      "local": "sources/sheet/x/xl/media/image117.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image117.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > End Tables",
@@ -7313,7 +7412,8 @@
      "source": "tableau Feuille 1!R20",
      "local": "sources/sheet/x/xl/media/image113.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image113.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > End Tables",
@@ -7372,7 +7472,8 @@
      "source": "tableau Feuille 1!R26",
      "local": "sources/sheet/x/xl/media/image90.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image90.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/67-1.png",
@@ -7383,7 +7484,8 @@
      "height": 1254,
      "local": "sources/site/full/16655_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16655_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/67-2.png",
@@ -7464,7 +7566,8 @@
      "source": "tableau Feuille 1!R32",
      "local": "sources/sheet/x/xl/media/image111.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image111.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-2-10.png",
@@ -7475,7 +7578,8 @@
      "height": 1254,
      "local": "sources/site/full/16438_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16438_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-1-10.png",
@@ -7497,7 +7601,8 @@
      "height": 1254,
      "local": "sources/site/full/16438_2.jpg",
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16438_2.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-3-9.png",
@@ -7610,7 +7715,8 @@
      "source": "tableau Feuille 1!R38",
      "local": "sources/sheet/x/xl/media/image76.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image76.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > End Tables",
@@ -7668,7 +7774,8 @@
      "source": "tableau Feuille 1!R44",
      "local": "sources/sheet/x/xl/media/image76.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image76.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > End Tables",
@@ -7744,7 +7851,8 @@
      "source": "tableau Feuille 1!R50",
      "local": "sources/sheet/x/xl/media/image109.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image109.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/73-2.png",
@@ -7924,7 +8032,8 @@
      "source": "tableau Feuille 1!R68",
      "local": "sources/sheet/x/xl/media/image92.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image92.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/78-1.png",
@@ -7935,7 +8044,8 @@
      "height": 1254,
      "local": "sources/site/full/16734_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16734_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/78-2.png",
@@ -8015,7 +8125,8 @@
      "source": "tableau Feuille 2!R2",
      "local": "sources/sheet/x/xl/media/image107.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image107.jpg"
     }
    ],
    "taxonomy": "Furniture > Cabinets & Storage > Buffets & Sideboards",
@@ -8190,7 +8301,8 @@
      "source": "tableau Feuille 2!R20",
      "local": "sources/sheet/x/xl/media/image118.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image118.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-4.png",
@@ -8201,7 +8313,8 @@
      "height": 1254,
      "local": "sources/site/full/15944_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15944_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-scaled.jpg",
@@ -8339,7 +8452,8 @@
      "source": "tableau Feuille 2!R32",
      "local": "sources/sheet/x/xl/media/image121.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image121.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-8.png",
@@ -8350,7 +8464,8 @@
      "height": 1254,
      "local": "sources/site/full/15922_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15922_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-1-4.png",
@@ -8495,14 +8610,6 @@
    ],
    "images": [
     {
-     "src": "sheet/image115.jpg",
-     "alt": "Buffet ORGA",
-     "source": "tableau Feuille 2!R44",
-     "local": "sources/sheet/x/xl/media/image115.jpg",
-     "position": 1,
-     "role": "studio"
-    },
-    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/1-1-5.png",
      "alt": "Buffet ORGA — photo 2",
      "source": "site#15906 image 1",
@@ -8510,8 +8617,17 @@
      "width": 1254,
      "height": 1254,
      "local": "sources/site/full/15906_0.jpg",
+     "position": 1,
+     "role": "site",
+     "white": "white-site-15906_0.jpg"
+    },
+    {
+     "src": "sheet/image115.jpg",
+     "alt": "Buffet ORGA",
+     "source": "tableau Feuille 2!R44",
+     "local": "sources/sheet/x/xl/media/image115.jpg",
      "position": 2,
-     "role": "site"
+     "role": "studio"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/1-2-3.png",
@@ -8602,7 +8718,8 @@
      "source": "tableau Feuille 2!R50",
      "local": "sources/sheet/x/xl/media/image110.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image110.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Sofa Tables",
@@ -8660,7 +8777,8 @@
      "source": "tableau Feuille 2!R56",
      "local": "sources/sheet/x/xl/media/image120.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image120.jpg"
     }
    ],
    "taxonomy": "Furniture > Cabinets & Storage > Buffets & Sideboards",
@@ -8852,7 +8970,8 @@
      "source": "tableau Feuille 2!R80",
      "local": "sources/sheet/x/xl/media/image94.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image94.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/1-2-6.png",
@@ -8863,7 +8982,8 @@
      "height": 1254,
      "local": "sources/site/full/16346_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16346_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/1-1-8.png",
@@ -8933,7 +9053,8 @@
      "source": "tableau Feuille 2!R98",
      "local": "sources/sheet/x/xl/media/image91.png",
      "position": 1,
-     "role": "studio"
+     "role": "studio",
+     "white": "white-misofa-image91.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/72-4.png",
@@ -8944,7 +9065,8 @@
      "height": 1254,
      "local": "sources/site/full/16690_0.jpg",
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16690_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/72-3.png",
@@ -9015,7 +9137,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17883_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/SNOW-scaled.jpg",
@@ -9025,7 +9148,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17883_1.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",
@@ -9086,7 +9210,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17879_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/SERENITY-1.jpg-scaled.jpeg",
@@ -9096,7 +9221,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17879_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/09/SERENITY.jpg-scaled.jpeg",
@@ -9106,7 +9232,8 @@
      "width": 1254,
      "height": 1254,
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17879_2.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",
@@ -9308,7 +9435,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17765_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/06/b.png",
@@ -9318,7 +9446,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17765_1.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas",
@@ -9379,7 +9508,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17761_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/06/gg.png",
@@ -9389,7 +9519,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17761_1.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",
@@ -12998,7 +13129,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17009_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/deco-70.png",
@@ -13008,7 +13140,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-17009_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/deco-71.png",
@@ -15479,7 +15612,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16756_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/82-1.png",
@@ -15489,7 +15623,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16756_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/82-2.png",
@@ -15661,7 +15796,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16720_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/77-1.png",
@@ -15681,7 +15817,8 @@
      "width": 1254,
      "height": 1254,
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16720_2.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/77-3.png",
@@ -15833,7 +15970,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16667_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/70-2.png",
@@ -15843,7 +15981,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16667_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/70-3.png",
@@ -15995,7 +16134,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16628_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/63-1.png",
@@ -16005,7 +16145,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16628_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/63-2.png",
@@ -16258,7 +16399,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16387_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/7-1-4.png",
@@ -16288,7 +16430,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16387_3.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/7-3-4.png",
@@ -16298,7 +16441,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16387_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Nightstands",
@@ -16359,7 +16503,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16378_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/6-1-6.png",
@@ -16399,7 +16544,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16378_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Nightstands",
@@ -16460,7 +16606,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16371_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-1-9.png",
@@ -16541,7 +16688,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16365_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/4-2-7.png",
@@ -16561,7 +16709,8 @@
      "width": 1254,
      "height": 1254,
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16365_2.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Nightstands",
@@ -16774,7 +16923,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16214_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-1-8.png",
@@ -16814,7 +16964,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16214_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Beds & Accessories > Beds & Bed Frames",
@@ -16875,7 +17026,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16205_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/Z.png",
@@ -16915,7 +17067,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16205_4.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/4-3-3.png",
@@ -16986,7 +17139,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16195_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/3-1-6.png",
@@ -17087,7 +17241,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16151_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/16-2-1.png",
@@ -17178,7 +17333,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16142_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/15-1-2.png",
@@ -17228,7 +17384,8 @@
      "width": 1254,
      "height": 1254,
      "position": 6,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16142_5.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",
@@ -17289,7 +17446,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16135_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/14-1-3.png",
@@ -17319,7 +17477,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16135_3.jpg"
     }
    ],
    "taxonomy": "Furniture > Ottomans",
@@ -17380,7 +17539,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16128_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/13-1-2.png",
@@ -17410,7 +17570,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16128_3.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas",
@@ -17471,7 +17632,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16117_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/12-1-3.png",
@@ -17501,7 +17663,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16117_3.jpg"
     }
    ],
    "taxonomy": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",
@@ -17562,7 +17725,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16061_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/8-1-4.png",
@@ -17592,7 +17756,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16061_3.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas",
@@ -17653,7 +17818,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16060_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/7-1-3.png",
@@ -17855,7 +18021,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16047_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-1-7.png",
@@ -17905,7 +18072,8 @@
      "width": 1254,
      "height": 1254,
      "position": 6,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-16047_5.jpg"
     }
    ],
    "taxonomy": "Furniture > Sofas",
@@ -18208,7 +18376,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15994_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/4-1-1-scaled.jpg",
@@ -18248,7 +18417,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15994_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Cabinets & Storage > Armoires & Wardrobes",
@@ -18471,7 +18641,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15972_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/9-1-2.png",
@@ -18501,7 +18672,8 @@
      "width": 1254,
      "height": 1254,
      "position": 4,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15972_3.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Sofa Tables",
@@ -18663,7 +18835,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15936_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-4-3.png",
@@ -18673,7 +18846,8 @@
      "width": 1254,
      "height": 1254,
      "position": 2,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15936_1.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/5-1-5.png",
@@ -18764,7 +18938,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15930_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/4-2-3.png",
@@ -18784,7 +18959,8 @@
      "width": 1254,
      "height": 1254,
      "position": 3,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15930_2.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Sofa Tables",
@@ -18845,7 +19021,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15914_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/2-1-6.png",
@@ -18885,7 +19062,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15914_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Accent Tables > Sofa Tables",
@@ -19249,7 +19427,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15562_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/13-1-1.png",
@@ -19289,7 +19468,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15562_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -19350,7 +19530,8 @@
      "width": 1254,
      "height": 1254,
      "position": 1,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15535_0.jpg"
     },
     {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/10-1-1.png",
@@ -19390,7 +19571,8 @@
      "width": 1254,
      "height": 1254,
      "position": 5,
-     "role": "site"
+     "role": "site",
+     "white": "white-site-15535_4.jpg"
     }
    ],
    "taxonomy": "Furniture > Tables > Kitchen & Dining Room Tables",
@@ -19535,13 +19717,24 @@
    ],
    "images": [
     {
+     "src": "https://misofa.ma/wp-content/uploads/2026/05/1.png",
+     "alt": "Miroir WAVY — photo 4",
+     "source": "site#15445 image 4",
+     "local": "sources/site/full/15445_3.jpg",
+     "width": 1254,
+     "height": 1254,
+     "position": 1,
+     "role": "site",
+     "white": "white-site-15445_3.jpg"
+    },
+    {
      "src": "https://misofa.ma/wp-content/uploads/2026/05/1-icon.jpg",
      "alt": "Miroir WAVY — photo 1",
      "source": "site#15445 image 1",
      "local": "sources/site/full/15445_0.jpg",
      "width": 1254,
      "height": 1254,
-     "position": 1,
+     "position": 2,
      "role": "site"
     },
     {
@@ -19551,7 +19744,7 @@
      "local": "sources/site/full/15445_1.jpg",
      "width": 1254,
      "height": 1254,
-     "position": 2,
+     "position": 3,
      "role": "site"
     },
     {
@@ -19559,16 +19752,6 @@
      "alt": "Miroir WAVY — photo 3",
      "source": "site#15445 image 3",
      "local": "sources/site/full/15445_2.jpg",
-     "width": 1254,
-     "height": 1254,
-     "position": 3,
-     "role": "site"
-    },
-    {
-     "src": "https://misofa.ma/wp-content/uploads/2026/05/1.png",
-     "alt": "Miroir WAVY — photo 4",
-     "source": "site#15445 image 4",
-     "local": "sources/site/full/15445_3.jpg",
      "width": 1254,
      "height": 1254,
      "position": 4,

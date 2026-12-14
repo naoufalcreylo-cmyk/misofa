@@ -32,12 +32,14 @@ const TAXONOMY = { "Salon d'angle": 'Furniture > Sofas > Sectional Sofas', 'Salo
   'Armoire': 'Furniture > Cabinets & Storage > Armoires & Wardrobes', 'Bibliothèque': 'Furniture > Shelving > Bookcases & Standing Shelves', 'Miroir': 'Home & Garden > Decor > Mirrors',
   'Coussin': 'Home & Garden > Decor > Throw Pillows', 'Objet décoratif': 'Home & Garden > Decor', 'Luminaire': 'Home & Garden > Lighting' };
 // Navigation model. Children list the product types they collect; a child without active products is not created in the menu.
+// group: optional menu heading (a level-2 menu item holding level-3 links in Shopify Navigation; no collection of its own)
+const G1 = 'Salons & assises', G2 = 'Tables & meubles';
 const NAV = [
   { title: 'Salon', handle: 'salon', children: [
-    { title: 'Salons d’angle', handle: 'salons-d-angle', types: ["Salon d'angle"] }, { title: 'Salons en U', handle: 'salons-en-u', types: ['Salon en U'] },
-    { title: 'Canapés', handle: 'canapes', types: ['Canapé'] }, { title: 'Fauteuils & poufs', handle: 'fauteuils', types: ['Fauteuil', 'Pouf'] },
-    { title: 'Tables basses', handle: 'tables-basses', types: ['Table basse'] }, { title: 'Tables d’appoint', handle: 'tables-d-appoint', types: ["Table d'appoint"] },
-    { title: 'Meubles TV', handle: 'meubles-tv', types: ['Meuble TV'] }] },
+    { title: 'Salons d’angle', handle: 'salons-d-angle', types: ["Salon d'angle"], group: G1 }, { title: 'Salons en U', handle: 'salons-en-u', types: ['Salon en U'], group: G1 },
+    { title: 'Canapés', handle: 'canapes', types: ['Canapé'], group: G1 }, { title: 'Fauteuils & poufs', handle: 'fauteuils', types: ['Fauteuil', 'Pouf'], group: G1 },
+    { title: 'Tables basses', handle: 'tables-basses', types: ['Table basse'], group: G2 }, { title: 'Tables d’appoint', handle: 'tables-d-appoint', types: ["Table d'appoint"], group: G2 },
+    { title: 'Meubles TV', handle: 'meubles-tv', types: ['Meuble TV'], group: G2 }] },
   { title: 'Salle à manger', handle: 'salle-a-manger', children: [
     { title: 'Tables à manger', handle: 'tables-a-manger', types: ['Table à manger'] }, { title: 'Chaises', handle: 'chaises', types: ['Chaise'] },
     { title: 'Buffets', handle: 'buffets', types: ['Buffet'] }] },
@@ -222,6 +224,21 @@ const W = (f, s) => { fs.writeFileSync(path.join(ROOT, f), s); console.log('wrot
 const csvCell = v => { if (v == null) return ''; const s = String(v); return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
 const csv = rowsArr => '﻿' + rowsArr.map(r => r.map(csvCell).join(',')).join('\n') + '\n';
 
+// White product presentation (tools/make-white-images.js): an image with a white derivative is imported as that
+// derivative (im.white); the original stays in sources/ and media/. A single-variant product whose first photo is an
+// interior but which has a studio photo further on gets the studio photo first, so cards show the piece itself.
+{
+  const wfile = path.join(ROOT, 'catalog/white-images.json');
+  const white = fs.existsSync(wfile) ? JSON.parse(fs.readFileSync(wfile, 'utf8')).filter(r => r.white) : [];
+  const mediaName = im => im.src.startsWith('sheet/') ? 'misofa-' + path.basename(im.src).replace(/\.(png|jpe?g)$/i, '.jpg') : im.local ? 'site-' + path.basename(im.local) : null;
+  for (const p of products) {
+    for (const im of p.images) { const w = white.find(r => r.handle === p.handle && r.src === mediaName(im)); if (w) im.white = w.white; else delete im.white; }
+    if (p.variants.length === 1 && p.images.length > 1 && !p.images[0].white) {
+      const k = p.images.findIndex(im => im.white);
+      if (k > 0) { const [im] = p.images.splice(k, 1); p.images.unshift(im); p.images.forEach((x, i) => { x.position = i + 1; }); }
+    }
+  }
+}
 // catalog.json (preview + docs). Image "src" for sheet photos = theme-preview path; CSV uses the Files placeholder.
 const strip_ = p => { const { _recs, _site, _siteRec, _blocking, ...rest } = p; return rest; };
 W('catalog/catalog.json', JSON.stringify({ built: new Date().toISOString(), sources: { sheet: 'Google Sheet 1SBGbDnITN5TSaChenxX8WkLoPApI9U3X375AiDM-ZM4 (export XLSX)', site: 'misofa.ma /wp-json/wc/store/v1/products' },
@@ -239,7 +256,7 @@ for (const s of siteRecs) { const m = L.money(s.p); const prod = products.find(p
 W('catalog/reconciliation.csv', csv(R));
 
 // Shopify CSV. Sheet photos: {{FILES_BASE}} placeholder until uploaded (tools/apply-files-base.js); site photos: public misofa.ma URLs.
-const imgUrl = im => im.src.startsWith('sheet/') ? `{{FILES_BASE}}misofa-${im.file || path.basename(im.src).replace(/\.(png|jpe?g)$/i, '.jpg')}` : im.src;
+const imgUrl = im => im.white ? `{{FILES_BASE}}${im.white}` : im.src.startsWith('sheet/') ? `{{FILES_BASE}}misofa-${im.file || path.basename(im.src).replace(/\.(png|jpe?g)$/i, '.jpg')}` : im.src;
 const H = ['Handle', 'Title', 'Body (HTML)', 'Vendor', 'Product Category', 'Type', 'Tags', 'Published', 'Option1 Name', 'Option1 Value', 'Variant SKU', 'Variant Grams', 'Variant Inventory Tracker', 'Variant Inventory Policy', 'Variant Fulfillment Service',
   'Variant Price', 'Variant Compare At Price', 'Variant Requires Shipping', 'Variant Taxable', 'Image Src', 'Image Position', 'Image Alt Text', 'Variant Image', 'Status',
   'Modèle (product.metafields.misofa.modele)', 'Dimensions (product.metafields.misofa.dimensions)', 'Collection principale (product.metafields.misofa.collection_principale)', 'Places (product.metafields.misofa.places)', 'Nom source (product.metafields.misofa.source_name)', 'Sources (product.metafields.misofa.source_ids)'];

@@ -1,104 +1,104 @@
 ﻿produit,statut,position,role,source,fichier_original,url_import,variante
-salon-puzzle,active,1,photo studio du tableau,tableau Feuil1!R2,sources/sheet/x/xl/media/image10.png,{{FILES_BASE}}misofa-image10.jpg,450*190 CM
-salon-elite,active,1,photo studio du tableau,tableau Feuil1!R8,sources/sheet/x/xl/media/image3.png,{{FILES_BASE}}misofa-image3.jpg,350*240 CM
+salon-puzzle,active,1,photo studio du tableau,tableau Feuil1!R2,sources/sheet/x/xl/media/image10.png,{{FILES_BASE}}white-misofa-image10.jpg,450*190 CM
+salon-elite,active,1,photo studio du tableau,tableau Feuil1!R8,sources/sheet/x/xl/media/image3.png,{{FILES_BASE}}white-misofa-image3.jpg,350*240 CM
 salon-charmy,active,1,photo studio du tableau,tableau Feuil1!R14,sources/sheet/x/xl/media/image2.png,{{FILES_BASE}}misofa-image2.jpg,540*350 CM
-salon-karen,active,1,photo studio du tableau,tableau Feuil1!R20,sources/sheet/x/xl/media/image6.png,{{FILES_BASE}}misofa-image6.jpg,380*310 CM
-salon-betty,active,1,photo studio du tableau,tableau Feuil1!R26,sources/sheet/x/xl/media/image9.png,{{FILES_BASE}}misofa-image9.jpg,350*350 CM
-salon-betty,active,2,photo du site (ambiance ou studio),site#15677 image 1,sources/site/full/15677_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-4.png,
+salon-karen,active,1,photo studio du tableau,tableau Feuil1!R20,sources/sheet/x/xl/media/image6.png,{{FILES_BASE}}white-misofa-image6.jpg,380*310 CM
+salon-betty,active,1,photo studio du tableau,tableau Feuil1!R26,sources/sheet/x/xl/media/image9.png,{{FILES_BASE}}white-misofa-image9.jpg,350*350 CM
+salon-betty,active,2,photo du site (ambiance ou studio),site#15677 image 1,sources/site/full/15677_0.jpg,{{FILES_BASE}}white-site-15677_0.jpg,
 salon-betty,active,3,photo du site (ambiance ou studio),site#15677 image 2,sources/site/full/15677_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-4.png,
 salon-betty,active,4,photo du site (ambiance ou studio),site#15677 image 3,sources/site/full/15677_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-4.png,
 salon-betty,active,5,photo du site (ambiance ou studio),site#15677 image 4,sources/site/full/15677_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-4-3.png,
 salon-betty,active,6,photo du site (ambiance ou studio),site#15677 image 5,sources/site/full/15677_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-5-1.png,
-salon-me-time-gm,active,1,photo studio du tableau,tableau Feuil1!R32,sources/sheet/x/xl/media/image8.png,{{FILES_BASE}}misofa-image8.jpg,380*380 CM
-salon-viera,active,1,photo studio du tableau,tableau Feuil1!R38,sources/sheet/x/xl/media/image5.png,{{FILES_BASE}}misofa-image5.jpg,435*270*160 CM
+salon-me-time-gm,active,1,photo studio du tableau,tableau Feuil1!R32,sources/sheet/x/xl/media/image8.png,{{FILES_BASE}}white-misofa-image8.jpg,380*380 CM
+salon-viera,active,1,photo studio du tableau,tableau Feuil1!R38,sources/sheet/x/xl/media/image5.png,{{FILES_BASE}}white-misofa-image5.jpg,435*270*160 CM
 salon-viera,active,2,photo du site (ambiance ou studio),site#15652 image 1,sources/site/full/15652_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-2.png,
 salon-viera,active,3,photo du site (ambiance ou studio),site#15652 image 2,sources/site/full/15652_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-1.png,
 salon-viera,active,4,photo du site (ambiance ou studio),site#15652 image 3,sources/site/full/15652_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-1.png,
 salon-viera,active,5,photo du site (ambiance ou studio),site#15652 image 4,sources/site/full/15652_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-6.png,
-salon-bentley,active,1,photo studio du tableau,tableau Feuil1!R44,sources/sheet/x/xl/media/image11.png,{{FILES_BASE}}misofa-image11.jpg,450*250 CM
+salon-bentley,active,1,photo studio du tableau,tableau Feuil1!R44,sources/sheet/x/xl/media/image11.png,{{FILES_BASE}}white-misofa-image11.jpg,450*250 CM
 salon-arno,active,1,photo studio du tableau,tableau Feuil1!R50,sources/sheet/x/xl/media/image7.png,{{FILES_BASE}}misofa-image7.jpg,440*300*160 CM
 salon-arno,active,2,photo du site (ambiance ou studio),site#15644 image 1,sources/site/full/15644_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-3.png,
 salon-arno,active,3,photo du site (ambiance ou studio),site#15644 image 2,sources/site/full/15644_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-3.png,
 salon-arno,active,4,photo du site (ambiance ou studio),site#15644 image 3,sources/site/full/15644_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-3.png,
 salon-arno,active,5,photo du site (ambiance ou studio),site#15644 image 4,sources/site/full/15644_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-4-2.png,
-salon-loren,active,1,photo studio du tableau,tableau Feuil1!R56,sources/sheet/x/xl/media/image33.png,{{FILES_BASE}}misofa-image33.jpg,400*260*140 CM
+salon-loren,active,1,photo studio du tableau,tableau Feuil1!R56,sources/sheet/x/xl/media/image33.png,{{FILES_BASE}}white-misofa-image33.jpg,400*260*140 CM
 salon-loren,active,2,photo du site (ambiance ou studio),site#15725 image 1,sources/site/full/15725_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-4-2.png,
 salon-loren,active,3,photo du site (ambiance ou studio),site#15725 image 2,sources/site/full/15725_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-2.png,
 salon-loren,active,4,photo du site (ambiance ou studio),site#15725 image 3,sources/site/full/15725_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-2-1.png,
 salon-loren,active,5,photo du site (ambiance ou studio),site#15725 image 4,sources/site/full/15725_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-3-1.png,
-salon-hollywood,active,1,photo studio du tableau,tableau Feuil1!R62,sources/sheet/x/xl/media/image40.png,{{FILES_BASE}}misofa-image40.jpg,330*330 CM
-salon-balero-gm,active,1,photo studio du tableau,tableau Feuil1!R68,sources/sheet/x/xl/media/image23.png,{{FILES_BASE}}misofa-image23.jpg,400*225 CM
+salon-hollywood,active,1,photo studio du tableau,tableau Feuil1!R62,sources/sheet/x/xl/media/image40.png,{{FILES_BASE}}white-misofa-image40.jpg,330*330 CM
+salon-balero-gm,active,1,photo studio du tableau,tableau Feuil1!R68,sources/sheet/x/xl/media/image23.png,{{FILES_BASE}}white-misofa-image23.jpg,400*225 CM
 salon-me-time,active,1,photo studio du tableau,tableau Feuil1!R74,sources/sheet/x/xl/media/image32.png,{{FILES_BASE}}misofa-image32.jpg,425*265 CM
 salon-me-time,active,2,photo du site (ambiance ou studio),site#15701 image 1,sources/site/full/15701_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-4-2.png,
 salon-me-time,active,3,photo du site (ambiance ou studio),site#15701 image 2,sources/site/full/15701_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-3.png,
 salon-me-time,active,4,photo du site (ambiance ou studio),site#15701 image 3,sources/site/full/15701_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-3.png,
 salon-me-time,active,5,photo du site (ambiance ou studio),site#15701 image 4,sources/site/full/15701_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-3.png,
-salon-divano-l,active,1,photo studio du tableau,tableau Feuil1!R80,sources/sheet/x/xl/media/image20.png,{{FILES_BASE}}misofa-image20.jpg,300*300 CM
+salon-divano-l,active,1,photo studio du tableau,tableau Feuil1!R80,sources/sheet/x/xl/media/image20.png,{{FILES_BASE}}white-misofa-image20.jpg,300*300 CM
 salon-divano-l,active,2,photo du site (ambiance ou studio),site#15660 image 1,sources/site/full/15660_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/0-4.png,
 salon-divano-l,active,3,photo du site (ambiance ou studio),site#15660 image 2,sources/site/full/15660_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/0-1.png,
 salon-divano-l,active,4,photo du site (ambiance ou studio),site#15660 image 3,sources/site/full/15660_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/0-2.png,
 salon-divano-l,active,5,photo du site (ambiance ou studio),site#15660 image 4,sources/site/full/15660_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/0-3.png,
 salon-divano-l,active,6,photo du site (ambiance ou studio),site#15660 image 6,sources/site/full/15660_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/imm2.png,
-salon-orlando,active,1,photo studio du tableau,tableau Feuil1!R86,sources/sheet/x/xl/media/image52.png,{{FILES_BASE}}misofa-image52.jpg,242*314 CM
+salon-orlando,active,1,photo studio du tableau,tableau Feuil1!R86,sources/sheet/x/xl/media/image52.png,{{FILES_BASE}}white-misofa-image52.jpg,242*314 CM
 salon-orlando,active,2,photo du site (ambiance ou studio),site#15686 image 1,sources/site/full/15686_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-2.png,
 salon-orlando,active,3,photo du site (ambiance ou studio),site#15686 image 2,sources/site/full/15686_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-3.png,
 salon-orlando,active,4,photo du site (ambiance ou studio),site#15686 image 3,sources/site/full/15686_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-2.png,
 salon-limou-pm,active,1,photo studio du tableau,tableau Feuil1!R92,sources/sheet/x/xl/media/image13.png,{{FILES_BASE}}misofa-image13.jpg,300*185 CM
 salon-legno,active,1,photo studio du tableau,tableau Feuil1!R98,sources/sheet/x/xl/media/image21.png,{{FILES_BASE}}misofa-image21.jpg,300*300 CM
 salon-limou-gm,active,1,photo studio du tableau,tableau Feuil1!R104,sources/sheet/x/xl/media/image45.png,{{FILES_BASE}}misofa-image45.jpg,420*230 CM
-salon-balero-pm,active,1,photo studio du tableau,tableau Feuil1!R110,sources/sheet/x/xl/media/image15.png,{{FILES_BASE}}misofa-image15.jpg,"302*226,5*83 CM"
+salon-balero-pm,active,1,photo studio du tableau,tableau Feuil1!R110,sources/sheet/x/xl/media/image15.png,{{FILES_BASE}}white-misofa-image15.jpg,"302*226,5*83 CM"
 salon-balero-pm,active,2,photo du site (ambiance ou studio),site#17769 image 1,sources/site/full/17769_0.jpg,https://misofa.ma/wp-content/uploads/2026/06/x.png,
-salon-balero-u,active,1,photo studio du tableau,tableau Feuil2!R2,sources/sheet/x/xl/media/image25.png,{{FILES_BASE}}misofa-image25.jpg,220*420*220 CM
+salon-balero-u,active,1,photo studio du tableau,tableau Feuil2!R2,sources/sheet/x/xl/media/image25.png,{{FILES_BASE}}white-misofa-image25.jpg,220*420*220 CM
 salon-divano-en-u,active,1,photo du site (ambiance ou studio),site#17814 image 1,sources/site/full/17814_0.jpg,https://misofa.ma/wp-content/uploads/2026/07/Z.jpg,
 salon-divano-en-u,active,2,photo du site (ambiance ou studio),site#17814 image 3,sources/site/full/17814_2.jpg,https://misofa.ma/wp-content/uploads/2026/07/a-1.jpeg,
 salon-divano-en-u,active,3,photo du site (ambiance ou studio),site#17814 image 4,sources/site/full/17814_3.jpg,https://misofa.ma/wp-content/uploads/2026/07/a-2.jpeg,
 salon-orlando-u,active,1,photo studio du tableau,tableau Feuil2!R14,sources/sheet/x/xl/media/image16.png,{{FILES_BASE}}misofa-image16.jpg,240*420 CM
-chaise-origa,active,1,photo studio du tableau,tableau Feuil3!R2,sources/sheet/x/xl/media/image43.png,{{FILES_BASE}}misofa-image43.jpg,Default Title
+chaise-origa,active,1,photo studio du tableau,tableau Feuil3!R2,sources/sheet/x/xl/media/image43.png,{{FILES_BASE}}white-misofa-image43.jpg,Default Title
 chaise-origa,active,2,photo du site (ambiance ou studio),site#15393 image 1,sources/site/full/15393_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2025.png,
 chaise-origa,active,3,photo du site (ambiance ou studio),site#15393 image 2,sources/site/full/15393_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-1-scaled.jpg,
 chaise-origa,active,4,photo du site (ambiance ou studio),site#15393 image 3,sources/site/full/15393_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-3-scaled.jpg,
 chaise-origa,active,5,photo du site (ambiance ou studio),site#15393 image 4,sources/site/full/15393_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-scaled.jpg,
-chaise-origa,active,6,photo du site (ambiance ou studio),site#15393 image 6,sources/site/full/15393_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/25.png,
-chaise-origa,active,7,photo du site (ambiance ou studio),site#15393 image 7,sources/site/full/15393_6.jpg,https://misofa.ma/wp-content/uploads/2026/05/6.png,
+chaise-origa,active,6,photo du site (ambiance ou studio),site#15393 image 6,sources/site/full/15393_5.jpg,{{FILES_BASE}}white-site-15393_5.jpg,
+chaise-origa,active,7,photo du site (ambiance ou studio),site#15393 image 7,sources/site/full/15393_6.jpg,{{FILES_BASE}}white-site-15393_6.jpg,
 chaise-origa,active,8,photo du site (ambiance ou studio),site#15393 image 8,sources/site/full/15393_7.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2.png,
 chaise-origa,active,9,photo du site (ambiance ou studio),site#15393 image 9,sources/site/full/15393_8.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1.png,
-chaise-osaka,active,1,photo studio du tableau,tableau Feuil3!R8,sources/sheet/x/xl/media/image24.png,{{FILES_BASE}}misofa-image24.jpg,Default Title
-chaise-osaka,active,2,photo du site (ambiance ou studio),site#17849 image 1,sources/site/full/17849_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/Osaka.jpg.jpeg,
-chaise-loop-rond,active,1,photo studio du tableau,tableau Feuil3!R14,sources/sheet/x/xl/media/image36.png,{{FILES_BASE}}misofa-image36.jpg,Default Title
-chaise-loop-rond,active,2,photo du site (ambiance ou studio),site#15349 image 1,sources/site/full/15349_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/edfr.png,
+chaise-osaka,active,1,photo studio du tableau,tableau Feuil3!R8,sources/sheet/x/xl/media/image24.png,{{FILES_BASE}}white-misofa-image24.jpg,Default Title
+chaise-osaka,active,2,photo du site (ambiance ou studio),site#17849 image 1,sources/site/full/17849_0.jpg,{{FILES_BASE}}white-site-17849_0.jpg,
+chaise-loop-rond,active,1,photo du site (ambiance ou studio),site#15349 image 1,sources/site/full/15349_0.jpg,{{FILES_BASE}}white-site-15349_0.jpg,
+chaise-loop-rond,active,2,photo studio du tableau,tableau Feuil3!R14,sources/sheet/x/xl/media/image36.png,{{FILES_BASE}}misofa-image36.jpg,Default Title
 chaise-loop-rond,active,3,photo du site (ambiance ou studio),site#15349 image 2,sources/site/full/15349_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-scaled.jpg,
 chaise-loop-rond,active,4,photo du site (ambiance ou studio),site#15349 image 3,sources/site/full/15349_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-2-scaled.jpg,
-chaise-mila,active,1,photo studio du tableau,tableau Feuil3!R20,sources/sheet/x/xl/media/image26.png,{{FILES_BASE}}misofa-image26.jpg,Default Title
+chaise-mila,active,1,photo studio du tableau,tableau Feuil3!R20,sources/sheet/x/xl/media/image26.png,{{FILES_BASE}}white-misofa-image26.jpg,Default Title
 chaise-dalia,active,1,photo studio du tableau,tableau Feuil3!R26,sources/sheet/x/xl/media/image42.png,{{FILES_BASE}}misofa-image42.jpg,Default Title
 chaise-dalia,active,2,photo du site (ambiance ou studio),site#15255 image 1,sources/site/full/15255_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/ChatGPT-Image-13-mai-2026-12_19_23.png,
 chaise-dalia,active,3,photo du site (ambiance ou studio),site#15255 image 2,sources/site/full/15255_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/20260510_121314-scaled.jpg,
 chaise-dalia,active,4,photo du site (ambiance ou studio),site#15255 image 3,sources/site/full/15255_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/20260510_121321-scaled.jpg,
 chaise-dalia,active,5,photo du site (ambiance ou studio),site#15255 image 4,sources/site/full/15255_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/20260510_121340-scaled.jpg,
 chaise-dalia,active,6,photo du site (ambiance ou studio),site#15255 image 5,sources/site/full/15255_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/ChatGPT-Image-11-mai-2026-17_21_28.png,
-chaise-kyoto,active,1,photo studio du tableau,tableau Feuil3!R32,sources/sheet/x/xl/media/image31.png,{{FILES_BASE}}misofa-image31.jpg,Default Title
-chaise-kyoto,active,2,photo du site (ambiance ou studio),site#17828 image 1,sources/site/full/17828_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260815-WA0008.jpg.jpeg,
+chaise-kyoto,active,1,photo du site (ambiance ou studio),site#17828 image 1,sources/site/full/17828_0.jpg,{{FILES_BASE}}white-site-17828_0.jpg,
+chaise-kyoto,active,2,photo studio du tableau,tableau Feuil3!R32,sources/sheet/x/xl/media/image31.png,{{FILES_BASE}}misofa-image31.jpg,Default Title
 chaise-kyoto,active,3,photo du site (ambiance ou studio),site#17828 image 3,sources/site/full/17828_2.jpg,https://misofa.ma/wp-content/uploads/2026/09/KYOTO-2.jpg.jpeg,
-chaise-vita,active,1,photo studio du tableau,tableau Feuil3!R38,sources/sheet/x/xl/media/image12.png,{{FILES_BASE}}misofa-image12.jpg,Default Title
-chaise-vita,active,2,photo du site (ambiance ou studio),site#15385 image 1,sources/site/full/15385_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/365.png,
+chaise-vita,active,1,photo du site (ambiance ou studio),site#15385 image 1,sources/site/full/15385_0.jpg,{{FILES_BASE}}white-site-15385_0.jpg,
+chaise-vita,active,2,photo studio du tableau,tableau Feuil3!R38,sources/sheet/x/xl/media/image12.png,{{FILES_BASE}}misofa-image12.jpg,Default Title
 chaise-vita,active,3,photo du site (ambiance ou studio),site#15385 image 2,sources/site/full/15385_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-1-scaled.jpg,
 chaise-vita,active,4,photo du site (ambiance ou studio),site#15385 image 3,sources/site/full/15385_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/es.png,
 chaise-vita,active,5,photo du site (ambiance ou studio),site#15385 image 4,sources/site/full/15385_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/12.png,
 chaise-vita,active,6,photo du site (ambiance ou studio),site#15385 image 5,sources/site/full/15385_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-2-scaled.jpg,
-chaise-warren,active,1,photo studio du tableau,tableau Feuil3!R44,sources/sheet/x/xl/media/image17.png,{{FILES_BASE}}misofa-image17.jpg,Default Title
+chaise-warren,active,1,photo studio du tableau,tableau Feuil3!R44,sources/sheet/x/xl/media/image17.png,{{FILES_BASE}}white-misofa-image17.jpg,Default Title
 chaise-warren,active,2,photo du site (ambiance ou studio),site#15423 image 1,sources/site/full/15423_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/15.png,
 chaise-warren,active,3,photo du site (ambiance ou studio),site#15423 image 2,sources/site/full/15423_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-1-scaled.jpg,
 chaise-warren,active,4,photo du site (ambiance ou studio),site#15423 image 3,sources/site/full/15423_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-2-scaled.jpg,
 chaise-warren,active,5,photo du site (ambiance ou studio),site#15423 image 4,sources/site/full/15423_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-3-scaled.jpg,
-chaise-clara,active,1,photo studio du tableau,tableau Feuil3!R50,sources/sheet/x/xl/media/image38.png,{{FILES_BASE}}misofa-image38.jpg,Default Title
-chaise-clara,active,2,photo du site (ambiance ou studio),site#15356 image 1,sources/site/full/15356_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/zg.png,
+chaise-clara,active,1,photo du site (ambiance ou studio),site#15356 image 1,sources/site/full/15356_0.jpg,{{FILES_BASE}}white-site-15356_0.jpg,
+chaise-clara,active,2,photo studio du tableau,tableau Feuil3!R50,sources/sheet/x/xl/media/image38.png,{{FILES_BASE}}misofa-image38.jpg,Default Title
 chaise-clara,active,3,photo du site (ambiance ou studio),site#15356 image 2,sources/site/full/15356_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-1.png,
 chaise-clara,active,4,photo du site (ambiance ou studio),site#15356 image 3,sources/site/full/15356_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-2.png,
 chaise-clara,active,5,photo du site (ambiance ou studio),site#15356 image 4,sources/site/full/15356_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-3.png,
 chaise-clara,active,6,photo du site (ambiance ou studio),site#15356 image 5,sources/site/full/15356_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-4.png,
 chaise-elvano,active,1,photo studio du tableau,tableau Feuil3!R56,sources/sheet/x/xl/media/image19.png,{{FILES_BASE}}misofa-image19.jpg,Default Title
 chaise-elvano,active,2,photo du site (ambiance ou studio),site#17841 image 1,sources/site/full/17841_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260904-WA0061.jpg.jpeg,
-chaise-como,active,1,photo studio du tableau,tableau Feuil3!R62,sources/sheet/x/xl/media/image86.png,{{FILES_BASE}}misofa-image86.jpg,Default Title
-chaise-vivo,active,1,photo studio du tableau,tableau Feuil3!R68,sources/sheet/x/xl/media/image30.png,{{FILES_BASE}}misofa-image30.jpg,Default Title
+chaise-como,active,1,photo studio du tableau,tableau Feuil3!R62,sources/sheet/x/xl/media/image86.png,{{FILES_BASE}}white-misofa-image86.jpg,Default Title
+chaise-vivo,active,1,photo studio du tableau,tableau Feuil3!R68,sources/sheet/x/xl/media/image30.png,{{FILES_BASE}}white-misofa-image30.jpg,Default Title
 chaise-vivo,active,2,photo du site (ambiance ou studio),site#15295 image 1,sources/site/full/15295_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/imm.png,
 chaise-vivo,active,3,photo du site (ambiance ou studio),site#15295 image 2,sources/site/full/15295_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2.png,
 chaise-vivo,active,4,photo du site (ambiance ou studio),site#15295 image 3,sources/site/full/15295_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/4.png,
@@ -106,162 +106,162 @@ chaise-vivo,active,5,photo du site (ambiance ou studio),site#15295 image 4,sourc
 chaise-boss,active,1,photo studio du tableau,tableau Feuil3!R74,sources/sheet/x/xl/media/image14.png,{{FILES_BASE}}misofa-image14.jpg,Default Title
 chaise-elio,active,1,photo studio du tableau,tableau Feuil3!R80,sources/sheet/x/xl/media/image48.png,{{FILES_BASE}}misofa-image48.jpg,Default Title
 chaise-elio,active,2,photo du site (ambiance ou studio),site#17836 image 1,sources/site/full/17836_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260815-WA0007.jpg.jpeg,
-chaise-cady,active,1,photo du site (ambiance ou studio),site#17832 image 1,sources/site/full/17832_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260815-WA0010.jpg.jpeg,
-chaise-cady,active,2,photo du site (ambiance ou studio),site#17832 image 3,sources/site/full/17832_2.jpg,https://misofa.ma/wp-content/uploads/2026/09/CADY.jpg.jpeg,
+chaise-cady,active,1,photo du site (ambiance ou studio),site#17832 image 1,sources/site/full/17832_0.jpg,{{FILES_BASE}}white-site-17832_0.jpg,
+chaise-cady,active,2,photo du site (ambiance ou studio),site#17832 image 3,sources/site/full/17832_2.jpg,{{FILES_BASE}}white-site-17832_2.jpg,
 chaise-cady,active,3,photo du site (ambiance ou studio),site#17832 image 4,sources/site/full/17832_3.jpg,https://misofa.ma/wp-content/uploads/2026/09/cady5.jpg.jpeg,
-chaise-cady,active,4,photo du site (ambiance ou studio),site#17832 image 5,sources/site/full/17832_4.jpg,https://misofa.ma/wp-content/uploads/2026/09/KADY-3.jpg.jpeg,
-chaise-cady,active,5,photo studio du tableau,tableau Feuil3!R86,sources/sheet/x/xl/media/image41.png,{{FILES_BASE}}misofa-image41.jpg,
-chaise-mila-en-metal,active,1,photo studio du tableau,tableau Feuil3!R92,sources/sheet/x/xl/media/image70.png,{{FILES_BASE}}misofa-image70.jpg,Default Title
-chaise-roma,active,1,photo studio du tableau,tableau Feuil3!R98,sources/sheet/x/xl/media/image83.png,{{FILES_BASE}}misofa-image83.jpg,Default Title
-table-basse-hexagone,active,1,photo studio du tableau,tableau Feuil4!R2,sources/sheet/x/xl/media/image18.png,{{FILES_BASE}}misofa-image18.jpg,120 CM
-table-basse-valia,active,1,photo studio du tableau,tableau Feuil4!R8,sources/sheet/x/xl/media/image56.png,{{FILES_BASE}}misofa-image56.jpg,120 CM
-table-basse-nelly,active,1,photo studio du tableau,tableau Feuil4!R14,sources/sheet/x/xl/media/image49.png,{{FILES_BASE}}misofa-image49.jpg,140*70 CM
-table-basse-lunela,active,1,photo studio du tableau,tableau Feuil4!R20,sources/sheet/x/xl/media/image39.png,{{FILES_BASE}}misofa-image39.jpg,130*90 CM
+chaise-cady,active,4,photo du site (ambiance ou studio),site#17832 image 5,sources/site/full/17832_4.jpg,{{FILES_BASE}}white-site-17832_4.jpg,
+chaise-cady,active,5,photo studio du tableau,tableau Feuil3!R86,sources/sheet/x/xl/media/image41.png,{{FILES_BASE}}white-misofa-image41.jpg,
+chaise-mila-en-metal,active,1,photo studio du tableau,tableau Feuil3!R92,sources/sheet/x/xl/media/image70.png,{{FILES_BASE}}white-misofa-image70.jpg,Default Title
+chaise-roma,active,1,photo studio du tableau,tableau Feuil3!R98,sources/sheet/x/xl/media/image83.png,{{FILES_BASE}}white-misofa-image83.jpg,Default Title
+table-basse-hexagone,active,1,photo studio du tableau,tableau Feuil4!R2,sources/sheet/x/xl/media/image18.png,{{FILES_BASE}}white-misofa-image18.jpg,120 CM
+table-basse-valia,active,1,photo studio du tableau,tableau Feuil4!R8,sources/sheet/x/xl/media/image56.png,{{FILES_BASE}}white-misofa-image56.jpg,120 CM
+table-basse-nelly,active,1,photo studio du tableau,tableau Feuil4!R14,sources/sheet/x/xl/media/image49.png,{{FILES_BASE}}white-misofa-image49.jpg,140*70 CM
+table-basse-lunela,active,1,photo studio du tableau,tableau Feuil4!R20,sources/sheet/x/xl/media/image39.png,{{FILES_BASE}}white-misofa-image39.jpg,130*90 CM
 table-basse-lunela,active,2,photo du site (ambiance ou studio),site#17749 image 1,sources/site/full/17749_0.jpg,https://misofa.ma/wp-content/uploads/2026/06/t.png,
-table-basse-enzo,active,1,photo studio du tableau,tableau Feuil4!R26,sources/sheet/x/xl/media/image37.png,{{FILES_BASE}}misofa-image37.jpg,100 CM
-table-basse-enzo,active,2,photo du site (ambiance ou studio),site#16422 image 1,sources/site/full/16422_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-7.png,
-table-basse-enzo,active,3,photo du site (ambiance ou studio),site#16422 image 2,sources/site/full/16422_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-8.png,
+table-basse-enzo,active,1,photo studio du tableau,tableau Feuil4!R26,sources/sheet/x/xl/media/image37.png,{{FILES_BASE}}white-misofa-image37.jpg,100 CM
+table-basse-enzo,active,2,photo du site (ambiance ou studio),site#16422 image 1,sources/site/full/16422_0.jpg,{{FILES_BASE}}white-site-16422_0.jpg,
+table-basse-enzo,active,3,photo du site (ambiance ou studio),site#16422 image 2,sources/site/full/16422_1.jpg,{{FILES_BASE}}white-site-16422_1.jpg,
 table-basse-enzo,active,4,photo du site (ambiance ou studio),site#16422 image 3,sources/site/full/16422_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-9.png,
 table-basse-enzo,active,5,photo du site (ambiance ou studio),site#16422 image 4,sources/site/full/16422_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-9.png,
-table-basse-fyona,active,1,photo studio du tableau,tableau Feuil4!R32,sources/sheet/x/xl/media/image47.png,{{FILES_BASE}}misofa-image47.jpg,155*100 CM
+table-basse-fyona,active,1,photo studio du tableau,tableau Feuil4!R32,sources/sheet/x/xl/media/image47.png,{{FILES_BASE}}white-misofa-image47.jpg,155*100 CM
 table-basse-fyona,active,2,photo du site (ambiance ou studio),site#16595 image 1,sources/site/full/16595_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/29-2.png,
 table-basse-fyona,active,3,photo du site (ambiance ou studio),site#16595 image 2,sources/site/full/16595_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/29-3.png,
 table-basse-fyona,active,4,photo du site (ambiance ou studio),site#16595 image 3,sources/site/full/16595_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/29-4.png,
-table-basse-leny,active,1,photo studio du tableau,tableau Feuil4!R38,sources/sheet/x/xl/media/image54.png,{{FILES_BASE}}misofa-image54.jpg,120 CM
-table-basse-madera,active,1,photo studio du tableau,tableau Feuil4!R44,sources/sheet/x/xl/media/image34.png,{{FILES_BASE}}misofa-image34.jpg,110*110 CM
-table-basse-opera,active,1,photo studio du tableau,tableau Feuil4!R50,sources/sheet/x/xl/media/image98.png,{{FILES_BASE}}misofa-image98.jpg,110*75 CM
-table-basse-mariah,active,1,photo studio du tableau,tableau Feuil4!R56,sources/sheet/x/xl/media/image71.png,{{FILES_BASE}}misofa-image71.jpg,110 CM
-table-basse-mariah,active,2,photo studio du tableau,tableau Feuil4!R128,sources/sheet/x/xl/media/image35.png,{{FILES_BASE}}misofa-image35.jpg,130 CM
+table-basse-leny,active,1,photo studio du tableau,tableau Feuil4!R38,sources/sheet/x/xl/media/image54.png,{{FILES_BASE}}white-misofa-image54.jpg,120 CM
+table-basse-madera,active,1,photo studio du tableau,tableau Feuil4!R44,sources/sheet/x/xl/media/image34.png,{{FILES_BASE}}white-misofa-image34.jpg,110*110 CM
+table-basse-opera,active,1,photo studio du tableau,tableau Feuil4!R50,sources/sheet/x/xl/media/image98.png,{{FILES_BASE}}white-misofa-image98.jpg,110*75 CM
+table-basse-mariah,active,1,photo studio du tableau,tableau Feuil4!R56,sources/sheet/x/xl/media/image71.png,{{FILES_BASE}}white-misofa-image71.jpg,110 CM
+table-basse-mariah,active,2,photo studio du tableau,tableau Feuil4!R128,sources/sheet/x/xl/media/image35.png,{{FILES_BASE}}white-misofa-image35.jpg,130 CM
 table-basse-opale,active,1,photo studio du tableau,tableau Feuil4!R68,sources/sheet/x/xl/media/image69.png,{{FILES_BASE}}misofa-image69.jpg,160*80 CM
-table-basse-opale,active,2,photo du site (ambiance ou studio),site#16414 image 1,sources/site/full/16414_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-11.png,
-table-basse-opale,active,3,photo du site (ambiance ou studio),site#16414 image 2,sources/site/full/16414_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-12.png,
+table-basse-opale,active,2,photo du site (ambiance ou studio),site#16414 image 1,sources/site/full/16414_0.jpg,{{FILES_BASE}}white-site-16414_0.jpg,
+table-basse-opale,active,3,photo du site (ambiance ou studio),site#16414 image 2,sources/site/full/16414_1.jpg,{{FILES_BASE}}white-site-16414_1.jpg,
 table-basse-opale,active,4,photo du site (ambiance ou studio),site#16414 image 3,sources/site/full/16414_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-9.png,
 table-basse-opale,active,5,photo du site (ambiance ou studio),site#16414 image 4,sources/site/full/16414_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-9.png,
 table-basse-opale,active,6,photo studio du tableau,tableau Feuil4!R86,sources/sheet/x/xl/media/image114.png,{{FILES_BASE}}misofa-image114.jpg,85 CM
 table-basse-olisa,active,1,photo studio du tableau,tableau Feuil4!R74,sources/sheet/x/xl/media/image22.png,{{FILES_BASE}}misofa-image22.jpg,150*75 CM
-table-basse-harmony-2,active,1,photo studio du tableau,tableau Feuil4!R80,sources/sheet/x/xl/media/image59.png,{{FILES_BASE}}misofa-image59.jpg,120*90 CM
-table-basse-treflo,active,1,photo studio du tableau,tableau Feuil4!R92,sources/sheet/x/xl/media/image53.png,{{FILES_BASE}}misofa-image53.jpg,100 CM
-table-basse-vega,active,1,photo studio du tableau,tableau Feuil4!R98,sources/sheet/x/xl/media/image51.png,{{FILES_BASE}}misofa-image51.jpg,120 CM
-table-basse-harmony-ronde-1,active,1,photo studio du tableau,tableau Feuil4!R104,sources/sheet/x/xl/media/image27.png,{{FILES_BASE}}misofa-image27.jpg,120CM
-table-basse-harmony-ronde-1,active,2,photo du site (ambiance ou studio),site#16715 image 1,sources/site/full/16715_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/76-1.png,
+table-basse-harmony-2,active,1,photo studio du tableau,tableau Feuil4!R80,sources/sheet/x/xl/media/image59.png,{{FILES_BASE}}white-misofa-image59.jpg,120*90 CM
+table-basse-treflo,active,1,photo studio du tableau,tableau Feuil4!R92,sources/sheet/x/xl/media/image53.png,{{FILES_BASE}}white-misofa-image53.jpg,100 CM
+table-basse-vega,active,1,photo studio du tableau,tableau Feuil4!R98,sources/sheet/x/xl/media/image51.png,{{FILES_BASE}}white-misofa-image51.jpg,120 CM
+table-basse-harmony-ronde-1,active,1,photo du site (ambiance ou studio),site#16715 image 1,sources/site/full/16715_0.jpg,{{FILES_BASE}}white-site-16715_0.jpg,
+table-basse-harmony-ronde-1,active,2,photo studio du tableau,tableau Feuil4!R104,sources/sheet/x/xl/media/image27.png,{{FILES_BASE}}misofa-image27.jpg,120CM
 table-basse-harmony-ronde-1,active,3,photo du site (ambiance ou studio),site#16715 image 3,sources/site/full/16715_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/76-2.png,
-table-basse-arcano,active,1,photo studio du tableau,tableau Feuil4!R110,sources/sheet/x/xl/media/image28.png,{{FILES_BASE}}misofa-image28.jpg,100*100 CM
+table-basse-arcano,active,1,photo studio du tableau,tableau Feuil4!R110,sources/sheet/x/xl/media/image28.png,{{FILES_BASE}}white-misofa-image28.jpg,100*100 CM
 table-basse-arcano,active,2,photo studio du tableau,tableau Feuil4!R116,sources/sheet/x/xl/media/image100.png,{{FILES_BASE}}misofa-image100.jpg,110 CM
-table-basse-arcano,active,3,photo studio du tableau,tableau Feuil4!R122,sources/sheet/x/xl/media/image95.png,{{FILES_BASE}}misofa-image95.jpg,90 CM
+table-basse-arcano,active,3,photo studio du tableau,tableau Feuil4!R122,sources/sheet/x/xl/media/image95.png,{{FILES_BASE}}white-misofa-image95.jpg,90 CM
 table-basse-scala,active,1,photo studio du tableau,tableau Feuil4!R134,sources/sheet/x/xl/media/image46.png,{{FILES_BASE}}misofa-image46.jpg,100 CM / 70 CM
 table-basse-scala,active,2,photo du site (ambiance ou studio),site#16535 image 1,sources/site/full/16535_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/19-1.png,
 table-basse-scala,active,3,photo du site (ambiance ou studio),site#16535 image 2,sources/site/full/16535_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/19-2.png,
 table-basse-scala,active,4,photo du site (ambiance ou studio),site#16535 image 3,sources/site/full/16535_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/19-3.png,
 table-basse-scala,active,5,photo du site (ambiance ou studio),site#16535 image 4,sources/site/full/16535_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/19-4.png,
 table-basse-gloria,active,1,photo studio du tableau,tableau Feuil4!R146,sources/sheet/x/xl/media/image44.png,{{FILES_BASE}}misofa-image44.jpg,100 CM / 120 CM
-table-basse-gloria,active,2,photo studio du tableau,tableau Feuil4!R158,sources/sheet/x/xl/media/image29.png,{{FILES_BASE}}misofa-image29.jpg,90 CM
-table-basse-virola,active,1,photo studio du tableau,tableau Feuil4!R164,sources/sheet/x/xl/media/image61.png,{{FILES_BASE}}misofa-image61.jpg,120*34 CM
-table-basse-virola,active,2,photo du site (ambiance ou studio),site#16450 image 1,sources/site/full/16450_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-7.png,
-table-basse-virola,active,3,photo du site (ambiance ou studio),site#16450 image 2,sources/site/full/16450_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-8.png,
+table-basse-gloria,active,2,photo studio du tableau,tableau Feuil4!R158,sources/sheet/x/xl/media/image29.png,{{FILES_BASE}}white-misofa-image29.jpg,90 CM
+table-basse-virola,active,1,photo studio du tableau,tableau Feuil4!R164,sources/sheet/x/xl/media/image61.png,{{FILES_BASE}}white-misofa-image61.jpg,120*34 CM
+table-basse-virola,active,2,photo du site (ambiance ou studio),site#16450 image 1,sources/site/full/16450_0.jpg,{{FILES_BASE}}white-site-16450_0.jpg,
+table-basse-virola,active,3,photo du site (ambiance ou studio),site#16450 image 2,sources/site/full/16450_1.jpg,{{FILES_BASE}}white-site-16450_1.jpg,
 table-basse-virola,active,4,photo du site (ambiance ou studio),site#16450 image 3,sources/site/full/16450_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2-8.png,
 table-basse-virola,active,5,photo du site (ambiance ou studio),site#16450 image 4,sources/site/full/16450_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-3-6.png,
 table-basse-galet-1,active,1,photo studio du tableau,tableau Feuil4!R170,sources/sheet/x/xl/media/image112.png,{{FILES_BASE}}misofa-image112.jpg,110*106 CM
 table-basse-galet-2,active,1,photo studio du tableau,tableau Feuil4!R176,sources/sheet/x/xl/media/image112.png,{{FILES_BASE}}misofa-image112.jpg,50*32 CM
 table-basse-galet-3,active,1,photo studio du tableau,tableau Feuil4!R182,sources/sheet/x/xl/media/image112.png,{{FILES_BASE}}misofa-image112.jpg,70*48 CM
-table-basse-sheny,active,1,photo studio du tableau,tableau Feuil4!R188,sources/sheet/x/xl/media/image58.png,{{FILES_BASE}}misofa-image58.jpg,120*90 CM
+table-basse-sheny,active,1,photo studio du tableau,tableau Feuil4!R188,sources/sheet/x/xl/media/image58.png,{{FILES_BASE}}white-misofa-image58.jpg,120*90 CM
 table-basse-sheny,active,2,photo du site (ambiance ou studio),site#16518 image 1,sources/site/full/16518_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-1-2.png,
 table-basse-sheny,active,3,photo du site (ambiance ou studio),site#16518 image 2,sources/site/full/16518_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-2-2.png,
 table-basse-sheny,active,4,photo du site (ambiance ou studio),site#16518 image 3,sources/site/full/16518_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-3-3.png,
-table-basse-denise,active,1,photo studio du tableau,tableau Feuil4!R194,sources/sheet/x/xl/media/image81.png,{{FILES_BASE}}misofa-image81.jpg,110*60 CM
+table-basse-denise,active,1,photo studio du tableau,tableau Feuil4!R194,sources/sheet/x/xl/media/image81.png,{{FILES_BASE}}white-misofa-image81.jpg,110*60 CM
 table-basse-denise,active,2,photo du site (ambiance ou studio),site#16584 image 1,sources/site/full/16584_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/26-1.png,
 table-basse-denise,active,3,photo du site (ambiance ou studio),site#16584 image 3,sources/site/full/16584_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/26-2.png,
-table-basse-block,active,1,photo studio du tableau,tableau Feuil4!R200,sources/sheet/x/xl/media/image55.png,{{FILES_BASE}}misofa-image55.jpg,110*110 CM
-table-basse-block,active,2,photo du site (ambiance ou studio),site#16614 image 1,sources/site/full/16614_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/61-1.png,
+table-basse-block,active,1,photo studio du tableau,tableau Feuil4!R200,sources/sheet/x/xl/media/image55.png,{{FILES_BASE}}white-misofa-image55.jpg,110*110 CM
+table-basse-block,active,2,photo du site (ambiance ou studio),site#16614 image 1,sources/site/full/16614_0.jpg,{{FILES_BASE}}white-site-16614_0.jpg,
 table-basse-block,active,3,photo du site (ambiance ou studio),site#16614 image 3,sources/site/full/16614_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/61-2.png,
 table-basse-block,active,4,photo du site (ambiance ou studio),site#16614 image 4,sources/site/full/16614_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/61-3.png,
-table-basse-block,active,5,photo du site (ambiance ou studio),site#16614 image 5,sources/site/full/16614_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/61-4.png,
+table-basse-block,active,5,photo du site (ambiance ou studio),site#16614 image 5,sources/site/full/16614_4.jpg,{{FILES_BASE}}white-site-16614_4.jpg,
 table-basse-step,active,1,photo studio du tableau,tableau Feuil4!R206,sources/sheet/x/xl/media/image60.png,{{FILES_BASE}}misofa-image60.jpg,"161*84*35,5 CM"
 table-basse-linea,active,1,photo studio du tableau,tableau Feuil4!R212,sources/sheet/x/xl/media/image72.png,{{FILES_BASE}}misofa-image72.jpg,168*72*34 CM
-table-basse-prada,active,1,photo studio du tableau,tableau Feuil4!R218,sources/sheet/x/xl/media/image50.png,{{FILES_BASE}}misofa-image50.jpg,110*90 CM
-table-a-manger-manhattan,active,1,photo studio du tableau,tableau Feuil5!R2,sources/sheet/x/xl/media/image104.png,{{FILES_BASE}}misofa-image104.jpg,200*100 CM
+table-basse-prada,active,1,photo studio du tableau,tableau Feuil4!R218,sources/sheet/x/xl/media/image50.png,{{FILES_BASE}}white-misofa-image50.jpg,110*90 CM
+table-a-manger-manhattan,active,1,photo studio du tableau,tableau Feuil5!R2,sources/sheet/x/xl/media/image104.png,{{FILES_BASE}}white-misofa-image104.jpg,200*100 CM
 table-a-manger-manhattan,active,2,photo du site (ambiance ou studio),site#15517 image 1,sources/site/full/15517_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-4.png,
 table-a-manger-manhattan,active,3,photo du site (ambiance ou studio),site#15517 image 2,sources/site/full/15517_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-1.png,
 table-a-manger-manhattan,active,4,photo du site (ambiance ou studio),site#15517 image 3,sources/site/full/15517_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-2.png,
 table-a-manger-manhattan,active,5,photo du site (ambiance ou studio),site#15517 image 4,sources/site/full/15517_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-3.png,
 table-a-manger-manhattan,active,6,photo du site (ambiance ou studio),site#15517 image 5,sources/site/full/15517_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-4-1.png,
 table-a-manger-boheme,active,1,photo studio du tableau,tableau Feuil5!R8,sources/sheet/x/xl/media/image78.png,{{FILES_BASE}}misofa-image78.jpg,280*120 CM
-table-a-manger-diva,active,1,photo studio du tableau,tableau Feuil5!R14,sources/sheet/x/xl/media/image82.png,{{FILES_BASE}}misofa-image82.jpg,220*110 CM
+table-a-manger-diva,active,1,photo studio du tableau,tableau Feuil5!R14,sources/sheet/x/xl/media/image82.png,{{FILES_BASE}}white-misofa-image82.jpg,220*110 CM
 table-a-manger-diva,active,2,photo du site (ambiance ou studio),site#15570 image 1,sources/site/full/15570_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-3-1.png,
 table-a-manger-diva,active,3,photo du site (ambiance ou studio),site#15570 image 2,sources/site/full/15570_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-1-2.png,
 table-a-manger-diva,active,4,photo du site (ambiance ou studio),site#15570 image 4,sources/site/full/15570_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-5.png,
 table-a-manger-diva,active,5,photo studio du tableau,tableau Feuil5!R20,sources/sheet/x/xl/media/image77.png,{{FILES_BASE}}misofa-image77.jpg,110*110 CM
 table-a-manger-illy,active,1,photo studio du tableau,tableau Feuil5!R26,sources/sheet/x/xl/media/image85.png,{{FILES_BASE}}misofa-image85.jpg,280*120CM
-table-a-manger-lucia,active,1,photo studio du tableau,tableau Feuil5!R32,sources/sheet/x/xl/media/image64.png,{{FILES_BASE}}misofa-image64.jpg,200*100 CM
-table-a-manger-clara,active,1,photo studio du tableau,tableau Feuil5!R38,sources/sheet/x/xl/media/image74.png,{{FILES_BASE}}misofa-image74.jpg,240*120 CM
-table-a-manger-clara,active,2,photo studio du tableau,tableau Feuil5!R116,sources/sheet/x/xl/media/image75.png,{{FILES_BASE}}misofa-image75.jpg,260*120 CM
-table-a-manger-syra,active,1,photo studio du tableau,tableau Feuil5!R44,sources/sheet/x/xl/media/image57.png,{{FILES_BASE}}misofa-image57.jpg,220*120 CM
-table-a-manger-venise,active,1,photo studio du tableau,tableau Feuil5!R50,sources/sheet/x/xl/media/image62.png,{{FILES_BASE}}misofa-image62.jpg,220*110 CM
-table-a-manger-echec,active,1,photo studio du tableau,tableau Feuil5!R56,sources/sheet/x/xl/media/image67.png,{{FILES_BASE}}misofa-image67.jpg,280*120 CM
-table-a-manger-treflo,active,1,photo studio du tableau,tableau Feuil5!R62,sources/sheet/x/xl/media/image106.png,{{FILES_BASE}}misofa-image106.jpg,220*110 CM
-table-a-manger-treflo,active,2,photo du site (ambiance ou studio),site#15508 image 1,sources/site/full/15508_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-2.png,
+table-a-manger-lucia,active,1,photo studio du tableau,tableau Feuil5!R32,sources/sheet/x/xl/media/image64.png,{{FILES_BASE}}white-misofa-image64.jpg,200*100 CM
+table-a-manger-clara,active,1,photo studio du tableau,tableau Feuil5!R38,sources/sheet/x/xl/media/image74.png,{{FILES_BASE}}white-misofa-image74.jpg,240*120 CM
+table-a-manger-clara,active,2,photo studio du tableau,tableau Feuil5!R116,sources/sheet/x/xl/media/image75.png,{{FILES_BASE}}white-misofa-image75.jpg,260*120 CM
+table-a-manger-syra,active,1,photo studio du tableau,tableau Feuil5!R44,sources/sheet/x/xl/media/image57.png,{{FILES_BASE}}white-misofa-image57.jpg,220*120 CM
+table-a-manger-venise,active,1,photo studio du tableau,tableau Feuil5!R50,sources/sheet/x/xl/media/image62.png,{{FILES_BASE}}white-misofa-image62.jpg,220*110 CM
+table-a-manger-echec,active,1,photo studio du tableau,tableau Feuil5!R56,sources/sheet/x/xl/media/image67.png,{{FILES_BASE}}white-misofa-image67.jpg,280*120 CM
+table-a-manger-treflo,active,1,photo studio du tableau,tableau Feuil5!R62,sources/sheet/x/xl/media/image106.png,{{FILES_BASE}}white-misofa-image106.jpg,220*110 CM
+table-a-manger-treflo,active,2,photo du site (ambiance ou studio),site#15508 image 1,sources/site/full/15508_0.jpg,{{FILES_BASE}}white-site-15508_0.jpg,
 table-a-manger-treflo,active,3,photo du site (ambiance ou studio),site#15508 image 2,sources/site/full/15508_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-2-1.png,
 table-a-manger-treflo,active,4,photo du site (ambiance ou studio),site#15508 image 3,sources/site/full/15508_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3.png,
 table-a-manger-treflo,active,5,photo du site (ambiance ou studio),site#15508 image 4,sources/site/full/15508_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-4.png,
-table-a-manger-treflo,active,6,photo du site (ambiance ou studio),site#15508 image 5,sources/site/full/15508_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-5.png,
-table-a-manger-zenith,active,1,photo studio du tableau,tableau Feuil5!R68,sources/sheet/x/xl/media/image87.png,{{FILES_BASE}}misofa-image87.jpg,220*110 CM
-table-a-manger-zenith,active,2,photo du site (ambiance ou studio),site#15603 image 1,sources/site/full/15603_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-3.png,
+table-a-manger-treflo,active,6,photo du site (ambiance ou studio),site#15508 image 5,sources/site/full/15508_4.jpg,{{FILES_BASE}}white-site-15508_4.jpg,
+table-a-manger-zenith,active,1,photo studio du tableau,tableau Feuil5!R68,sources/sheet/x/xl/media/image87.png,{{FILES_BASE}}white-misofa-image87.jpg,220*110 CM
+table-a-manger-zenith,active,2,photo du site (ambiance ou studio),site#15603 image 1,sources/site/full/15603_0.jpg,{{FILES_BASE}}white-site-15603_0.jpg,
 table-a-manger-zenith,active,3,photo du site (ambiance ou studio),site#15603 image 2,sources/site/full/15603_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-1.png,
 table-a-manger-zenith,active,4,photo du site (ambiance ou studio),site#15603 image 3,sources/site/full/15603_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-2.png,
-table-a-manger-zenith,active,5,photo du site (ambiance ou studio),site#15603 image 4,sources/site/full/15603_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/17-3-1.png,
+table-a-manger-zenith,active,5,photo du site (ambiance ou studio),site#15603 image 4,sources/site/full/15603_3.jpg,{{FILES_BASE}}white-site-15603_3.jpg,
 table-a-manger-zenith,active,6,photo du site (ambiance ou studio),site#15603 image 5,sources/site/full/15603_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/17.png,
-table-a-manger-zenith,active,7,photo du site (ambiance ou studio),site#15591 image 1,sources/site/full/15591_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/16.png,
+table-a-manger-zenith,active,7,photo du site (ambiance ou studio),site#15591 image 1,sources/site/full/15591_0.jpg,{{FILES_BASE}}white-site-15591_0.jpg,
 table-a-manger-zenith,active,8,photo du site (ambiance ou studio),site#15591 image 2,sources/site/full/15591_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-1.png,
 table-a-manger-zenith,active,9,photo du site (ambiance ou studio),site#15591 image 3,sources/site/full/15591_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-2.png,
 table-a-manger-zenith,active,10,photo du site (ambiance ou studio),site#15591 image 4,sources/site/full/15591_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-3.png,
-table-a-manger-zenith,active,11,photo du site (ambiance ou studio),site#15591 image 5,sources/site/full/15591_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-4.png,
-table-a-manger-zenith,active,12,photo studio du tableau,tableau Feuil5!R92,sources/sheet/x/xl/media/image80.png,{{FILES_BASE}}misofa-image80.jpg,130 CM
+table-a-manger-zenith,active,11,photo du site (ambiance ou studio),site#15591 image 5,sources/site/full/15591_4.jpg,{{FILES_BASE}}white-site-15591_4.jpg,
+table-a-manger-zenith,active,12,photo studio du tableau,tableau Feuil5!R92,sources/sheet/x/xl/media/image80.png,{{FILES_BASE}}white-misofa-image80.jpg,130 CM
 table-a-manger-boheme-ronde,active,1,photo studio du tableau,tableau Feuil5!R74,sources/sheet/x/xl/media/image68.png,{{FILES_BASE}}misofa-image68.jpg,130*75 CM
-table-a-manger-clara-ronde,active,1,photo studio du tableau,tableau Feuil5!R80,sources/sheet/x/xl/media/image105.png,{{FILES_BASE}}misofa-image105.jpg,120CM
-table-a-manger-syra-pm,active,1,photo studio du tableau,tableau Feuil5!R86,sources/sheet/x/xl/media/image65.png,{{FILES_BASE}}misofa-image65.jpg,110*110 CM
-table-a-manger-area,active,1,photo studio du tableau,tableau Feuil5!R98,sources/sheet/x/xl/media/image88.png,{{FILES_BASE}}misofa-image88.jpg,200*100 CM
+table-a-manger-clara-ronde,active,1,photo studio du tableau,tableau Feuil5!R80,sources/sheet/x/xl/media/image105.png,{{FILES_BASE}}white-misofa-image105.jpg,120CM
+table-a-manger-syra-pm,active,1,photo studio du tableau,tableau Feuil5!R86,sources/sheet/x/xl/media/image65.png,{{FILES_BASE}}white-misofa-image65.jpg,110*110 CM
+table-a-manger-area,active,1,photo studio du tableau,tableau Feuil5!R98,sources/sheet/x/xl/media/image88.png,{{FILES_BASE}}white-misofa-image88.jpg,200*100 CM
 table-a-manger-area,active,2,photo du site (ambiance ou studio),site#15481 image 1,sources/site/full/15481_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-or.png,
 table-a-manger-area,active,3,photo du site (ambiance ou studio),site#15481 image 2,sources/site/full/15481_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-1.png,
 table-a-manger-area,active,4,photo du site (ambiance ou studio),site#15481 image 3,sources/site/full/15481_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2.png,
 table-a-manger-area,active,5,photo du site (ambiance ou studio),site#15481 image 4,sources/site/full/15481_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-or-1.png,
-table-a-manger-opale,active,1,photo studio du tableau,tableau Feuil5!R104,sources/sheet/x/xl/media/image74.png,{{FILES_BASE}}misofa-image74.jpg,220*110 CM
+table-a-manger-opale,active,1,photo studio du tableau,tableau Feuil5!R104,sources/sheet/x/xl/media/image74.png,{{FILES_BASE}}white-misofa-image74.jpg,220*110 CM
 table-a-manger-opale,active,2,photo du site (ambiance ou studio),site#17505 image 1,sources/site/full/17505_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-6.png,
 table-a-manger-opale,active,3,photo du site (ambiance ou studio),site#17505 image 2,sources/site/full/17505_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-2.png,
 table-a-manger-opale,active,4,photo du site (ambiance ou studio),site#17505 image 3,sources/site/full/17505_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-2.png,
 table-a-manger-opale,active,5,photo du site (ambiance ou studio),site#17505 image 4,sources/site/full/17505_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-2.png,
 table-a-manger-opale,active,6,photo du site (ambiance ou studio),site#17505 image 5,sources/site/full/17505_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-4-1.png,
 table-a-manger-opale,active,7,photo du site (ambiance ou studio),site#17505 image 6,sources/site/full/17505_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-7.png,
-table-a-manger-briella,active,1,photo studio du tableau,tableau Feuil5!R110,sources/sheet/x/xl/media/image79.png,{{FILES_BASE}}misofa-image79.jpg,200*100 CM
-table-a-manger-briella,active,2,photo du site (ambiance ou studio),site#15499 image 1,sources/site/full/15499_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-5.png,
+table-a-manger-briella,active,1,photo studio du tableau,tableau Feuil5!R110,sources/sheet/x/xl/media/image79.png,{{FILES_BASE}}white-misofa-image79.jpg,200*100 CM
+table-a-manger-briella,active,2,photo du site (ambiance ou studio),site#15499 image 1,sources/site/full/15499_0.jpg,{{FILES_BASE}}white-site-15499_0.jpg,
 table-a-manger-briella,active,3,photo du site (ambiance ou studio),site#15499 image 2,sources/site/full/15499_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-1.png,
 table-a-manger-briella,active,4,photo du site (ambiance ou studio),site#15499 image 3,sources/site/full/15499_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2-1.png,
 table-a-manger-briella,active,5,photo du site (ambiance ou studio),site#15499 image 4,sources/site/full/15499_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-3-1.png,
-table-a-manger-flavia,active,1,photo studio du tableau,tableau Feuil5!R122,sources/sheet/x/xl/media/image73.png,{{FILES_BASE}}misofa-image73.jpg,220*110 CM
-table-a-manger-flavia,active,2,photo du site (ambiance ou studio),site#15544 image 1,sources/site/full/15544_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-5.png,
+table-a-manger-flavia,active,1,photo studio du tableau,tableau Feuil5!R122,sources/sheet/x/xl/media/image73.png,{{FILES_BASE}}white-misofa-image73.jpg,220*110 CM
+table-a-manger-flavia,active,2,photo du site (ambiance ou studio),site#15544 image 1,sources/site/full/15544_0.jpg,{{FILES_BASE}}white-site-15544_0.jpg,
 table-a-manger-flavia,active,3,photo du site (ambiance ou studio),site#15544 image 2,sources/site/full/15544_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-1-1.png,
 table-a-manger-flavia,active,4,photo du site (ambiance ou studio),site#15544 image 3,sources/site/full/15544_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-2-1.png,
 table-a-manger-flavia,active,5,photo du site (ambiance ou studio),site#15544 image 4,sources/site/full/15544_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-3-1.png,
 table-a-manger-flavia,active,6,photo du site (ambiance ou studio),site#15544 image 5,sources/site/full/15544_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-4-1.png,
-table-a-manger-flavia,active,7,photo du site (ambiance ou studio),site#15544 image 6,sources/site/full/15544_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/11-6.png,
-table-d-appoint-hexagone,active,1,photo studio du tableau,tableau Feuille 1!R2,sources/sheet/x/xl/media/image117.png,{{FILES_BASE}}misofa-image117.jpg,Default Title
+table-a-manger-flavia,active,7,photo du site (ambiance ou studio),site#15544 image 6,sources/site/full/15544_5.jpg,{{FILES_BASE}}white-site-15544_5.jpg,
+table-d-appoint-hexagone,active,1,photo studio du tableau,tableau Feuille 1!R2,sources/sheet/x/xl/media/image117.png,{{FILES_BASE}}white-misofa-image117.jpg,Default Title
 table-d-appoint-zeno-gm,active,1,photo studio du tableau,tableau Feuille 1!R8,sources/sheet/x/xl/media/image84.png,{{FILES_BASE}}misofa-image84.jpg,Default Title
 table-d-appoint-zeno-pm,active,1,photo studio du tableau,tableau Feuille 1!R14,sources/sheet/x/xl/media/image84.png,{{FILES_BASE}}misofa-image84.jpg,Default Title
-table-d-appoint-mariah,active,1,photo studio du tableau,tableau Feuille 1!R20,sources/sheet/x/xl/media/image113.png,{{FILES_BASE}}misofa-image113.jpg,40 CM
-table-d-appoint-denise,active,1,photo studio du tableau,tableau Feuille 1!R26,sources/sheet/x/xl/media/image90.png,{{FILES_BASE}}misofa-image90.jpg,60 CM
-table-d-appoint-denise,active,2,photo du site (ambiance ou studio),site#16655 image 1,sources/site/full/16655_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/67-1.png,
+table-d-appoint-mariah,active,1,photo studio du tableau,tableau Feuille 1!R20,sources/sheet/x/xl/media/image113.png,{{FILES_BASE}}white-misofa-image113.jpg,40 CM
+table-d-appoint-denise,active,1,photo studio du tableau,tableau Feuille 1!R26,sources/sheet/x/xl/media/image90.png,{{FILES_BASE}}white-misofa-image90.jpg,60 CM
+table-d-appoint-denise,active,2,photo du site (ambiance ou studio),site#16655 image 1,sources/site/full/16655_0.jpg,{{FILES_BASE}}white-site-16655_0.jpg,
 table-d-appoint-denise,active,3,photo du site (ambiance ou studio),site#16655 image 3,sources/site/full/16655_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/67-2.png,
 table-d-appoint-denise,active,4,photo du site (ambiance ou studio),site#16655 image 4,sources/site/full/16655_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/67-3.png,
-table-d-appoint-star,active,1,photo studio du tableau,tableau Feuille 1!R32,sources/sheet/x/xl/media/image111.png,{{FILES_BASE}}misofa-image111.jpg,44*53 CM
-table-d-appoint-star,active,2,photo du site (ambiance ou studio),site#16438 image 1,sources/site/full/16438_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-10.png,
+table-d-appoint-star,active,1,photo studio du tableau,tableau Feuille 1!R32,sources/sheet/x/xl/media/image111.png,{{FILES_BASE}}white-misofa-image111.jpg,44*53 CM
+table-d-appoint-star,active,2,photo du site (ambiance ou studio),site#16438 image 1,sources/site/full/16438_0.jpg,{{FILES_BASE}}white-site-16438_0.jpg,
 table-d-appoint-star,active,3,photo du site (ambiance ou studio),site#16438 image 2,sources/site/full/16438_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-10.png,
-table-d-appoint-star,active,4,photo du site (ambiance ou studio),site#16438 image 3,sources/site/full/16438_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-11.png,
+table-d-appoint-star,active,4,photo du site (ambiance ou studio),site#16438 image 3,sources/site/full/16438_2.jpg,{{FILES_BASE}}white-site-16438_2.jpg,
 table-d-appoint-star,active,5,photo du site (ambiance ou studio),site#16438 image 4,sources/site/full/16438_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-9.png,
 table-d-appoint-star,active,6,photo du site (ambiance ou studio),site#16438 image 5,sources/site/full/16438_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/69-2.png,
 table-d-appoint-star,active,7,photo du site (ambiance ou studio),site#16438 image 6,sources/site/full/16438_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/69-3.png,
 table-d-appoint-star,active,8,photo du site (ambiance ou studio),site#16438 image 7,sources/site/full/16438_6.jpg,https://misofa.ma/wp-content/uploads/2026/05/69-4.png,
 table-d-appoint-star,active,9,photo du site (ambiance ou studio),site#16438 image 8,sources/site/full/16438_7.jpg,https://misofa.ma/wp-content/uploads/2026/05/69-5.png,
-table-d-appoint-noya-gm,active,1,photo studio du tableau,tableau Feuille 1!R38,sources/sheet/x/xl/media/image76.png,{{FILES_BASE}}misofa-image76.jpg,60 CM
-table-d-appoint-noya-pm,active,1,photo studio du tableau,tableau Feuille 1!R44,sources/sheet/x/xl/media/image76.png,{{FILES_BASE}}misofa-image76.jpg,40 CM
-table-d-appoint-jasmin,active,1,photo studio du tableau,tableau Feuille 1!R50,sources/sheet/x/xl/media/image109.png,{{FILES_BASE}}misofa-image109.jpg,45 CM
+table-d-appoint-noya-gm,active,1,photo studio du tableau,tableau Feuille 1!R38,sources/sheet/x/xl/media/image76.png,{{FILES_BASE}}white-misofa-image76.jpg,60 CM
+table-d-appoint-noya-pm,active,1,photo studio du tableau,tableau Feuille 1!R44,sources/sheet/x/xl/media/image76.png,{{FILES_BASE}}white-misofa-image76.jpg,40 CM
+table-d-appoint-jasmin,active,1,photo studio du tableau,tableau Feuille 1!R50,sources/sheet/x/xl/media/image109.png,{{FILES_BASE}}white-misofa-image109.jpg,45 CM
 table-d-appoint-jasmin,active,2,photo du site (ambiance ou studio),site#16694 image 1,sources/site/full/16694_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/73-2.png,
 table-d-appoint-jasmin,active,3,photo du site (ambiance ou studio),site#16694 image 2,sources/site/full/16694_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/73-1.png,
 table-d-appoint-jasmin,active,4,photo du site (ambiance ou studio),site#16559 image 1,sources/site/full/16559_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/22a-1.png,
@@ -269,52 +269,52 @@ table-d-appoint-jasmin,active,5,photo du site (ambiance ou studio),site#16559 im
 table-d-appoint-jasmin,active,6,photo du site (ambiance ou studio),site#16559 image 4,sources/site/full/16559_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/22a-3.png,
 table-d-appoint-jasmin,active,7,photo studio du tableau,tableau Feuille 1!R56,sources/sheet/x/xl/media/image116.png,{{FILES_BASE}}misofa-image116.jpg,65 CM
 table-d-appoint-valia,active,1,photo studio du tableau,tableau Feuille 1!R62,sources/sheet/x/xl/media/image99.png,{{FILES_BASE}}misofa-image99.jpg,60 CM
-table-d-appoint-vega,active,1,photo studio du tableau,tableau Feuille 1!R68,sources/sheet/x/xl/media/image92.png,{{FILES_BASE}}misofa-image92.jpg,50 CM
-table-d-appoint-vega,active,2,photo du site (ambiance ou studio),site#16734 image 1,sources/site/full/16734_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/78-1.png,
+table-d-appoint-vega,active,1,photo studio du tableau,tableau Feuille 1!R68,sources/sheet/x/xl/media/image92.png,{{FILES_BASE}}white-misofa-image92.jpg,50 CM
+table-d-appoint-vega,active,2,photo du site (ambiance ou studio),site#16734 image 1,sources/site/full/16734_0.jpg,{{FILES_BASE}}white-site-16734_0.jpg,
 table-d-appoint-vega,active,3,photo du site (ambiance ou studio),site#16734 image 3,sources/site/full/16734_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/78-2.png,
 table-d-appoint-vega,active,4,photo du site (ambiance ou studio),site#16734 image 4,sources/site/full/16734_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/80-3.png,
-buffet-sandro,active,1,photo studio du tableau,tableau Feuille 2!R2,sources/sheet/x/xl/media/image107.png,{{FILES_BASE}}misofa-image107.jpg,200*50*76 CM
+buffet-sandro,active,1,photo studio du tableau,tableau Feuille 2!R2,sources/sheet/x/xl/media/image107.png,{{FILES_BASE}}white-misofa-image107.jpg,200*50*76 CM
 buffet-bari,active,1,photo studio du tableau,tableau Feuille 2!R8,sources/sheet/x/xl/media/image93.png,{{FILES_BASE}}misofa-image93.jpg,200*50
 totem-2,draft,1,photo studio du tableau,tableau Feuille 2!R14,sources/sheet/x/xl/media/image103.png,{{FILES_BASE}}misofa-image103.jpg,100 CM
-buffet-calyra,active,1,photo studio du tableau,tableau Feuille 2!R20,sources/sheet/x/xl/media/image118.png,{{FILES_BASE}}misofa-image118.jpg,180*50 CM
-buffet-calyra,active,2,photo du site (ambiance ou studio),site#15944 image 1,sources/site/full/15944_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-4.png,
+buffet-calyra,active,1,photo studio du tableau,tableau Feuille 2!R20,sources/sheet/x/xl/media/image118.png,{{FILES_BASE}}white-misofa-image118.jpg,180*50 CM
+buffet-calyra,active,2,photo du site (ambiance ou studio),site#15944 image 1,sources/site/full/15944_0.jpg,{{FILES_BASE}}white-site-15944_0.jpg,
 buffet-calyra,active,3,photo du site (ambiance ou studio),site#15944 image 2,sources/site/full/15944_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-scaled.jpg,
 buffet-calyra,active,4,photo du site (ambiance ou studio),site#15944 image 3,sources/site/full/15944_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2-4.png,
 buffet-numa,draft,1,photo studio du tableau,tableau Feuille 2!R26,sources/sheet/x/xl/media/image89.png,{{FILES_BASE}}misofa-image89.jpg,60*47 CM
-meuble-tv-abelia,active,1,photo studio du tableau,tableau Feuille 2!R32,sources/sheet/x/xl/media/image121.png,{{FILES_BASE}}misofa-image121.jpg,180*45 CM
-meuble-tv-abelia,active,2,photo du site (ambiance ou studio),site#15922 image 1,sources/site/full/15922_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-8.png,
+meuble-tv-abelia,active,1,photo studio du tableau,tableau Feuille 2!R32,sources/sheet/x/xl/media/image121.png,{{FILES_BASE}}white-misofa-image121.jpg,180*45 CM
+meuble-tv-abelia,active,2,photo du site (ambiance ou studio),site#15922 image 1,sources/site/full/15922_0.jpg,{{FILES_BASE}}white-site-15922_0.jpg,
 meuble-tv-abelia,active,3,photo du site (ambiance ou studio),site#15922 image 2,sources/site/full/15922_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-4.png,
 meuble-tv-abelia,active,4,photo du site (ambiance ou studio),site#15922 image 3,sources/site/full/15922_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-4.png,
 meuble-tv-abelia,active,5,photo du site (ambiance ou studio),site#15922 image 4,sources/site/full/15922_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-4.png,
 buffet-nicola,active,1,photo studio du tableau,tableau Feuille 2!R38,sources/sheet/x/xl/media/image101.png,{{FILES_BASE}}misofa-image101.jpg,200*45 CM
-buffet-orga,active,1,photo studio du tableau,tableau Feuille 2!R44,sources/sheet/x/xl/media/image115.jpg,{{FILES_BASE}}misofa-image115.jpg,200*50 CM
-buffet-orga,active,2,photo du site (ambiance ou studio),site#15906 image 1,sources/site/full/15906_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1-5.png,
+buffet-orga,active,1,photo du site (ambiance ou studio),site#15906 image 1,sources/site/full/15906_0.jpg,{{FILES_BASE}}white-site-15906_0.jpg,
+buffet-orga,active,2,photo studio du tableau,tableau Feuille 2!R44,sources/sheet/x/xl/media/image115.jpg,{{FILES_BASE}}misofa-image115.jpg,200*50 CM
 buffet-orga,active,3,photo du site (ambiance ou studio),site#15906 image 2,sources/site/full/15906_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-2-3.png,
 buffet-orga,active,4,photo du site (ambiance ou studio),site#15906 image 3,sources/site/full/15906_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3-6.png,
 buffet-orga,active,5,photo du site (ambiance ou studio),site#15906 image 4,sources/site/full/15906_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-4-3.png,
-console-cezar,active,1,photo studio du tableau,tableau Feuille 2!R50,sources/sheet/x/xl/media/image110.png,{{FILES_BASE}}misofa-image110.jpg,120*50 CM
-buffet-irony,active,1,photo studio du tableau,tableau Feuille 2!R56,sources/sheet/x/xl/media/image120.png,{{FILES_BASE}}misofa-image120.jpg,200*50 CM
+console-cezar,active,1,photo studio du tableau,tableau Feuille 2!R50,sources/sheet/x/xl/media/image110.png,{{FILES_BASE}}white-misofa-image110.jpg,120*50 CM
+buffet-irony,active,1,photo studio du tableau,tableau Feuille 2!R56,sources/sheet/x/xl/media/image120.png,{{FILES_BASE}}white-misofa-image120.jpg,200*50 CM
 buffet-pyramide,active,1,photo studio du tableau,tableau Feuille 2!R62,sources/sheet/x/xl/media/image119.png,{{FILES_BASE}}misofa-image119.jpg,200*45 CM
 meuble-tv-pyramide,active,1,photo studio du tableau,tableau Feuille 2!R68,sources/sheet/x/xl/media/image96.png,{{FILES_BASE}}misofa-image96.jpg,200*45 CM / 180*45 CM
-console-wavy,active,1,photo studio du tableau,tableau Feuille 2!R80,sources/sheet/x/xl/media/image94.png,{{FILES_BASE}}misofa-image94.jpg,117*46 CM
-console-wavy,active,2,photo du site (ambiance ou studio),site#16346 image 1,sources/site/full/16346_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-2-6.png,
+console-wavy,active,1,photo studio du tableau,tableau Feuille 2!R80,sources/sheet/x/xl/media/image94.png,{{FILES_BASE}}white-misofa-image94.jpg,117*46 CM
+console-wavy,active,2,photo du site (ambiance ou studio),site#16346 image 1,sources/site/full/16346_0.jpg,{{FILES_BASE}}white-site-16346_0.jpg,
 console-wavy,active,3,photo du site (ambiance ou studio),site#16346 image 2,sources/site/full/16346_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1-8.png,
-buffet-lunara,active,1,photo studio du tableau,tableau Feuille 2!R98,sources/sheet/x/xl/media/image91.png,{{FILES_BASE}}misofa-image91.jpg,165*100*40
-buffet-lunara,active,2,photo du site (ambiance ou studio),site#16690 image 1,sources/site/full/16690_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/72-4.png,
+buffet-lunara,active,1,photo studio du tableau,tableau Feuille 2!R98,sources/sheet/x/xl/media/image91.png,{{FILES_BASE}}white-misofa-image91.jpg,165*100*40
+buffet-lunara,active,2,photo du site (ambiance ou studio),site#16690 image 1,sources/site/full/16690_0.jpg,{{FILES_BASE}}white-site-16690_0.jpg,
 buffet-lunara,active,3,photo du site (ambiance ou studio),site#16690 image 2,sources/site/full/16690_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/72-3.png,
-fauteuil-snow,active,1,photo du site (ambiance ou studio),site#17883 image 1,sources/site/full/17883_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/SNOW-scaled.jpg,
-fauteuil-snow,active,2,photo du site (ambiance ou studio),site#17883 image 2,sources/site/full/17883_1.jpg,https://misofa.ma/wp-content/uploads/2026/09/SNOW-scaled.jpg,
-fauteuil-serenity,active,1,photo du site (ambiance ou studio),site#17879 image 1,sources/site/full/17879_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/SERENITY-1.jpg-scaled.jpeg,
-fauteuil-serenity,active,2,photo du site (ambiance ou studio),site#17879 image 2,sources/site/full/17879_1.jpg,https://misofa.ma/wp-content/uploads/2026/09/SERENITY-1.jpg-scaled.jpeg,
-fauteuil-serenity,active,3,photo du site (ambiance ou studio),site#17879 image 3,sources/site/full/17879_2.jpg,https://misofa.ma/wp-content/uploads/2026/09/SERENITY.jpg-scaled.jpeg,
+fauteuil-snow,active,1,photo du site (ambiance ou studio),site#17883 image 1,sources/site/full/17883_0.jpg,{{FILES_BASE}}white-site-17883_0.jpg,
+fauteuil-snow,active,2,photo du site (ambiance ou studio),site#17883 image 2,sources/site/full/17883_1.jpg,{{FILES_BASE}}white-site-17883_1.jpg,
+fauteuil-serenity,active,1,photo du site (ambiance ou studio),site#17879 image 1,sources/site/full/17879_0.jpg,{{FILES_BASE}}white-site-17879_0.jpg,
+fauteuil-serenity,active,2,photo du site (ambiance ou studio),site#17879 image 2,sources/site/full/17879_1.jpg,{{FILES_BASE}}white-site-17879_1.jpg,
+fauteuil-serenity,active,3,photo du site (ambiance ou studio),site#17879 image 3,sources/site/full/17879_2.jpg,{{FILES_BASE}}white-site-17879_2.jpg,
 fauteuil-bono,active,1,photo du site (ambiance ou studio),site#17875 image 1,sources/site/full/17875_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/BONO.jpg-scaled.jpeg,
 fauteuil-bono,active,2,photo du site (ambiance ou studio),site#17875 image 2,sources/site/full/17875_1.jpg,https://misofa.ma/wp-content/uploads/2026/09/BONO.jpg-scaled.jpeg,
 chaise-altea,active,1,photo du site (ambiance ou studio),site#17845 image 1,sources/site/full/17845_0.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260904-WA0055.jpg-1.jpeg,
 chaise-altea,active,2,photo du site (ambiance ou studio),site#17845 image 2,sources/site/full/17845_1.jpg,https://misofa.ma/wp-content/uploads/2026/09/IMG-20260904-WA0055.jpg-1.jpeg,
-canape-elite-3-places,active,1,photo du site (ambiance ou studio),site#17765 image 1,sources/site/full/17765_0.jpg,https://misofa.ma/wp-content/uploads/2026/06/b.png,
-canape-elite-3-places,active,2,photo du site (ambiance ou studio),site#17765 image 2,sources/site/full/17765_1.jpg,https://misofa.ma/wp-content/uploads/2026/06/b.png,
-fauteuil-elite-1-place,active,1,photo du site (ambiance ou studio),site#17761 image 1,sources/site/full/17761_0.jpg,https://misofa.ma/wp-content/uploads/2026/06/gg.png,
-fauteuil-elite-1-place,active,2,photo du site (ambiance ou studio),site#17761 image 2,sources/site/full/17761_1.jpg,https://misofa.ma/wp-content/uploads/2026/06/gg.png,
+canape-elite-3-places,active,1,photo du site (ambiance ou studio),site#17765 image 1,sources/site/full/17765_0.jpg,{{FILES_BASE}}white-site-17765_0.jpg,
+canape-elite-3-places,active,2,photo du site (ambiance ou studio),site#17765 image 2,sources/site/full/17765_1.jpg,{{FILES_BASE}}white-site-17765_1.jpg,
+fauteuil-elite-1-place,active,1,photo du site (ambiance ou studio),site#17761 image 1,sources/site/full/17761_0.jpg,{{FILES_BASE}}white-site-17761_0.jpg,
+fauteuil-elite-1-place,active,2,photo du site (ambiance ou studio),site#17761 image 2,sources/site/full/17761_1.jpg,{{FILES_BASE}}white-site-17761_1.jpg,
 coussin-60-60-cm,draft,1,photo du site (ambiance ou studio),site#17393 image 1,sources/site/full/17393_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/a-33.png,
 coussin-60-60-cm,draft,2,photo du site (ambiance ou studio),site#17393 image 2,sources/site/full/17393_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/a-32.png,
 coussin-60-60-cm,draft,3,photo du site (ambiance ou studio),site#17393 image 3,sources/site/full/17393_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/a-33.png,
@@ -449,8 +449,8 @@ tableaux,draft,2,photo du site (ambiance ou studio),site#17015 image 2,sources/s
 tableaux,draft,3,photo du site (ambiance ou studio),site#17015 image 3,sources/site/full/17015_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-73.png,
 tableaux,draft,4,photo du site (ambiance ou studio),site#17015 image 4,sources/site/full/17015_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-74.png,
 tableaux,draft,5,photo du site (ambiance ou studio),site#17015 image 5,sources/site/full/17015_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-75.png,
-abat-jour,active,1,photo du site (ambiance ou studio),site#17009 image 1,sources/site/full/17009_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-70.png,
-abat-jour,active,2,photo du site (ambiance ou studio),site#17009 image 2,sources/site/full/17009_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-70.png,
+abat-jour,active,1,photo du site (ambiance ou studio),site#17009 image 1,sources/site/full/17009_0.jpg,{{FILES_BASE}}white-site-17009_0.jpg,
+abat-jour,active,2,photo du site (ambiance ou studio),site#17009 image 2,sources/site/full/17009_1.jpg,{{FILES_BASE}}white-site-17009_1.jpg,
 abat-jour,active,3,photo du site (ambiance ou studio),site#17009 image 3,sources/site/full/17009_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-71.png,
 accessoire-deco-33,draft,1,photo du site (ambiance ou studio),site#17003 image 1,sources/site/full/17003_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-68.png,
 accessoire-deco-33,draft,2,photo du site (ambiance ou studio),site#17003 image 2,sources/site/full/17003_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/deco-68.png,
@@ -547,29 +547,29 @@ accessoire-deco-54,draft,3,photo du site (ambiance ou studio),site#16828 image 3
 accessoire-deco-55,draft,1,photo du site (ambiance ou studio),site#16822 image 1,sources/site/full/16822_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/33-2.png,
 accessoire-deco-55,draft,2,photo du site (ambiance ou studio),site#16822 image 2,sources/site/full/16822_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/33-2.png,
 accessoire-deco-55,draft,3,photo du site (ambiance ou studio),site#16822 image 3,sources/site/full/16822_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/33-1.png,
-table-basse-clara,active,1,photo du site (ambiance ou studio),site#16756 image 1,sources/site/full/16756_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/82-1.png,
-table-basse-clara,active,2,photo du site (ambiance ou studio),site#16756 image 2,sources/site/full/16756_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/82-1.png,
+table-basse-clara,active,1,photo du site (ambiance ou studio),site#16756 image 1,sources/site/full/16756_0.jpg,{{FILES_BASE}}white-site-16756_0.jpg,
+table-basse-clara,active,2,photo du site (ambiance ou studio),site#16756 image 2,sources/site/full/16756_1.jpg,{{FILES_BASE}}white-site-16756_1.jpg,
 table-basse-clara,active,3,photo du site (ambiance ou studio),site#16756 image 3,sources/site/full/16756_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/82-2.png,
 table-basse-marea,active,1,photo du site (ambiance ou studio),site#16747 image 1,sources/site/full/16747_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/rf.png,
 table-basse-marea,active,2,photo du site (ambiance ou studio),site#16747 image 2,sources/site/full/16747_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/81-1.png,
 table-basse-marea,active,3,photo du site (ambiance ou studio),site#16747 image 3,sources/site/full/16747_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/81-2.png,
 table-basse-marea,active,4,photo du site (ambiance ou studio),site#16747 image 4,sources/site/full/16747_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/81-3.png,
 table-basse-marea,active,5,photo du site (ambiance ou studio),site#16747 image 5,sources/site/full/16747_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/rf.png,
-table-basse-smart-duo,active,1,photo du site (ambiance ou studio),site#16720 image 1,sources/site/full/16720_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/77-2.png,
+table-basse-smart-duo,active,1,photo du site (ambiance ou studio),site#16720 image 1,sources/site/full/16720_0.jpg,{{FILES_BASE}}white-site-16720_0.jpg,
 table-basse-smart-duo,active,2,photo du site (ambiance ou studio),site#16720 image 2,sources/site/full/16720_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/77-1.png,
-table-basse-smart-duo,active,3,photo du site (ambiance ou studio),site#16720 image 3,sources/site/full/16720_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/77-2.png,
+table-basse-smart-duo,active,3,photo du site (ambiance ou studio),site#16720 image 3,sources/site/full/16720_2.jpg,{{FILES_BASE}}white-site-16720_2.jpg,
 table-basse-smart-duo,active,4,photo du site (ambiance ou studio),site#16720 image 4,sources/site/full/16720_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/77-3.png,
 table-basse-enoki,active,1,photo du site (ambiance ou studio),site#16706 image 1,sources/site/full/16706_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/75-1.png,
 table-basse-enoki,active,2,photo du site (ambiance ou studio),site#16706 image 2,sources/site/full/16706_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/75-1.png,
 table-basse-enoki,active,3,photo du site (ambiance ou studio),site#16706 image 3,sources/site/full/16706_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/75-2.png,
-console-maria,active,1,photo du site (ambiance ou studio),site#16667 image 1,sources/site/full/16667_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/70-2.png,
-console-maria,active,2,photo du site (ambiance ou studio),site#16667 image 2,sources/site/full/16667_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/70-2.png,
+console-maria,active,1,photo du site (ambiance ou studio),site#16667 image 1,sources/site/full/16667_0.jpg,{{FILES_BASE}}white-site-16667_0.jpg,
+console-maria,active,2,photo du site (ambiance ou studio),site#16667 image 2,sources/site/full/16667_1.jpg,{{FILES_BASE}}white-site-16667_1.jpg,
 console-maria,active,3,photo du site (ambiance ou studio),site#16667 image 3,sources/site/full/16667_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/70-3.png,
 table-d-appoint,draft,1,photo du site (ambiance ou studio),site#16641 image 1,sources/site/full/16641_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/66-1.png,
 table-d-appoint,draft,2,photo du site (ambiance ou studio),site#16641 image 2,sources/site/full/16641_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/66-1.png,
 table-d-appoint,draft,3,photo du site (ambiance ou studio),site#16641 image 3,sources/site/full/16641_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/66-2.png,
-table-basse-stella,active,1,photo du site (ambiance ou studio),site#16628 image 1,sources/site/full/16628_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/63-1.png,
-table-basse-stella,active,2,photo du site (ambiance ou studio),site#16628 image 2,sources/site/full/16628_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/63-1.png,
+table-basse-stella,active,1,photo du site (ambiance ou studio),site#16628 image 1,sources/site/full/16628_0.jpg,{{FILES_BASE}}white-site-16628_0.jpg,
+table-basse-stella,active,2,photo du site (ambiance ou studio),site#16628 image 2,sources/site/full/16628_1.jpg,{{FILES_BASE}}white-site-16628_1.jpg,
 table-basse-stella,active,3,photo du site (ambiance ou studio),site#16628 image 3,sources/site/full/16628_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/63-2.png,
 table-d-appoint-moon,active,1,photo du site (ambiance ou studio),site#16463 image 1,sources/site/full/16463_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-6.png,
 table-d-appoint-moon,active,2,photo du site (ambiance ou studio),site#16463 image 2,sources/site/full/16463_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-2-4.png,
@@ -579,70 +579,70 @@ table-de-chevet-luxio,active,1,photo du site (ambiance ou studio),site#16395 ima
 table-de-chevet-luxio,active,2,photo du site (ambiance ou studio),site#16395 image 2,sources/site/full/16395_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-5.png,
 table-de-chevet-luxio,active,3,photo du site (ambiance ou studio),site#16395 image 3,sources/site/full/16395_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-2-3.png,
 table-de-chevet-luxio,active,4,photo du site (ambiance ou studio),site#16395 image 4,sources/site/full/16395_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-5.png,
-table-de-chevet-fancy-1,active,1,photo du site (ambiance ou studio),site#16387 image 1,sources/site/full/16387_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3-4.png,
+table-de-chevet-fancy-1,active,1,photo du site (ambiance ou studio),site#16387 image 1,sources/site/full/16387_0.jpg,{{FILES_BASE}}white-site-16387_0.jpg,
 table-de-chevet-fancy-1,active,2,photo du site (ambiance ou studio),site#16387 image 2,sources/site/full/16387_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-1-4.png,
 table-de-chevet-fancy-1,active,3,photo du site (ambiance ou studio),site#16387 image 3,sources/site/full/16387_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-2-5.png,
-table-de-chevet-fancy-1,active,4,photo du site (ambiance ou studio),site#16387 image 4,sources/site/full/16387_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3-5.png,
-table-de-chevet-fancy-1,active,5,photo du site (ambiance ou studio),site#16387 image 5,sources/site/full/16387_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3-4.png,
-table-de-chevet-nico,active,1,photo du site (ambiance ou studio),site#16378 image 1,sources/site/full/16378_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2-7.png,
+table-de-chevet-fancy-1,active,4,photo du site (ambiance ou studio),site#16387 image 4,sources/site/full/16387_3.jpg,{{FILES_BASE}}white-site-16387_3.jpg,
+table-de-chevet-fancy-1,active,5,photo du site (ambiance ou studio),site#16387 image 5,sources/site/full/16387_4.jpg,{{FILES_BASE}}white-site-16387_4.jpg,
+table-de-chevet-nico,active,1,photo du site (ambiance ou studio),site#16378 image 1,sources/site/full/16378_0.jpg,{{FILES_BASE}}white-site-16378_0.jpg,
 table-de-chevet-nico,active,2,photo du site (ambiance ou studio),site#16378 image 2,sources/site/full/16378_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-1-6.png,
 table-de-chevet-nico,active,3,photo du site (ambiance ou studio),site#16378 image 3,sources/site/full/16378_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-3-5.png,
 table-de-chevet-nico,active,4,photo du site (ambiance ou studio),site#16378 image 4,sources/site/full/16378_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-4-2.png,
-table-de-chevet-nico,active,5,photo du site (ambiance ou studio),site#16378 image 5,sources/site/full/16378_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-6.png,
-table-de-chevet-oscar,active,1,photo du site (ambiance ou studio),site#16371 image 1,sources/site/full/16371_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-9.png,
+table-de-chevet-nico,active,5,photo du site (ambiance ou studio),site#16378 image 5,sources/site/full/16378_4.jpg,{{FILES_BASE}}white-site-16378_4.jpg,
+table-de-chevet-oscar,active,1,photo du site (ambiance ou studio),site#16371 image 1,sources/site/full/16371_0.jpg,{{FILES_BASE}}white-site-16371_0.jpg,
 table-de-chevet-oscar,active,2,photo du site (ambiance ou studio),site#16371 image 2,sources/site/full/16371_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-9.png,
 table-de-chevet-oscar,active,3,photo du site (ambiance ou studio),site#16371 image 3,sources/site/full/16371_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-8.png,
-table-de-chevet-fancy2,active,1,photo du site (ambiance ou studio),site#16365 image 1,sources/site/full/16365_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-1-5.png,
+table-de-chevet-fancy2,active,1,photo du site (ambiance ou studio),site#16365 image 1,sources/site/full/16365_0.jpg,{{FILES_BASE}}white-site-16365_0.jpg,
 table-de-chevet-fancy2,active,2,photo du site (ambiance ou studio),site#16365 image 2,sources/site/full/16365_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2-7.png,
-table-de-chevet-fancy2,active,3,photo du site (ambiance ou studio),site#16365 image 3,sources/site/full/16365_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-1-5.png,
+table-de-chevet-fancy2,active,3,photo du site (ambiance ou studio),site#16365 image 3,sources/site/full/16365_2.jpg,{{FILES_BASE}}white-site-16365_2.jpg,
 table-de-chevet-fancy-4,active,1,photo du site (ambiance ou studio),site#16359 image 1,sources/site/full/16359_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-8.png,
 table-de-chevet-fancy-4,active,2,photo du site (ambiance ou studio),site#16359 image 2,sources/site/full/16359_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-8.png,
 table-de-chevet-fancy-3,active,1,photo du site (ambiance ou studio),site#16352 image 1,sources/site/full/16352_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-9.png,
 table-de-chevet-fancy-3,active,2,photo du site (ambiance ou studio),site#16352 image 2,sources/site/full/16352_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-10.png,
 table-de-chevet-fancy-3,active,3,photo du site (ambiance ou studio),site#16352 image 3,sources/site/full/16352_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-9.png,
-lit-butterfly,active,1,photo du site (ambiance ou studio),site#16214 image 1,sources/site/full/16214_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-8.png,
+lit-butterfly,active,1,photo du site (ambiance ou studio),site#16214 image 1,sources/site/full/16214_0.jpg,{{FILES_BASE}}white-site-16214_0.jpg,
 lit-butterfly,active,2,photo du site (ambiance ou studio),site#16214 image 2,sources/site/full/16214_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-8.png,
 lit-butterfly,active,3,photo du site (ambiance ou studio),site#16214 image 3,sources/site/full/16214_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-7.png,
 lit-butterfly,active,4,photo du site (ambiance ou studio),site#16214 image 4,sources/site/full/16214_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-4-5.png,
-lit-butterfly,active,5,photo du site (ambiance ou studio),site#16214 image 5,sources/site/full/16214_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-8.png,
-lit-alba,active,1,photo du site (ambiance ou studio),site#16205 image 1,sources/site/full/16205_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/D.png,
+lit-butterfly,active,5,photo du site (ambiance ou studio),site#16214 image 5,sources/site/full/16214_4.jpg,{{FILES_BASE}}white-site-16214_4.jpg,
+lit-alba,active,1,photo du site (ambiance ou studio),site#16205 image 1,sources/site/full/16205_0.jpg,{{FILES_BASE}}white-site-16205_0.jpg,
 lit-alba,active,2,photo du site (ambiance ou studio),site#16205 image 2,sources/site/full/16205_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/Z.png,
 lit-alba,active,3,photo du site (ambiance ou studio),site#16205 image 3,sources/site/full/16205_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2-6.png,
 lit-alba,active,4,photo du site (ambiance ou studio),site#16205 image 4,sources/site/full/16205_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-6.png,
-lit-alba,active,5,photo du site (ambiance ou studio),site#16205 image 5,sources/site/full/16205_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/D.png,
+lit-alba,active,5,photo du site (ambiance ou studio),site#16205 image 5,sources/site/full/16205_4.jpg,{{FILES_BASE}}white-site-16205_4.jpg,
 lit-alba,active,6,photo du site (ambiance ou studio),site#16205 image 6,sources/site/full/16205_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-3-3.png,
-lit-cloud,active,1,photo du site (ambiance ou studio),site#16195 image 1,sources/site/full/16195_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-5-2.png,
+lit-cloud,active,1,photo du site (ambiance ou studio),site#16195 image 1,sources/site/full/16195_0.jpg,{{FILES_BASE}}white-site-16195_0.jpg,
 lit-cloud,active,2,photo du site (ambiance ou studio),site#16195 image 2,sources/site/full/16195_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-6.png,
 lit-cloud,active,3,photo du site (ambiance ou studio),site#16195 image 3,sources/site/full/16195_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-7.png,
 lit-cloud,active,4,photo du site (ambiance ou studio),site#16195 image 4,sources/site/full/16195_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-7.png,
 lit-cloud,active,5,photo du site (ambiance ou studio),site#16195 image 5,sources/site/full/16195_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-4-4.png,
-canape-moon,active,1,photo du site (ambiance ou studio),site#16151 image 1,sources/site/full/16151_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-1-1.png,
+canape-moon,active,1,photo du site (ambiance ou studio),site#16151 image 1,sources/site/full/16151_0.jpg,{{FILES_BASE}}white-site-16151_0.jpg,
 canape-moon,active,2,photo du site (ambiance ou studio),site#16151 image 2,sources/site/full/16151_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-2-1.png,
 canape-moon,active,3,photo du site (ambiance ou studio),site#16151 image 3,sources/site/full/16151_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-3-1.png,
 canape-moon,active,4,photo du site (ambiance ou studio),site#16151 image 4,sources/site/full/16151_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/16-5.png,
-fauteuil-moon,active,1,photo du site (ambiance ou studio),site#16142 image 1,sources/site/full/16142_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-5.png,
+fauteuil-moon,active,1,photo du site (ambiance ou studio),site#16142 image 1,sources/site/full/16142_0.jpg,{{FILES_BASE}}white-site-16142_0.jpg,
 fauteuil-moon,active,2,photo du site (ambiance ou studio),site#16142 image 2,sources/site/full/16142_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-1-2.png,
 fauteuil-moon,active,3,photo du site (ambiance ou studio),site#16142 image 3,sources/site/full/16142_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-2-1.png,
 fauteuil-moon,active,4,photo du site (ambiance ou studio),site#16142 image 4,sources/site/full/16142_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-3-1.png,
 fauteuil-moon,active,5,photo du site (ambiance ou studio),site#16142 image 5,sources/site/full/16142_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-5-1.png,
-fauteuil-moon,active,6,photo du site (ambiance ou studio),site#16142 image 6,sources/site/full/16142_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/15-5.png,
-pouf-limou,active,1,photo du site (ambiance ou studio),site#16135 image 1,sources/site/full/16135_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-2-2.png,
+fauteuil-moon,active,6,photo du site (ambiance ou studio),site#16142 image 6,sources/site/full/16142_5.jpg,{{FILES_BASE}}white-site-16142_5.jpg,
+pouf-limou,active,1,photo du site (ambiance ou studio),site#16135 image 1,sources/site/full/16135_0.jpg,{{FILES_BASE}}white-site-16135_0.jpg,
 pouf-limou,active,2,photo du site (ambiance ou studio),site#16135 image 2,sources/site/full/16135_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-1-3.png,
 pouf-limou,active,3,photo du site (ambiance ou studio),site#16135 image 3,sources/site/full/16135_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-3-2.png,
-pouf-limou,active,4,photo du site (ambiance ou studio),site#16135 image 4,sources/site/full/16135_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/14-2-2.png,
-canape-berkeley,active,1,photo du site (ambiance ou studio),site#16128 image 1,sources/site/full/16128_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-2-1.png,
+pouf-limou,active,4,photo du site (ambiance ou studio),site#16135 image 4,sources/site/full/16135_3.jpg,{{FILES_BASE}}white-site-16135_3.jpg,
+canape-berkeley,active,1,photo du site (ambiance ou studio),site#16128 image 1,sources/site/full/16128_0.jpg,{{FILES_BASE}}white-site-16128_0.jpg,
 canape-berkeley,active,2,photo du site (ambiance ou studio),site#16128 image 2,sources/site/full/16128_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-1-2.png,
 canape-berkeley,active,3,photo du site (ambiance ou studio),site#16128 image 3,sources/site/full/16128_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-3-1.png,
-canape-berkeley,active,4,photo du site (ambiance ou studio),site#16128 image 4,sources/site/full/16128_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-2-1.png,
-fauteuil-berkeley,active,1,photo du site (ambiance ou studio),site#16117 image 1,sources/site/full/16117_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-3-1.png,
+canape-berkeley,active,4,photo du site (ambiance ou studio),site#16128 image 4,sources/site/full/16128_3.jpg,{{FILES_BASE}}white-site-16128_3.jpg,
+fauteuil-berkeley,active,1,photo du site (ambiance ou studio),site#16117 image 1,sources/site/full/16117_0.jpg,{{FILES_BASE}}white-site-16117_0.jpg,
 fauteuil-berkeley,active,2,photo du site (ambiance ou studio),site#16117 image 2,sources/site/full/16117_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-1-3.png,
 fauteuil-berkeley,active,3,photo du site (ambiance ou studio),site#16117 image 3,sources/site/full/16117_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-2-1.png,
-fauteuil-berkeley,active,4,photo du site (ambiance ou studio),site#16117 image 4,sources/site/full/16117_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/12-3-1.png,
-canape-wave,active,1,photo du site (ambiance ou studio),site#16061 image 1,sources/site/full/16061_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-3-3.png,
+fauteuil-berkeley,active,4,photo du site (ambiance ou studio),site#16117 image 4,sources/site/full/16117_3.jpg,{{FILES_BASE}}white-site-16117_3.jpg,
+canape-wave,active,1,photo du site (ambiance ou studio),site#16061 image 1,sources/site/full/16061_0.jpg,{{FILES_BASE}}white-site-16061_0.jpg,
 canape-wave,active,2,photo du site (ambiance ou studio),site#16061 image 2,sources/site/full/16061_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-1-4.png,
 canape-wave,active,3,photo du site (ambiance ou studio),site#16061 image 3,sources/site/full/16061_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-4-3.png,
-canape-wave,active,4,photo du site (ambiance ou studio),site#16061 image 4,sources/site/full/16061_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/8-3-4.png,
-canape-cooper-3-places,active,1,photo du site (ambiance ou studio),site#16060 image 1,sources/site/full/16060_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-4-3.png,
+canape-wave,active,4,photo du site (ambiance ou studio),site#16061 image 4,sources/site/full/16061_3.jpg,{{FILES_BASE}}white-site-16061_3.jpg,
+canape-cooper-3-places,active,1,photo du site (ambiance ou studio),site#16060 image 1,sources/site/full/16060_0.jpg,{{FILES_BASE}}white-site-16060_0.jpg,
 canape-cooper-3-places,active,2,photo du site (ambiance ou studio),site#16060 image 2,sources/site/full/16060_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-1-3.png,
 canape-cooper-3-places,active,3,photo du site (ambiance ou studio),site#16060 image 3,sources/site/full/16060_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-2-4.png,
 canape-cooper-3-places,active,4,photo du site (ambiance ou studio),site#16060 image 4,sources/site/full/16060_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3-3.png,
@@ -652,12 +652,12 @@ fauteuil-emmy-1-place,active,3,photo du site (ambiance ou studio),site#16056 ima
 fauteuil-emmy-1-place,active,4,photo du site (ambiance ou studio),site#16056 image 4,sources/site/full/16056_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-4-1.png,
 fauteuil-emmy-1-place,active,5,photo du site (ambiance ou studio),site#16056 image 5,sources/site/full/16056_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-5-1.png,
 fauteuil-emmy-1-place,active,6,photo du site (ambiance ou studio),site#16056 image 6,sources/site/full/16056_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/6-2-6.png,
-canape-elite,active,1,photo du site (ambiance ou studio),site#16047 image 1,sources/site/full/16047_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5.png,
+canape-elite,active,1,photo du site (ambiance ou studio),site#16047 image 1,sources/site/full/16047_0.jpg,{{FILES_BASE}}white-site-16047_0.jpg,
 canape-elite,active,2,photo du site (ambiance ou studio),site#16047 image 2,sources/site/full/16047_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-7.png,
 canape-elite,active,3,photo du site (ambiance ou studio),site#16047 image 3,sources/site/full/16047_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-7.png,
 canape-elite,active,4,photo du site (ambiance ou studio),site#16047 image 4,sources/site/full/16047_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-6.png,
 canape-elite,active,5,photo du site (ambiance ou studio),site#16047 image 5,sources/site/full/16047_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-4-4.png,
-canape-elite,active,6,photo du site (ambiance ou studio),site#16047 image 6,sources/site/full/16047_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/5.png,
+canape-elite,active,6,photo du site (ambiance ou studio),site#16047 image 6,sources/site/full/16047_5.jpg,{{FILES_BASE}}white-site-16047_5.jpg,
 canape-evora,active,1,photo du site (ambiance ou studio),site#16027 image 1,sources/site/full/16027_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-5.png,
 canape-evora,active,2,photo du site (ambiance ou studio),site#16027 image 2,sources/site/full/16027_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-2-6.png,
 canape-evora,active,3,photo du site (ambiance ou studio),site#16027 image 3,sources/site/full/16027_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-3-6.png,
@@ -667,39 +667,39 @@ canape-evora,active,6,photo du site (ambiance ou studio),site#16027 image 6,sour
 canape-evora,active,7,photo du site (ambiance ou studio),site#16027 image 7,sources/site/full/16027_6.jpg,https://misofa.ma/wp-content/uploads/2026/05/3-1-5.png,
 bibliotheque-nobili,active,1,photo du site (ambiance ou studio),site#16002 image 1,sources/site/full/16002_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3-copie.png,
 bibliotheque-nobili,active,2,photo du site (ambiance ou studio),site#16002 image 2,sources/site/full/16002_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3-copie.png,
-armoire-abelia,active,1,photo du site (ambiance ou studio),site#15994 image 1,sources/site/full/15994_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-1-3.png,
+armoire-abelia,active,1,photo du site (ambiance ou studio),site#15994 image 1,sources/site/full/15994_0.jpg,{{FILES_BASE}}white-site-15994_0.jpg,
 armoire-abelia,active,2,photo du site (ambiance ou studio),site#15994 image 2,sources/site/full/15994_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-1-1-scaled.jpg,
 armoire-abelia,active,3,photo du site (ambiance ou studio),site#15994 image 3,sources/site/full/15994_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2-1-scaled.jpg,
 armoire-abelia,active,4,photo du site (ambiance ou studio),site#15994 image 4,sources/site/full/15994_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2-4.png,
-armoire-abelia,active,5,photo du site (ambiance ou studio),site#15994 image 5,sources/site/full/15994_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-1-3.png,
+armoire-abelia,active,5,photo du site (ambiance ou studio),site#15994 image 5,sources/site/full/15994_4.jpg,{{FILES_BASE}}white-site-15994_4.jpg,
 bibliotheque-klay,active,1,photo du site (ambiance ou studio),site#15986 image 1,sources/site/full/15986_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/ddddddddd.png,
 bibliotheque-klay,active,2,photo du site (ambiance ou studio),site#15986 image 2,sources/site/full/15986_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/ddddddddd.png,
 bibliotheque-hive,active,1,photo du site (ambiance ou studio),site#15979 image 1,sources/site/full/15979_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-7.png,
 bibliotheque-hive,active,2,photo du site (ambiance ou studio),site#15979 image 2,sources/site/full/15979_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-7.png,
 bibliotheque-hive,active,3,photo du site (ambiance ou studio),site#15979 image 3,sources/site/full/15979_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-7.png,
 bibliotheque-hive,active,4,photo du site (ambiance ou studio),site#15979 image 4,sources/site/full/15979_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-7.png,
-console-pyramide,active,1,photo du site (ambiance ou studio),site#15972 image 1,sources/site/full/15972_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-3-3.png,
+console-pyramide,active,1,photo du site (ambiance ou studio),site#15972 image 1,sources/site/full/15972_0.jpg,{{FILES_BASE}}white-site-15972_0.jpg,
 console-pyramide,active,2,photo du site (ambiance ou studio),site#15972 image 2,sources/site/full/15972_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-1-2.png,
 console-pyramide,active,3,photo du site (ambiance ou studio),site#15972 image 3,sources/site/full/15972_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-2-2.png,
-console-pyramide,active,4,photo du site (ambiance ou studio),site#15972 image 4,sources/site/full/15972_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/9-3-3.png,
+console-pyramide,active,4,photo du site (ambiance ou studio),site#15972 image 4,sources/site/full/15972_3.jpg,{{FILES_BASE}}white-site-15972_3.jpg,
 pyramide-buffet,draft,1,photo du site (ambiance ou studio),site#15955 image 1,sources/site/full/15955_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-4-2.png,
 pyramide-buffet,draft,2,photo du site (ambiance ou studio),site#15955 image 2,sources/site/full/15955_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-4-2.png,
 pyramide-buffet,draft,3,photo du site (ambiance ou studio),site#15955 image 3,sources/site/full/15955_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-1-2.png,
 pyramide-buffet,draft,4,photo du site (ambiance ou studio),site#15955 image 4,sources/site/full/15955_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-2-3.png,
 pyramide-buffet,draft,5,photo du site (ambiance ou studio),site#15955 image 5,sources/site/full/15955_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/7-3-2.png,
-console-elara,active,1,photo du site (ambiance ou studio),site#15936 image 1,sources/site/full/15936_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-4-3.png,
-console-elara,active,2,photo du site (ambiance ou studio),site#15936 image 2,sources/site/full/15936_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-4-3.png,
+console-elara,active,1,photo du site (ambiance ou studio),site#15936 image 1,sources/site/full/15936_0.jpg,{{FILES_BASE}}white-site-15936_0.jpg,
+console-elara,active,2,photo du site (ambiance ou studio),site#15936 image 2,sources/site/full/15936_1.jpg,{{FILES_BASE}}white-site-15936_1.jpg,
 console-elara,active,3,photo du site (ambiance ou studio),site#15936 image 3,sources/site/full/15936_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-1-5.png,
 console-elara,active,4,photo du site (ambiance ou studio),site#15936 image 4,sources/site/full/15936_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-2-5.png,
 console-elara,active,5,photo du site (ambiance ou studio),site#15936 image 5,sources/site/full/15936_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/5-3-4.png,
-console-mini-pyramid,active,1,photo du site (ambiance ou studio),site#15930 image 1,sources/site/full/15930_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-3-1.png,
+console-mini-pyramid,active,1,photo du site (ambiance ou studio),site#15930 image 1,sources/site/full/15930_0.jpg,{{FILES_BASE}}white-site-15930_0.jpg,
 console-mini-pyramid,active,2,photo du site (ambiance ou studio),site#15930 image 2,sources/site/full/15930_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-2-3.png,
-console-mini-pyramid,active,3,photo du site (ambiance ou studio),site#15930 image 3,sources/site/full/15930_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/4-3-1.png,
-console-abelia,active,1,photo du site (ambiance ou studio),site#15914 image 1,sources/site/full/15914_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-8.png,
+console-mini-pyramid,active,3,photo du site (ambiance ou studio),site#15930 image 3,sources/site/full/15930_2.jpg,{{FILES_BASE}}white-site-15930_2.jpg,
+console-abelia,active,1,photo du site (ambiance ou studio),site#15914 image 1,sources/site/full/15914_0.jpg,{{FILES_BASE}}white-site-15914_0.jpg,
 console-abelia,active,2,photo du site (ambiance ou studio),site#15914 image 2,sources/site/full/15914_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-6.png,
 console-abelia,active,3,photo du site (ambiance ou studio),site#15914 image 3,sources/site/full/15914_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-6.png,
 console-abelia,active,4,photo du site (ambiance ou studio),site#15914 image 4,sources/site/full/15914_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-6.png,
-console-abelia,active,5,photo du site (ambiance ou studio),site#15914 image 5,sources/site/full/15914_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-8.png,
+console-abelia,active,5,photo du site (ambiance ou studio),site#15914 image 5,sources/site/full/15914_4.jpg,{{FILES_BASE}}white-site-15914_4.jpg,
 bibliotheque-bo-dad,active,1,photo du site (ambiance ou studio),site#15904 image 1,sources/site/full/15904_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1-4.png,
 bibliotheque-bo-dad,active,2,photo du site (ambiance ou studio),site#15904 image 2,sources/site/full/15904_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3-5.png,
 bibliotheque-bo-dad,active,3,photo du site (ambiance ou studio),site#15904 image 3,sources/site/full/15904_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-7.png,
@@ -715,21 +715,21 @@ salon-casablanca-u,active,3,photo du site (ambiance ou studio),site#15635 image 
 salon-casablanca-u,active,4,photo du site (ambiance ou studio),site#15635 image 4,sources/site/full/15635_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-4-1.png,
 salon-casablanca-u,active,5,photo du site (ambiance ou studio),site#15635 image 5,sources/site/full/15635_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-5.png,
 salon-casablanca-u,active,6,photo du site (ambiance ou studio),site#15635 image 6,sources/site/full/15635_5.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1-2.png,
-table-a-manger-cross,active,1,photo du site (ambiance ou studio),site#15562 image 1,sources/site/full/15562_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-1.png,
+table-a-manger-cross,active,1,photo du site (ambiance ou studio),site#15562 image 1,sources/site/full/15562_0.jpg,{{FILES_BASE}}white-site-15562_0.jpg,
 table-a-manger-cross,active,2,photo du site (ambiance ou studio),site#15562 image 2,sources/site/full/15562_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-1-1.png,
 table-a-manger-cross,active,3,photo du site (ambiance ou studio),site#15562 image 3,sources/site/full/15562_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-2.png,
 table-a-manger-cross,active,4,photo du site (ambiance ou studio),site#15562 image 4,sources/site/full/15562_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-3.png,
-table-a-manger-cross,active,5,photo du site (ambiance ou studio),site#15562 image 5,sources/site/full/15562_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/13-1.png,
-table-a-manger-denise,active,1,photo du site (ambiance ou studio),site#15535 image 1,sources/site/full/15535_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/10-2.png,
+table-a-manger-cross,active,5,photo du site (ambiance ou studio),site#15562 image 5,sources/site/full/15562_4.jpg,{{FILES_BASE}}white-site-15562_4.jpg,
+table-a-manger-denise,active,1,photo du site (ambiance ou studio),site#15535 image 1,sources/site/full/15535_0.jpg,{{FILES_BASE}}white-site-15535_0.jpg,
 table-a-manger-denise,active,2,photo du site (ambiance ou studio),site#15535 image 2,sources/site/full/15535_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/10-1-1.png,
 table-a-manger-denise,active,3,photo du site (ambiance ou studio),site#15535 image 3,sources/site/full/15535_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/10-2-1.png,
 table-a-manger-denise,active,4,photo du site (ambiance ou studio),site#15535 image 4,sources/site/full/15535_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/10-3.png,
-table-a-manger-denise,active,5,photo du site (ambiance ou studio),site#15535 image 5,sources/site/full/15535_4.jpg,https://misofa.ma/wp-content/uploads/2026/05/10-4.png,
+table-a-manger-denise,active,5,photo du site (ambiance ou studio),site#15535 image 5,sources/site/full/15535_4.jpg,{{FILES_BASE}}white-site-15535_4.jpg,
 miroir-vibes,active,1,photo du site (ambiance ou studio),site#15453 image 1,sources/site/full/15453_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-1.png,
 miroir-vibes,active,2,photo du site (ambiance ou studio),site#15453 image 2,sources/site/full/15453_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-1-1.png,
 miroir-vibes,active,3,photo du site (ambiance ou studio),site#15453 image 3,sources/site/full/15453_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-2-1.png,
 miroir-vibes,active,4,photo du site (ambiance ou studio),site#15453 image 4,sources/site/full/15453_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/2-3-1.png,
-miroir-wavy,active,1,photo du site (ambiance ou studio),site#15445 image 1,sources/site/full/15445_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-icon.jpg,
-miroir-wavy,active,2,photo du site (ambiance ou studio),site#15445 image 2,sources/site/full/15445_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1.png,
-miroir-wavy,active,3,photo du site (ambiance ou studio),site#15445 image 3,sources/site/full/15445_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3.png,
-miroir-wavy,active,4,photo du site (ambiance ou studio),site#15445 image 4,sources/site/full/15445_3.jpg,https://misofa.ma/wp-content/uploads/2026/05/1.png,
+miroir-wavy,active,1,photo du site (ambiance ou studio),site#15445 image 4,sources/site/full/15445_3.jpg,{{FILES_BASE}}white-site-15445_3.jpg,
+miroir-wavy,active,2,photo du site (ambiance ou studio),site#15445 image 1,sources/site/full/15445_0.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-icon.jpg,
+miroir-wavy,active,3,photo du site (ambiance ou studio),site#15445 image 2,sources/site/full/15445_1.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-1.png,
+miroir-wavy,active,4,photo du site (ambiance ou studio),site#15445 image 3,sources/site/full/15445_2.jpg,https://misofa.ma/wp-content/uploads/2026/05/1-3.png,

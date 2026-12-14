@@ -48,6 +48,13 @@ The setup has to be done in MISOFA's Shopify store. The Shopify store connected 
 
 - **Product descriptions:** the source sheet and site give none for most products, so product pages show the title, price, dimensions and the verified metafields only.
 - **Policies:** no refund, shipping, privacy or terms text was found in the sources. Write them in *Settings > Policies*; the theme already styles those pages and links them in the footer once they exist.
+- **Product photos for the white presentation.** 46 of the 158 active products have no usable white image, so their cards still show an interior or a tight grey studio shot. They fall into three cases:
+  - **Interior photos only:** for example the bibliothèques NOBILI, KLAY, HIVE, BO-DAD and RUCHE; buffets BARI, NICOLA and PYRAMIDE; the TV unit PYRAMIDE; the mirror VIBES; the bedside tables LUXIO and FANCY 3 and 4; salons CHARMY, LEGNO and CASABLANCA U.
+  - **Piece touching the frame:** 17 studio photos, for example salon ARNO, chaise DALIA and table BOHÈME RONDE.
+  - **Source under 640 px:** for example salon ME-TIME, chaise BOSS and tables basses OLISA and STEP.
+  
+  The lists are in `catalog/white-images.json` and `catalog/image-audit.json`. A complete cutout on white, at least 1600 px wide, would let each join the white system: re-run `tools/make-white-images.js`, then `tools/build-catalog.js`. None of these products is used on the homepage.
+- **Mixed dimension text:** some site products store all sizes in one dimension field, for example CLOUD (« 90 × 200 cm 120 × 200 cm … ») and canapé ELITE. Cards cut it to one line; separate variants or a clean metafield would read better.
 - **Homepage confirmations:** the pieces linked to the room photo (`site-15591_3.jpg`) and the configuration photos come from the product pages they belong to. MISOFA should confirm each hotspot and caption before launch.
 - **Delivery and installation terms:** zones, lead times and costs. The product-page section stays hidden until it is written.
 - **Care advice:** per material, or one general text.

@@ -1,6 +1,7 @@
 // Side-by-side before/after composites: qa/before-r2 + qa/after-r2 -> qa/compare-r2 (top 2200 px of each).
 const sharp = require('sharp'); const fs = require('fs'); const path = require('path');
-const B = 'qa/before-r2', A = 'qa/after-r2', O = 'qa/compare-r2'; fs.mkdirSync(O, { recursive: true });
+// node tools/compare-r2.js [beforeDir afterDir outDir]  (defaults: round 2)
+const [B, A, O] = process.argv.length > 4 ? process.argv.slice(2, 5) : ['qa/before-r2', 'qa/after-r2', 'qa/compare-r2']; fs.mkdirSync(O, { recursive: true });
 const label = (t, w) => Buffer.from(`<svg width="${w}" height="56"><rect width="100%" height="100%" fill="#1E1B18"/><text x="20" y="37" font-family="Arial" font-size="26" fill="#fff">${t}</text></svg>`);
 (async () => {
   for (const f of fs.readdirSync(A).filter((f) => fs.existsSync(path.join(B, f)))) {

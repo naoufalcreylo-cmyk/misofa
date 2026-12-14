@@ -5,7 +5,7 @@
       "settings": {
         "image": "shopify://shop_images/site-15686_2.jpg",
         "image_mobile": "",
-        "height": "large",
+        "height": "medium",
         "position": "bottom-left",
         "overlay": 40,
         "label": "MISOFA, Casablanca",
@@ -22,7 +22,7 @@
     "departments": {
       "type": "department-list",
       "settings": {
-        "heading": "Explorer par rayon"
+        "heading": "Explorer les collections"
       },
       "blocks": {
         "d1": {
@@ -44,12 +44,20 @@
         "d3": {
           "type": "collection",
           "settings": {
+            "collection": "tables-basses",
+            "label": "Tables basses",
+            "image": "shopify://shop_images/dept-misofa-image49.jpg"
+          }
+        },
+        "d4": {
+          "type": "collection",
+          "settings": {
             "collection": "tables-a-manger",
             "label": "Tables à manger",
             "image": "shopify://shop_images/dept-misofa-image64.jpg"
           }
         },
-        "d4": {
+        "d5": {
           "type": "collection",
           "settings": {
             "collection": "chaises",
@@ -57,7 +65,7 @@
             "image": "shopify://shop_images/dept-misofa-image24.jpg"
           }
         },
-        "d5": {
+        "d6": {
           "type": "collection",
           "settings": {
             "collection": "lits",
@@ -65,7 +73,15 @@
             "image": "shopify://shop_images/dept-site-16195_0.jpg"
           }
         },
-        "d6": {
+        "d7": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables-de-chevet",
+            "label": "Chevets",
+            "image": "shopify://shop_images/dept-site-16378_0.jpg"
+          }
+        },
+        "d8": {
           "type": "collection",
           "settings": {
             "collection": "rangements",
@@ -80,85 +96,33 @@
         "d3",
         "d4",
         "d5",
-        "d6"
-      ]
-    },
-    "configurations": {
-      "type": "configuration-guide",
-      "settings": {
-        "eyebrow": "Salon",
-        "heading": "Angle, U ou canapé ?",
-        "text": "<p>Trois façons d’organiser le séjour. Chaque modèle est présenté avec ses dimensions et son prix.</p>"
-      },
-      "blocks": {
-        "k1": {
-          "type": "configuration",
-          "settings": {
-            "collection": "salons-d-angle",
-            "label": "Salons d’angle",
-            "image": "shopify://shop_images/site-15652_1.jpg",
-            "text": "Deux côtés en L, pour s’adosser à deux murs ou délimiter le coin salon d’une grande pièce."
-          }
-        },
-        "k2": {
-          "type": "configuration",
-          "settings": {
-            "collection": "salons-en-u",
-            "label": "Salons en U",
-            "image": "shopify://shop_images/site-17814_2.jpg",
-            "text": "Trois côtés autour d’une table basse, pour recevoir nombreux dans un séjour spacieux."
-          }
-        },
-        "k3": {
-          "type": "configuration",
-          "settings": {
-            "collection": "canapes",
-            "label": "Canapés",
-            "image": "shopify://shop_images/site-16047_3.jpg",
-            "text": "Une assise droite, facile à placer face à la télévision ou dos à un espace ouvert."
-          }
-        }
-      },
-      "block_order": [
-        "k1",
-        "k2",
-        "k3"
+        "d6",
+        "d7",
+        "d8"
       ]
     },
     "selection": {
-      "type": "product-selection",
-      "blocks": {
-        "t1": {
-          "type": "tab",
-          "settings": {
-            "label": "Tables basses",
-            "collection": "tables-basses"
-          }
-        },
-        "t2": {
-          "type": "tab",
-          "settings": {
-            "label": "Tables d’appoint",
-            "collection": "tables-d-appoint"
-          }
-        },
-        "t3": {
-          "type": "tab",
-          "settings": {
-            "label": "Meubles TV",
-            "collection": "meubles-tv"
-          }
-        }
-      },
-      "block_order": [
-        "t1",
-        "t2",
-        "t3"
-      ],
+      "type": "featured-products",
+      "blocks": {},
+      "block_order": [],
       "settings": {
-        "eyebrow": "Salon",
-        "heading": "Autour du canapé",
-        "limit": 8
+        "show_from_price": true,
+        "layout": "grid",
+        "heading": "La sélection MISOFA",
+        "text": "Du salon à la chambre, huit pièces de la collection actuelle.",
+        "limit": 8,
+        "link_label": "Toutes les collections",
+        "link_url": "/collections",
+        "products": [
+          "salon-karen",
+          "canape-moon",
+          "fauteuil-serenity",
+          "table-basse-lunela",
+          "table-a-manger-syra",
+          "chaise-cady",
+          "lit-alba",
+          "buffet-orga"
+        ]
       }
     },
     "room": {
@@ -183,19 +147,34 @@
         "c1": {
           "type": "complement",
           "settings": {
-            "product": "buffet-orga"
+            "product": "table-a-manger-echec"
           }
         },
         "c2": {
           "type": "complement",
           "settings": {
-            "product": "console-wavy"
+            "product": "chaise-origa"
           }
         },
-        "c3": {
-          "type": "complement",
+        "l1": {
+          "type": "collection",
           "settings": {
-            "product": "miroir-wavy"
+            "collection": "tables-a-manger",
+            "label": "Tables à manger"
+          }
+        },
+        "l2": {
+          "type": "collection",
+          "settings": {
+            "collection": "chaises",
+            "label": "Chaises"
+          }
+        },
+        "l3": {
+          "type": "collection",
+          "settings": {
+            "collection": "buffets",
+            "label": "Buffets"
           }
         }
       },
@@ -204,15 +183,16 @@
         "h2",
         "c1",
         "c2",
-        "c3"
+        "l1",
+        "l2",
+        "l3"
       ],
       "settings": {
         "eyebrow": "Salle à manger",
-        "heading": "Une salle à manger, pièce par pièce",
+        "heading": "Autour de la table",
         "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom.</p>",
         "image": "shopify://shop_images/site-15591_3.jpg",
         "label_scene": "Sur la photo",
-        "label_extras": "Pour compléter",
         "show_note": true
       }
     },
@@ -221,7 +201,7 @@
       "settings": {
         "eyebrow": "Bien choisir",
         "heading": "Avant de commander",
-        "text": "<p>Quelques vérifications simples évitent les mauvaises surprises le jour de la livraison.</p>",
+        "text": "<p>Cinq vérifications avant de choisir une pièce.</p>",
         "help_title": "Avec MISOFA",
         "help_text": "Une mesure à confirmer, une question sur un modèle : écrivez-nous ou appelez le showroom.",
         "whatsapp_topic": "une question avant de commander."
@@ -279,15 +259,192 @@
         "heading": "Voir les pièces avant de choisir.",
         "text": "<p>Salons, tables et rangements sont exposés au showroom MISOFA de Californie, à Casablanca.</p>"
       }
+    },
+    "salon": {
+      "type": "featured-products",
+      "blocks": {
+        "l1": {
+          "type": "collection",
+          "settings": {
+            "collection": "salons-d-angle",
+            "label": "Salons d’angle",
+            "text": "En L, pour s’adosser à deux murs ou délimiter le coin salon."
+          }
+        },
+        "l2": {
+          "type": "collection",
+          "settings": {
+            "collection": "salons-en-u",
+            "label": "Salons en U",
+            "text": "Trois côtés autour de la table basse, pour recevoir nombreux."
+          }
+        },
+        "l3": {
+          "type": "collection",
+          "settings": {
+            "collection": "canapes",
+            "label": "Canapés",
+            "text": "Une assise droite, face à la télévision ou dos à un espace ouvert."
+          }
+        },
+        "l4": {
+          "type": "collection",
+          "settings": {
+            "collection": "fauteuils",
+            "label": "Fauteuils & poufs",
+            "text": "Une place de plus autour du canapé."
+          }
+        }
+      },
+      "block_order": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+      ],
+      "settings": {
+        "show_from_price": true,
+        "layout": "top",
+        "eyebrow": "Salon",
+        "heading": "Le salon, selon vos envies",
+        "text": "Choisissez d’abord la forme, puis le modèle.",
+        "limit": 4,
+        "products": [
+          "salon-bentley",
+          "salon-balero-u",
+          "canape-berkeley",
+          "fauteuil-moon"
+        ]
+      }
+    },
+    "chambre": {
+      "type": "featured-products",
+      "blocks": {
+        "l1": {
+          "type": "collection",
+          "settings": {
+            "collection": "lits",
+            "label": "Lits"
+          }
+        },
+        "l2": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables-de-chevet",
+            "label": "Tables de chevet"
+          }
+        },
+        "l3": {
+          "type": "collection",
+          "settings": {
+            "collection": "armoires",
+            "label": "Armoires"
+          }
+        }
+      },
+      "block_order": [
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "settings": {
+        "show_from_price": true,
+        "layout": "feature",
+        "eyebrow": "Chambre",
+        "heading": "Pour la chambre",
+        "text": "Des lits en plusieurs largeurs, et les chevets qui les accompagnent.",
+        "limit": 4,
+        "image": "shopify://shop_images/site-16195_4.jpg",
+        "caption_product": "lit-cloud",
+        "image_right": true,
+        "products": [
+          "lit-cloud",
+          "lit-butterfly",
+          "table-de-chevet-nico",
+          "table-de-chevet-oscar"
+        ]
+      }
+    },
+    "complements": {
+      "type": "featured-products",
+      "blocks": {
+        "l1": {
+          "type": "collection",
+          "settings": {
+            "collection": "buffets",
+            "label": "Buffets"
+          }
+        },
+        "l2": {
+          "type": "collection",
+          "settings": {
+            "collection": "consoles",
+            "label": "Consoles"
+          }
+        },
+        "l3": {
+          "type": "collection",
+          "settings": {
+            "collection": "bibliotheques",
+            "label": "Bibliothèques"
+          }
+        },
+        "l4": {
+          "type": "collection",
+          "settings": {
+            "collection": "meubles-tv",
+            "label": "Meubles TV"
+          }
+        },
+        "l5": {
+          "type": "collection",
+          "settings": {
+            "collection": "miroirs",
+            "label": "Miroirs"
+          }
+        },
+        "l6": {
+          "type": "collection",
+          "settings": {
+            "collection": "luminaires",
+            "label": "Luminaires"
+          }
+        }
+      },
+      "block_order": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "settings": {
+        "show_from_price": true,
+        "layout": "aside",
+        "eyebrow": "Rangements et décoration",
+        "heading": "Les pièces qui complètent l’intérieur",
+        "limit": 6,
+        "products": [
+          "buffet-calyra",
+          "console-elara",
+          "meuble-tv-abelia",
+          "buffet-lunara",
+          "console-maria",
+          "miroir-wavy"
+        ]
+      }
     }
   },
   "order": [
     "hero",
     "departments",
-    "configurations",
     "selection",
+    "salon",
     "room",
-    "guide",
-    "showroom"
+    "chambre",
+    "complements",
+    "showroom",
+    "guide"
   ]
 }

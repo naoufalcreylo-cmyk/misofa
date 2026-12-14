@@ -1,7 +1,7 @@
 {
   "base": "http://127.0.0.1:4200",
-  "date": "2026-12-14T19:42:23.485Z",
-  "passed": 87,
+  "date": "2026-12-14T21:11:19.959Z",
+  "passed": 95,
   "failed": 0,
   "results": [
     {
@@ -27,12 +27,27 @@
     {
       "name": "mega: text-only, sized to content, inside viewport",
       "pass": true,
-      "detail": "450×238"
+      "detail": "482×262"
     },
     {
       "name": "mega: \"Voir tout le salon\" link",
       "pass": true,
       "detail": ""
+    },
+    {
+      "name": "mega: Salon grouped (Salons & assises / Tables & meubles)",
+      "pass": true,
+      "detail": "Salons & assises | Tables & meubles"
+    },
+    {
+      "name": "mega: opaque white panel, no fade, 16px links",
+      "pass": true,
+      "detail": "{\"bg\":\"rgb(255, 255, 255)\",\"anim\":\"megaIn\",\"fs\":\"16px\"}"
+    },
+    {
+      "name": "mega: aligned under its trigger",
+      "pass": true,
+      "detail": "232 vs 232"
     },
     {
       "name": "mega: Tab moves into panel",
@@ -112,12 +127,12 @@
     {
       "name": "home: every internal link returns 200",
       "pass": true,
-      "detail": "41 links"
+      "detail": "51 links"
     },
     {
       "name": "home: every department shortcut leads to products",
       "pass": true,
-      "detail": "/collections/salon=24 /collections/fauteuils=8 /collections/tables-a-manger=20 /collections/chaises=18 /collections/lits=3 /collections/rangements=13"
+      "detail": "/collections/salon=24 /collections/fauteuils=8 /collections/tables-basses=24 /collections/tables-a-manger=20 /collections/chaises=18 /collections/lits=3 /collections/tables-de-chevet=7 /collections/rangements=13"
     },
     {
       "name": "home: one h1",
@@ -127,7 +142,32 @@
     {
       "name": "home: no product repeated across sections",
       "pass": true,
-      "detail": "24 products"
+      "detail": "27 products"
+    },
+    {
+      "name": "home: product cards span at least 8 product types",
+      "pass": true,
+      "detail": "salon d'angle, canapé, fauteuil, table basse, table à manger, chaise, lit, buffet, salon en u, table de chevet, console, meuble tv, miroir"
+    },
+    {
+      "name": "home: early selection of about eight pieces",
+      "pass": true,
+      "detail": "8 cards"
+    },
+    {
+      "name": "home: product selections use white product images",
+      "pass": true,
+      "detail": "26/26"
+    },
+    {
+      "name": "home: at least three product selections",
+      "pass": true,
+      "detail": "4 sections"
+    },
+    {
+      "name": "home: no empty collection promoted",
+      "pass": true,
+      "detail": "15 collection links"
     },
     {
       "name": "home: room note says pieces are sold separately",

@@ -19,6 +19,7 @@ The domain and the current misofa.ma site have not been touched.
 | Outstanding assets, decisions and store configuration | [06-outstanding.md](06-outstanding.md) |
 | Visual revision on the Nook reference (differences, compliance table, screenshots) | [07-nook-redesign.md](07-nook-redesign.md) |
 | Refinement round: departments, text menus, homepage, product and collection pages (before/after) | [08-refinement.md](08-refinement.md), `qa/compare-r2/` |
+| Merchandising round: grouped menus, full-catalogue homepage, white product images (before/after) | [09-merchandising.md](09-merchandising.md), `qa/compare-r3/` |
 | Brand files: original logo, dark derivative, favicon | `brand/` |
 | Optimized images (492 files, 60 MB) | `media/` |
 | Tools: rebuild the catalogue, images, preview and tests | `tools/` (see 02 and 05) |

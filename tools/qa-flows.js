@@ -34,6 +34,12 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
     const box = await panel.boundingBox(); const vw = p.viewportSize().width;
     ok('mega: text-only, sized to content, inside viewport', !(await panel.locator('img, picture, figure').count()) && box.height < 420 && box.x >= 0 && box.x + box.width <= vw, Math.round(box.width) + '×' + Math.round(box.height));
     ok('mega: "Voir tout le salon" link', links.some(t => /Voir tout le salon/.test(t)));
+    const heads = await panel.locator('.mega__heading').allTextContents();
+    ok('mega: Salon grouped (Salons & assises / Tables & meubles)', heads.join('|') === 'Salons & assises|Tables & meubles', heads.join(' | '));
+    const look = await panel.evaluate((el) => { const cs = getComputedStyle(el); return { bg: cs.backgroundColor, anim: cs.animationName, fs: getComputedStyle(el.querySelector('.mega__link')).fontSize }; });
+    ok('mega: opaque white panel, no fade, 16px links', look.bg === 'rgb(255, 255, 255)' && look.fs === '16px', JSON.stringify(look));
+    const tb = await btn.boundingBox();
+    ok('mega: aligned under its trigger', Math.abs(box.x - tb.x) <= 2 && box.y >= tb.y + tb.height - 8, Math.round(box.x) + ' vs ' + Math.round(tb.x));
     await p.keyboard.press('Tab'); ok('mega: Tab moves into panel', await p.evaluate(() => !!document.activeElement.closest('.mega')));
     await p.keyboard.press('Escape'); await p.waitForTimeout(100);
     ok('mega: Escape closes and returns focus', !(await panel.isVisible()) && await p.evaluate(() => document.activeElement.classList.contains('nav__top')));
@@ -95,6 +101,22 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
     const prodHrefs = await p.locator('main a[href*="/products/"]').evaluateAll((as) => as.map((a) => a.pathname));
     const perCard = [...new Set(prodHrefs)]; const dupes = await p.locator('main .shopify-section').evaluateAll((ss) => { const seen = {}, d = []; ss.forEach((s) => new Set(Array.from(s.querySelectorAll('a[href*="/products/"]')).map((a) => a.pathname)).forEach((h) => { if (seen[h]) d.push(h); seen[h] = 1; })); return d; });
     ok('home: no product repeated across sections', !dupes.length, dupes.join(' ') || perCard.length + ' products');
+    // breadth: product cards on the homepage cover many departments, not only the salon
+    const types = await p.locator('main .card__type').evaluateAll((els) => [...new Set(els.map((e) => e.textContent.trim().toLowerCase()))]);
+    ok('home: product cards span at least 8 product types', types.length >= 8, types.join(', '));
+    const sel = await p.locator('.fp--grid .card').count();
+    ok('home: early selection of about eight pieces', sel >= 8, sel + ' cards');
+    // white product presentation: cards in the homepage selections use the white 4:3 derivatives
+    const imgs = await p.locator('main .fp .card__img:not(.card__img--alt), main .room .card__img:not(.card__img--alt)').evaluateAll((els) => els.map((e) => e.getAttribute('src') || ''));
+    const white = imgs.filter((u) => /white-/.test(u)).length;
+    ok('home: product selections use white product images', imgs.length >= 20 && white === imgs.length, white + '/' + imgs.length);
+    const fps = await p.locator('main .fp').count();
+    ok('home: at least three product selections', fps >= 3, fps + ' sections');
+    // collection links on the homepage never promote an empty collection
+    const colLinks = [...new Set(await p.locator('main .fp-link, main .pill-link').evaluateAll((as) => as.map((a) => a.getAttribute('href'))))];
+    const emptyCols = [];
+    for (const h of colLinks) { const t = await (await p.request.get(BASE + h)).text(); if (!/class="card[ "]/.test(t)) emptyCols.push(h); }
+    ok('home: no empty collection promoted', colLinks.length >= 8 && !emptyCols.length, emptyCols.join(' ') || colLinks.length + ' collection links');
     ok('home: room note says pieces are sold separately', /vendue séparément/.test(await p.locator('main').innerText()));
     await p.goto(BASE + '/products/salon-viera');
     ok('product: single fixed dimension is not shown as a choice', !(await p.locator('.picker .pill:visible').count()) && /435/.test(await p.locator('.buy__dims').innerText()));
