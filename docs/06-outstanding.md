@@ -41,7 +41,7 @@ The setup has to be done in MISOFA's Shopify store. The Shopify store connected 
 | 6 | Name the 73 draft site listings (cushions and decorative objects with identical titles), or leave them unpublished | `reconciliation.csv` |
 | 7 | Confirm that ZENITH and CLARA are photographed together. The pairing is inferred from the photo. | homepage |
 | 8 | Confirm the "7 jours sur 7" fact in L'univers MISOFA. It is derived from the posted hours (Monday–Saturday, Sunday). | homepage |
-| 9 | Confirm the hero caption "salon VIERA au showroom", identified from the site listing's photo | homepage |
+| 9 | Confirm the hero caption "salon ORLANDO" (photo of the ORLANDO listing) and the collage captions, identified from the site listings' photos | homepage |
 | 10 | Say whether the site's "artisan workshop / hand-finished" claims can be used. They are not used today. | 01 |
 
 ## C. Content and assets to supply
@@ -52,7 +52,7 @@ The setup has to be done in MISOFA's Shopify store. The Shopify store connected 
 - **Photos:**
   - Separate photos for products that share an image (CLARA 240 / OPALE 220, SCALA, GLORIA, GALET, ZENO, NOYA).
   - Sheet photos for DIVANO EN U and CHAISE CADY.
-  - Photos at 1600 px or more. The site photos stop at 1254 px, so the hero is laid out at about 58% width to avoid upscaling.
+  - Landscape photos of 2000 px or more for the full-width hero. The site photos stop at 1254 px and are square, so the hero is a crop shown slightly upscaled on wide screens (about 1.15× at 1440 px).
 - **Logo:** a vector file (SVG or PDF) would be sharper than the 1387 px PNG used to build the dark version. The original white version is kept in `brand/`.
 - **Text for the L'univers MISOFA page:** history, values and team. The current texts state only verified facts.
 - **Instagram:** the account could not be viewed (login wall). Any Instagram content has to be supplied directly.

@@ -10,7 +10,7 @@ Ce guide explique comment modifier le site au quotidien, sans toucher au code. T
 |---|---|
 | Logo et favicon | Le logo foncé (fond transparent) et sa largeur sur ordinateur et sur mobile. Sans logo chargé, le thème utilise le logo MISOFA fourni. |
 | Couleurs | Le site est blanc. Gardez un fond blanc et un texte noir. « Fond des photos produit » est le gris très clair derrière les photos. |
-| Typographie | Deux polices : Jost (titres) et Figtree (texte). N'ajoutez pas de troisième police. |
+| Typographie | Une seule famille : Mona Sans (titres en 500, texte en 400), choisie dans la bibliothèque de polices Shopify. N'ajoutez pas d'autre police. |
 | Cartes produit | Format des photos (4:3 par défaut), deuxième photo au survol, famille, dimensions, pourcentage de remise. |
 | Contact et showroom | Numéro WhatsApp, début du message WhatsApp, téléphone, e-mail, adresse, horaires, lien Google Maps. **Ces informations s'affichent partout** : menu mobile, fiche produit, page Showroom, pied de page. |
 | Réseaux sociaux | Liens Instagram, TikTok, Facebook. Un lien vide n'est pas affiché. |
@@ -21,15 +21,17 @@ Ce guide explique comment modifier le site au quotidien, sans toucher au code. T
 
 Dans *Personnaliser*, sur la page d'accueil, chaque bloc se modifie dans la colonne de gauche.
 
-1. **Ouverture éditoriale** : photo, titre, texte, deux liens, légende « En photo » (avec lien vers le produit photographié), cadre décalé (le motif du logo). Choisissez une photo d'au moins 1200 px de large.
-2. **Explorer les collections** : une tuile par collection, au format « grande », « moitié » ou « tiers ». Une collection vide n'est pas affichée.
-3. **La sélection MISOFA** : un onglet par collection (10 pièces au maximum par onglet). L'ordre des pièces est celui de la collection.
-4. **Pièce en vue** : deux photos et un texte sur une pièce, plus la liste des produits mis en avant.
-5. **Composer un intérieur** : une photo d'ambiance et des points cliquables. Pour chaque point, choisissez le produit et sa position (X et Y en % de la photo). **Ne placez un point que sur un produit réellement présent sur la photo.**
-6. **L'univers MISOFA** : texte et repères (libellé et valeur). N'écrivez que des faits vérifiables.
+1. **Grande image** : photo paysage pleine largeur, texte en bas à gauche (surtitre, titre, un lien, un second facultatif), assombrissement réglable, légende « En photo » avec lien vers la pièce photographiée. Réglez le **point focal** de la photo (*Contenu > Fichiers*) pour garder la pièce visible sur mobile ; une photo mobile distincte est possible. Photo de 2000 px de large conseillée.
+2. **Rayons** : jusqu'à 8 raccourcis (collection, libellé court, photo détourée sur fond blanc). Un rayon dont la collection est vide n'est pas affiché.
+3. **Composition éditoriale** : une grande photo d'intérieur et deux plus petites, chacune liée à une collection.
+4. **La sélection MISOFA** : un onglet par collection (10 pièces au maximum par onglet). L'ordre des pièces est celui de la collection.
+5. **Pièce en vue** : deux photos et un texte sur une pièce, plus la liste des produits mis en avant.
+6. **Composer un intérieur** : une photo d'ambiance et des points cliquables. Pour chaque point, choisissez le produit et sa position (X et Y en % de la photo). **Ne placez un point que sur un produit réellement présent sur la photo.**
 7. **Showroom et conseil** : photo, puis trois blocs séparés : *Visiter* (adresse, horaires, itinéraire), *Demander conseil* (WhatsApp, téléphone, e-mail) et *Acheter*. Les coordonnées viennent des Paramètres du thème.
 
 Le **bandeau d'information** (en haut de toutes les pages) se modifie dans l'en-tête.
+
+**En-tête** : ligne 1 = logo, champ de recherche « Que recherchez-vous ? », compte (si les comptes clients sont activés) et panier ; ligne 2 = rayons du menu principal (avec menu déroulant) puis le menu secondaire. Le réglage « Rayons affichés en vignettes » (par défaut `salon`) choisit les rayons dont le menu déroulant montre des photos ; les autres s'affichent en colonnes de texte.
 
 ## 3. Les produits
 

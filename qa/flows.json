@@ -1,7 +1,7 @@
 {
   "base": "http://127.0.0.1:4200",
-  "date": "2026-12-14T16:17:23.769Z",
-  "passed": 72,
+  "date": "2026-12-14T18:25:32.752Z",
+  "passed": 80,
   "failed": 0,
   "results": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "mega: lists collections + \"Voir tout\"",
       "pass": true,
-      "detail": "Voir tout (86) \n | \n                          Salons d’angle19 | \n                          Salons en U4 | \n                          Canapés7"
+      "detail": "\n                          \n                          Salons d’angle\n                         | \n                          \n                          Salons en U\n                         | \n                          \n                          Canapés\n                         | \n                          \n                          Fauteuils & poufs\n                        "
     },
     {
       "name": "mega: Tab moves into panel",
@@ -55,7 +55,12 @@
       "detail": ""
     },
     {
-      "name": "search: dialog opens with focus in field",
+      "name": "search: desktop field visible in header (not icon-only)",
+      "pass": true,
+      "detail": "Que recherchez-vous ?"
+    },
+    {
+      "name": "search: focus shows suggestions panel",
       "pass": true,
       "detail": ""
     },
@@ -65,12 +70,47 @@
       "detail": "ZENITH"
     },
     {
+      "name": "search: Escape closes panel, focus stays in field",
+      "pass": true,
+      "detail": ""
+    },
+    {
       "name": "search: results page",
       "pass": true,
       "detail": "http://127.0.0.1:4200/search?q=zenith&options%5Bprefix%5D=last"
     },
     {
       "name": "search: empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search (390): dialog opens with focus in field",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search (390): predictive results",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home: no shopify:// or empty destinations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home: every internal link returns 200",
+      "pass": true,
+      "detail": "60 links"
+    },
+    {
+      "name": "home: every department shortcut leads to products",
+      "pass": true,
+      "detail": "/collections/salon=24 /collections/fauteuils=8 /collections/tables-a-manger=20 /collections/chaises=18 /collections/lits=3 /collections/rangements=13"
+    },
+    {
+      "name": "home: one h1",
       "pass": true,
       "detail": ""
     },
@@ -137,7 +177,7 @@
     {
       "name": "variant: gallery shows variant image",
       "pass": true,
-      "detail": "thumb 0"
+      "detail": "thumb 6"
     },
     {
       "name": "zoom: opens dialog",
@@ -265,7 +305,7 @@
       "detail": ""
     },
     {
-      "name": "layout shift /collections/salon @1440: CLS 0.001",
+      "name": "layout shift /collections/salon @1440: CLS 0.003",
       "pass": true,
       "detail": ""
     },

@@ -1,87 +1,131 @@
 {
   "sections": {
     "hero": {
-      "type": "hero-editorial",
+      "type": "hero-banner",
       "settings": {
-        "image": "shopify://shop_images/site-15652_1.jpg",
-        "eyebrow": "MISOFA, Casablanca",
-        "heading": "Le mobilier qui donne une présence à votre intérieur.",
-        "text": "<p>Salons, tables, chaises et rangements contemporains, présentés avec leurs dimensions et leurs prix, en ligne et au showroom de Californie.</p>",
-        "cta_label": "Explorer les collections",
+        "image": "shopify://shop_images/site-15686_2.jpg",
+        "image_mobile": "",
+        "height": "large",
+        "position": "bottom-left",
+        "overlay": 40,
+        "label": "MISOFA, Casablanca",
+        "heading": "L’art de vivre, signé MISOFA.",
+        "text": "",
+        "cta_label": "Découvrir la collection",
         "cta_link": "shopify://collections/salon",
-        "link2_label": "Visiter le showroom",
-        "link2_link": "shopify://pages/showroom",
-        "caption": "salon VIERA au showroom",
-        "caption_link": "shopify://products/salon-viera",
-        "layout": "image-right",
-        "frame": true
+        "cta2_label": "",
+        "cta2_link": "",
+        "caption": "salon ORLANDO",
+        "caption_link": "shopify://products/salon-orlando"
       }
     },
-    "mosaic": {
-      "type": "collection-mosaic",
+    "departments": {
+      "type": "department-list",
+      "settings": {
+        "heading": "Explorer par rayon"
+      },
       "blocks": {
-        "salon": {
+        "d1": {
           "type": "collection",
           "settings": {
             "collection": "salon",
-            "image": "shopify://shop_images/site-15635_1.jpg",
-            "size": "feature"
+            "label": "Salons",
+            "image": "shopify://shop_images/misofa-image3.jpg"
           }
         },
-        "sam": {
+        "d2": {
           "type": "collection",
           "settings": {
-            "collection": "salle-a-manger",
-            "image": "shopify://shop_images/site-15544_2.jpg",
-            "size": "half"
+            "collection": "fauteuils",
+            "label": "Fauteuils",
+            "image": "shopify://shop_images/site-17875_0.jpg"
           }
         },
-        "chambre": {
+        "d3": {
           "type": "collection",
           "settings": {
-            "collection": "chambre",
-            "image": "shopify://shop_images/site-16214_1.jpg",
-            "size": "half"
+            "collection": "tables-a-manger",
+            "label": "Tables à manger",
+            "image": "shopify://shop_images/misofa-image64.jpg"
           }
         },
-        "rangements": {
+        "d4": {
+          "type": "collection",
+          "settings": {
+            "collection": "chaises",
+            "label": "Chaises",
+            "image": "shopify://shop_images/misofa-image24.jpg"
+          }
+        },
+        "d5": {
+          "type": "collection",
+          "settings": {
+            "collection": "lits",
+            "label": "Lits",
+            "image": "shopify://shop_images/site-16195_0.jpg"
+          }
+        },
+        "d6": {
           "type": "collection",
           "settings": {
             "collection": "rangements",
-            "image": "shopify://shop_images/site-15785_2.jpg",
-            "size": "third"
-          }
-        },
-        "deco": {
-          "type": "collection",
-          "settings": {
-            "collection": "decoration",
-            "image": "shopify://shop_images/site-15453_2.jpg",
-            "size": "third"
-          }
-        },
-        "tables": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-basses",
-            "image": "shopify://shop_images/site-16595_2.jpg",
-            "size": "third"
+            "label": "Rangements",
+            "image": "shopify://shop_images/misofa-image107.jpg"
           }
         }
       },
       "block_order": [
-        "salon",
-        "sam",
-        "chambre",
-        "rangements",
-        "deco",
-        "tables"
-      ],
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ]
+    },
+    "collage": {
+      "type": "editorial-collage",
       "settings": {
-        "heading": "Explorer les collections",
-        "link_label": "Toutes les collections",
-        "link": "shopify://collections"
-      }
+        "heading": "",
+        "layout": "left"
+      },
+      "blocks": {
+        "c1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-15652_1.jpg",
+            "heading": "Salons d’angle",
+            "link_label": "Voir les salons d’angle",
+            "collection": "salons-d-angle",
+            "link": ""
+          }
+        },
+        "c2": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-15517_1.jpg",
+            "heading": "Tables à manger",
+            "link_label": "Voir les tables",
+            "collection": "tables-a-manger",
+            "link": ""
+          }
+        },
+        "c3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-16047_3.jpg",
+            "heading": "Canapés",
+            "link_label": "Voir les canapés",
+            "collection": "canapes",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ]
     },
     "selection": {
       "type": "product-selection",
@@ -203,46 +247,6 @@
         "label_extras": "Pour compléter"
       }
     },
-    "story": {
-      "type": "brand-story",
-      "blocks": {
-        "f1": {
-          "type": "fact",
-          "settings": {
-            "label": "Showroom",
-            "value": "Californie, Casablanca"
-          }
-        },
-        "f2": {
-          "type": "fact",
-          "settings": {
-            "label": "Univers",
-            "value": "Salon, salle à manger, chambre, rangements, décoration"
-          }
-        },
-        "f3": {
-          "type": "fact",
-          "settings": {
-            "label": "Ouvert",
-            "value": "7 jours sur 7"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f2",
-        "f3"
-      ],
-      "settings": {
-        "eyebrow": "L’univers MISOFA",
-        "heading": "Une maison de mobilier contemporain à Casablanca.",
-        "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.",
-        "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom, pour choisir en connaissance de cause.</p>",
-        "image": "",
-        "link_label": "Découvrir MISOFA",
-        "link": "shopify://pages/l-univers-misofa"
-      }
-    },
     "showroom": {
       "type": "showroom",
       "settings": {
@@ -255,11 +259,11 @@
   },
   "order": [
     "hero",
-    "mosaic",
+    "departments",
+    "collage",
     "selection",
     "spotlight",
     "room",
-    "story",
     "showroom"
   ]
 }

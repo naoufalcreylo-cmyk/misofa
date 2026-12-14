@@ -6,3 +6,7 @@ research/
 catalog/shopify-products.ready.csv
 catalog/snapshots/
 *.log
+
+# Nook reference captures contain Nook demo assets: kept local, not published
+qa/nook/
+qa/compare-*.png

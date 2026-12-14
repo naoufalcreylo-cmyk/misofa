@@ -54,15 +54,41 @@ const step = async (name, fn) => { try { await fn(); } catch (e) { ok(name, fals
   /* ---- Search ---- */
   await step('search', async () => {
     const p = await desk.newPage(); watch(p); await p.goto(BASE + '/');
-    await p.click('[data-open="search-dialog"]');
-    ok('search: dialog opens with focus in field', await p.evaluate(() => document.activeElement.id === 'search-input'));
-    await p.keyboard.type('zenith'); await p.waitForSelector('.predictive .pitem', { timeout: 5000 });
-    const hits = await p.locator('.predictive .pitem__title').allTextContents();
+    const field = p.locator('#hdr-search-input');
+    ok('search: desktop field visible in header (not icon-only)', await field.isVisible() && !(await p.locator('.hdr__search-btn').isVisible()), await field.getAttribute('placeholder'));
+    await field.click();
+    ok('search: focus shows suggestions panel', await p.locator('#hdr-search-results').isVisible());
+    await p.keyboard.type('zenith'); await p.waitForSelector('#hdr-search-results .pitem', { timeout: 5000 });
+    const hits = await p.locator('#hdr-search-results .pitem__title').allTextContents();
     ok('search: predictive results', hits.some(h => /ZENITH/i.test(h)), hits.join(' | '));
+    await p.keyboard.press('Escape');
+    ok('search: Escape closes panel, focus stays in field', !(await p.locator('#hdr-search-results').isVisible()) && await p.evaluate(() => document.activeElement.id === 'hdr-search-input'));
     await Promise.all([p.waitForURL(/\/search\?/), p.keyboard.press('Enter')]);
     ok('search: results page', /\/search\?q=zenith/.test(p.url()) && (await p.locator('.grid .card').count()) > 0, p.url());
     await p.goto(BASE + '/search?q=qwxyz');
     ok('search: empty state', await p.locator('.empty').isVisible());
+    await p.close();
+    const m = await mob.newPage(); watch(m); await m.goto(BASE + '/');
+    await m.click('[data-open="search-dialog"]');
+    ok('search (390): dialog opens with focus in field', await m.evaluate(() => document.activeElement.id === 'search-input'));
+    await m.keyboard.type('zenith'); await m.waitForSelector('#predictive-results .pitem', { timeout: 5000 });
+    ok('search (390): predictive results', (await m.locator('#predictive-results .pitem').count()) > 0);
+    await m.close();
+  });
+
+  /* ---- Homepage destinations ---- */
+  await step('home links', async () => {
+    const p = await desk.newPage(); watch(p); await p.goto(BASE + '/');
+    const hrefs = await p.$$eval('main a[href]', (as) => [...new Set(as.map((a) => a.getAttribute('href')))]);
+    ok('home: no shopify:// or empty destinations', !hrefs.some((h) => !h || h.startsWith('shopify:') || h === '#'), hrefs.filter((h) => !h || h.startsWith('shopify:')).join(' '));
+    const bad = [];
+    for (const h of hrefs.filter((h) => h.startsWith('/'))) { const r = await p.request.get(BASE + h); if (r.status() !== 200) bad.push(h + ' ' + r.status()); }
+    ok('home: every internal link returns 200', !bad.length, bad.join(', ') || hrefs.length + ' links');
+    const dept = await p.$$eval('.dept__link', (as) => as.map((a) => a.getAttribute('href')));
+    const counts = [];
+    for (const h of dept) { const r = await p.request.get(BASE + h); const t = await r.text(); counts.push((t.match(/class="card[ "]/g) || []).length); }
+    ok('home: every department shortcut leads to products', dept.length >= 4 && counts.every((n) => n > 0), dept.map((h, i) => h + '=' + counts[i]).join(' '));
+    ok('home: one h1', (await p.locator('h1').count()) === 1);
     await p.close();
   });
 

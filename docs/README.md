@@ -10,13 +10,14 @@ The domain and the current misofa.ma site have not been touched.
 |---|---|
 | Theme source (Online Store 2.0) | `theme/` |
 | Theme ZIP, ready for *Online Store > Themes > Add theme > Upload zip file* | `dist/misofa-theme.zip` |
-| Screenshots at 390, 768 and 1440 px, plus open states (mega menu, mobile menu, search, filters, cart drawer) | `qa/shots/` |
+| Screenshots at 390, 768 and 1440 px, plus open states (dropdowns, mobile menu, search, filters, cart drawer) | `qa/shots/` (current), `qa/before/` (previous design) |
 | Source findings, conflicts and reconciliation | [01-sources-and-conflicts.md](01-sources-and-conflicts.md), `catalog/reconciliation.csv` |
 | Catalogue mapping and import workflow | [02-catalogue-import.md](02-catalogue-import.md) |
 | Navigation, collections, filters and redirects | [03-navigation-collections-redirects.md](03-navigation-collections-redirects.md) |
 | Merchant editing guide (French, for the MISOFA team) | [04-guide-marchand.md](04-guide-marchand.md) |
 | Validation report | [05-validation-report.md](05-validation-report.md) |
 | Outstanding assets, decisions and store configuration | [06-outstanding.md](06-outstanding.md) |
+| Visual revision on the Nook reference (differences, compliance table, screenshots) | [07-nook-redesign.md](07-nook-redesign.md) |
 | Brand files: original logo, dark derivative, favicon | `brand/` |
 | Optimized images (492 files, 60 MB) | `media/` |
 | Tools: rebuild the catalogue, images, preview and tests | `tools/` (see 02 and 05) |

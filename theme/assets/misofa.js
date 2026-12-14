@@ -97,17 +97,30 @@
   });
   document.addEventListener('click', (e) => { if (!e.target.closest('[data-mega]')) closeMegas(); });
 
-  /* ---------- Predictive search ---------- */
-  const pForm = $('[data-predictive]');
-  const pResults = $('[data-predictive-results]');
-  if (pForm && pResults && M.routes.predictive) {
+  /* ---------- Predictive search (header field + mobile dialog) ---------- */
+  $$('form[data-predictive]').forEach((pForm) => {
     const input = pForm.querySelector('input[type=search]');
+    const pResults = input && document.getElementById(input.getAttribute('aria-controls'));
+    if (!pResults) return;
+    const inline = pResults.closest('[data-hsearch]');
     const initial = pResults.innerHTML;
     let ctrl, timer;
+    const setOpen = (open) => {
+      if (!inline) return;
+      pResults.hidden = !open || !pResults.textContent.trim();
+      input.setAttribute('aria-expanded', String(!pResults.hidden));
+    };
+    if (inline) {
+      input.addEventListener('focus', () => { closeMegas(); setOpen(true); });
+      inline.addEventListener('focusout', (e) => { if (!inline.contains(e.relatedTarget)) setOpen(false); });
+      inline.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pResults.hidden) { e.preventDefault(); e.stopPropagation(); setOpen(false); input.focus(); } });
+      document.addEventListener('pointerdown', (e) => { if (!inline.contains(e.target)) setOpen(false); });
+    }
+    if (!M.routes.predictive) return;
     input.addEventListener('input', () => {
       clearTimeout(timer);
       const q = input.value.trim();
-      if (!q) { pResults.innerHTML = initial; input.setAttribute('aria-expanded', 'false'); return; }
+      if (!q) { pResults.innerHTML = initial; if (inline) setOpen(true); else input.setAttribute('aria-expanded', 'false'); return; }
       timer = setTimeout(async () => {
         if (ctrl) ctrl.abort();
         ctrl = new AbortController();
@@ -119,11 +132,12 @@
           const doc = new DOMParser().parseFromString(html, 'text/html');
           const inner = doc.querySelector('[data-predictive-inner]') || doc.querySelector('.shopify-section') || doc.body;
           pResults.innerHTML = inner.innerHTML;
-          input.setAttribute('aria-expanded', 'true');
+          if (inline) setOpen(document.activeElement === input || inline.contains(document.activeElement));
+          else input.setAttribute('aria-expanded', 'true');
         } catch (err) { if (err.name !== 'AbortError') pResults.innerHTML = initial; }
       }, 220);
     });
-  }
+  });
 
   /* ---------- Cart ---------- */
   const cartSections = () => ['cart-drawer', 'cart-count'].concat($('[data-cart-page]') ? [cartPageSectionId()] : []).filter(Boolean);

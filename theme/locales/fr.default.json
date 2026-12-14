@@ -1,4 +1,9 @@
 {
+  "404": {
+    "title": "Page introuvable",
+    "text": "Cette page n’existe plus ou a changé d’adresse. Les anciennes pages de misofa.ma sont redirigées vers les nouvelles collections.",
+    "cta": "Voir les collections"
+  },
   "general": {
     "skip_to_content": "Aller au contenu",
     "home": "Accueil",
@@ -9,7 +14,10 @@
     "account": "Compte",
     "view_all": "Voir tout",
     "view_all_count": "Voir tout ({{ count }})",
-    "pieces": { "one": "{{ count }} pièce", "other": "{{ count }} pièces" },
+    "pieces": {
+      "one": "{{ count }} pièce",
+      "other": "{{ count }} pièces"
+    },
     "previous": "Précédent",
     "next": "Suivant",
     "page": "Page {{ page }}",
@@ -27,12 +35,16 @@
     "open_menu": "Ouvrir le menu",
     "main_nav": "Navigation principale",
     "open_submenu": "Afficher {{ title }}",
-    "cart_count": { "zero": "Panier vide", "one": "Panier, {{ count }} article", "other": "Panier, {{ count }} articles" },
+    "cart_count": {
+      "zero": "Panier vide",
+      "one": "Panier, {{ count }} article",
+      "other": "Panier, {{ count }} articles"
+    },
     "in_picture": "En photo"
   },
   "search": {
     "title": "Recherche",
-    "placeholder": "Un modèle, une pièce : salon, table, PUZZLE…",
+    "placeholder": "Que recherchez-vous ?",
     "submit": "Lancer la recherche",
     "clear": "Effacer",
     "products": "Pièces",
@@ -40,11 +52,18 @@
     "suggestions": "Suggestions",
     "see_all": "Voir tous les résultats pour « {{ terms }} »",
     "no_results": "Aucun résultat pour « {{ terms }} ». Essayez un nom de modèle ou une famille : salon, table basse, chaise.",
-    "results_count": { "one": "{{ count }} résultat pour « {{ terms }} »", "other": "{{ count }} résultats pour « {{ terms }} »" },
+    "results_count": {
+      "one": "{{ count }} résultat pour « {{ terms }} »",
+      "other": "{{ count }} résultats pour « {{ terms }} »"
+    },
     "popular": "Familles"
   },
   "collection": {
-    "count": { "zero": "Aucune pièce", "one": "{{ count }} pièce", "other": "{{ count }} pièces" },
+    "count": {
+      "zero": "Aucune pièce",
+      "one": "{{ count }} pièce",
+      "other": "{{ count }} pièces"
+    },
     "filter": "Filtrer",
     "filters": "Filtres",
     "filter_and_sort": "Filtrer et trier",
@@ -81,7 +100,10 @@
     "call": "Appeler le showroom",
     "dimensions": "Dimensions",
     "dimensions_note": "Dimensions communiquées par MISOFA, en centimètres.",
-    "dimension_options": { "one": "{{ count }} dimension", "other": "{{ count }} dimensions" },
+    "dimension_options": {
+      "one": "{{ count }} dimension",
+      "other": "{{ count }} dimensions"
+    },
     "model": "Modèle",
     "family": "Famille",
     "seats": "Places",
@@ -206,10 +228,5 @@
     "code": "Code",
     "expired": "Expirée",
     "print": "Imprimer"
-  },
-  "404": {
-    "title": "Page introuvable",
-    "text": "Cette page n’existe plus ou a changé d’adresse. Les anciennes pages de misofa.ma sont redirigées vers les nouvelles collections.",
-    "cta": "Voir les collections"
   }
 }
