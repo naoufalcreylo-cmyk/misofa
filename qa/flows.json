@@ -1,0 +1,368 @@
+{
+  "base": "http://127.0.0.1:4200",
+  "date": "2026-12-14T16:17:23.769Z",
+  "passed": 72,
+  "failed": 0,
+  "results": [
+    {
+      "name": "mega: opens on hover",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mega: closes when pointer leaves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mega: opens with keyboard (Enter)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mega: lists collections + \"Voir tout\"",
+      "pass": true,
+      "detail": "Voir tout (86) \n | \n                          Salons d’angle19 | \n                          Salons en U4 | \n                          Canapés7"
+    },
+    {
+      "name": "mega: Tab moves into panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mega: Escape closes and returns focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile nav: drawer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile nav: accordion reveals collections",
+      "pass": true,
+      "detail": "Salons d’angle19 | Salons en U4 | Canapés7"
+    },
+    {
+      "name": "mobile nav: secondary links present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile nav: Escape closes, focus back on burger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search: dialog opens with focus in field",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search: predictive results",
+      "pass": true,
+      "detail": "ZENITH"
+    },
+    {
+      "name": "search: results page",
+      "pass": true,
+      "detail": "http://127.0.0.1:4200/search?q=zenith&options%5Bprefix%5D=last"
+    },
+    {
+      "name": "search: empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filters: drawer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filters: only populated facets",
+      "pass": true,
+      "detail": "Type de produit | Prix"
+    },
+    {
+      "name": "filters: applied via URL",
+      "pass": true,
+      "detail": "Salon en U 4 → 4 cards; sort_by=&filter.p.product_type=Salon+en+U"
+    },
+    {
+      "name": "filters: active chip shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sort: price ascending",
+      "pass": true,
+      "detail": "950, 1190, 1850, 1950, 1950, 1990"
+    },
+    {
+      "name": "collection: empty collection shows empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "nav: empty collections hidden from menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "variant: URL updated",
+      "pass": true,
+      "detail": "variant=42206446931"
+    },
+    {
+      "name": "variant: price updated",
+      "pass": true,
+      "detail": "Prix de vente\n15 550 DH → 8 550 DH"
+    },
+    {
+      "name": "variant: dimensions row updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "variant: form id = selected variant",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "advice: WhatsApp message has name, configuration and URL",
+      "pass": true,
+      "detail": "https://wa.me/212622022320?text=Bonjour MISOFA, je souhaite un conseil sur : Table à manger ZENITH (130 CM) — http://127.0.0.1:4200/products/table-a-manger-zeni"
+    },
+    {
+      "name": "variant: gallery shows variant image",
+      "pass": true,
+      "detail": "thumb 0"
+    },
+    {
+      "name": "zoom: opens dialog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zoom: Escape closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: add opens drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: header count = 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: line shows selected configuration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart: quantity update",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkout handoff: drawer form posts to /cart with name=checkout",
+      "pass": true,
+      "detail": "{\"action\":\"/cart\",\"method\":\"post\",\"btn\":true}"
+    },
+    {
+      "name": "cart: remove → empty state, count hidden",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart page: line listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart page: quantity update re-renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkout handoff: cart page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cart page: remove → empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sticky bar hidden at top",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sticky bar visible after the buy block",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no-JS: native form adds to cart",
+      "pass": true,
+      "detail": "http://127.0.0.1:4200/cart"
+    },
+    {
+      "name": "sold out: button disabled with label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sold out: card flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sold out variant: pill marked, button disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sold out variant: switching back re-enables",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "overflow: none at 390px (11 pages)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "overflow: none at 768px (11 pages)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "overflow: none at 1440px (11 pages)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "layout shift / @390: CLS 0.000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "layout shift / @1440: CLS 0.001",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "layout shift /products/table-a-manger-zenith @390: CLS 0.000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "layout shift /collections/salon @1440: CLS 0.001",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "axe / @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on / @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe / @390",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on / @390",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /collections/salon @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /collections/salon @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /products/table-a-manger-zenith @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /products/table-a-manger-zenith @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /products/table-a-manger-zenith @390",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /products/table-a-manger-zenith @390",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /cart @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /cart @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /pages/contact @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /pages/contact @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "axe /search?q=table @1440",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 on /search?q=table @1440",
+      "pass": true,
+      "detail": "h1=1"
+    },
+    {
+      "name": "keyboard: first Tab reaches skip link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: skip link moves focus to main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no JavaScript errors in console",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

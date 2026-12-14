@@ -1,0 +1,27 @@
+{%- comment -%}
+  Complementary pieces (set in Search & Discovery > Complementary products) first; falls back to Shopify's related products.
+  Loaded after the page with the Product Recommendations API, so it never delays the purchase panel.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="section recos" data-recos data-url="{{ routes.product_recommendations_url }}?product_id={{ product.id }}&limit={{ s.limit }}&section_id={{ section.id }}" aria-labelledby="recos-{{ section.id }}">
+  {%- if recommendations.performed and recommendations.products_count > 0 -%}
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="recos-{{ section.id }}">{% if recommendations.intent == 'complementary' %}{{ s.heading_complementary }}{% else %}{{ s.heading_related }}{% endif %}</h2>
+      </div>
+      <ul class="rail" role="list">
+        {%- for p in recommendations.products -%}<li class="rail__item">{% render 'product-card', product: p, sizes: '(min-width: 1024px) 23vw, 76vw' %}</li>{%- endfor -%}
+      </ul>
+    </div>
+  {%- endif -%}
+</section>
+{% schema %}
+{
+  "name": "Pièces associées",
+  "settings": [
+    { "type": "text", "id": "heading_complementary", "label": "Titre (pièces complémentaires)", "default": "Pour compléter" },
+    { "type": "text", "id": "heading_related", "label": "Titre (pièces proches)", "default": "Dans la même famille" },
+    { "type": "range", "id": "limit", "label": "Nombre de pièces", "min": 2, "max": 10, "step": 1, "default": 8 }
+  ]
+}
+{% endschema %}

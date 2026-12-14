@@ -1,0 +1,2205 @@
+[
+ {
+  "source_id": "Feuil1!R2",
+  "name": "SALON PUZZLE",
+  "model": "PUZZLE",
+  "type": "Salon d'angle",
+  "dims": "450*190 CM",
+  "price": [
+   28500,
+   16750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R8",
+  "name": "SALON ÉLITE",
+  "model": "ELITE",
+  "type": "Salon d'angle",
+  "dims": "350*240 CM",
+  "price": [
+   24500,
+   14850
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R14",
+  "name": "SALON CHARMY",
+  "model": "CHARMY",
+  "type": "Salon d'angle",
+  "dims": "540*350 CM",
+  "price": [
+   65000,
+   38750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R20",
+  "name": "SALON KAREN",
+  "model": "KAREN",
+  "type": "Salon d'angle",
+  "dims": "380*310 CM",
+  "price": [
+   36500,
+   24450
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R26",
+  "name": "SALON BETTY",
+  "model": "BETTY",
+  "type": "Salon d'angle",
+  "dims": "350*350 CM",
+  "price": [
+   38000,
+   22450
+  ],
+  "cands": [
+   {
+    "id": 15677,
+    "name": "BETTY",
+    "cat": "salons-dangle",
+    "regular": 33000,
+    "sale": 19990,
+    "desc": "350*340 cm",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil1!R32",
+  "name": "SALON ME-TIME GM",
+  "model": "ME-TIME GM",
+  "type": "Salon d'angle",
+  "dims": "380*380 CM",
+  "price": [
+   45000,
+   25950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R38",
+  "name": "SALON VIERA",
+  "model": "VIERA",
+  "type": "Salon d'angle",
+  "dims": "435*270*160 CM",
+  "price": [
+   45000,
+   29990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R44",
+  "name": "SALON BENTLEY",
+  "model": "BENTLEY",
+  "type": "Salon d'angle",
+  "dims": "450*250 CM",
+  "price": [
+   43000,
+   29500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R50",
+  "name": "SALON ARNO",
+  "model": "ARNO",
+  "type": "Salon d'angle",
+  "dims": "440*300*160 CM",
+  "price": [
+   44990,
+   23950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R56",
+  "name": "SALON LOREN",
+  "model": "LOREN",
+  "type": "Salon d'angle",
+  "dims": "400*260*140 CM",
+  "price": [
+   36000,
+   19500
+  ],
+  "cands": [
+   {
+    "id": 15725,
+    "name": "LOREN",
+    "cat": "salons-dangle",
+    "regular": 35900,
+    "sale": 19500,
+    "desc": "400*260*140 cm",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil1!R62",
+  "name": "SALON HOLLYWOOD",
+  "model": "HOLLYWOOD",
+  "type": "Salon d'angle",
+  "dims": "330*330 CM",
+  "price": [
+   33000,
+   19950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R68",
+  "name": "SALON BALERO GM",
+  "model": "BALERO GM",
+  "type": "Salon d'angle",
+  "dims": "400*225 CM",
+  "price": [
+   18500,
+   11500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R74",
+  "name": "SALON ME-TIME",
+  "model": "ME-TIME",
+  "type": "Salon d'angle",
+  "dims": "425*265 CM",
+  "price": [
+   38000,
+   22500
+  ],
+  "cands": [
+   {
+    "id": 15701,
+    "name": "ME-TIME",
+    "cat": "salons-dangle",
+    "regular": 35990,
+    "sale": 22500,
+    "desc": "425*265 cm",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil1!R80",
+  "name": "SALON DIVANO L",
+  "model": "DIVANO L",
+  "type": "Salon d'angle",
+  "dims": "300*300 CM",
+  "price": [
+   23500,
+   13950
+  ],
+  "cands": [
+   {
+    "id": 15660,
+    "name": "DIVANO L",
+    "cat": "salons-dangle",
+    "regular": 23500,
+    "sale": 13950,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil1!R86",
+  "name": "SALON ORLANDO",
+  "model": "ORLANDO",
+  "type": "Salon d'angle",
+  "dims": "242*314 CM",
+  "price": [
+   34650,
+   14450
+  ],
+  "cands": [
+   {
+    "id": 15686,
+    "name": "ORLANDO L",
+    "cat": "salons-dangle",
+    "regular": 34650,
+    "sale": 14450,
+    "desc": "314*242 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil1!R92",
+  "name": "SALON LIMOU PM",
+  "model": "LIMOU PM",
+  "type": "Salon d'angle",
+  "dims": "300*185 CM",
+  "price": [
+   18990,
+   13990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R98",
+  "name": "SALON LEGNO",
+  "model": "LEGNO",
+  "type": "Salon d'angle",
+  "dims": "300*300 CM",
+  "price": [
+   27500,
+   14500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R104",
+  "name": "SALON LIMOU GM",
+  "model": "LIMOU GM",
+  "type": "Salon d'angle",
+  "dims": "420*230 CM",
+  "price": [
+   35990,
+   24990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil1!R110",
+  "name": "SALON BALERO PM",
+  "model": "BALERO PM",
+  "type": "Salon d'angle",
+  "dims": "302*226,5*83 CM",
+  "price": [
+   15500,
+   9500
+  ],
+  "cands": [
+   {
+    "id": 17769,
+    "name": "BALERO PM",
+    "cat": "salons-dangle",
+    "regular": 15550,
+    "sale": 9500,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil2!R2",
+  "name": "SALON BALERO U",
+  "model": "BALERO U",
+  "type": "Salon en U",
+  "dims": "220*420*220 CM",
+  "price": [
+   27000,
+   15850
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil2!R8",
+  "name": "SALON DIVANO EN U",
+  "model": "DIVANO EN U",
+  "type": "Salon en U",
+  "dims": "430*300*300 CM",
+  "price": [
+   35500,
+   21500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil2!R14",
+  "name": "SALON ORLANDO U",
+  "model": "ORLANDO U",
+  "type": "Salon en U",
+  "dims": "240*420 CM",
+  "price": [
+   54000,
+   28990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R2",
+  "name": "CHAISE ORIGA",
+  "model": "ORIGA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   3400,
+   1950
+  ],
+  "cands": [
+   {
+    "id": 15393,
+    "name": "ORIGA",
+    "cat": "chaises",
+    "regular": 3400,
+    "sale": 1950,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R8",
+  "name": "CHAISE OSAKA",
+  "model": "OSAKA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   1950,
+   1350
+  ],
+  "cands": [
+   {
+    "id": 17849,
+    "name": "Osaka",
+    "cat": "chaises",
+    "regular": 1350,
+    "sale": 1350,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R14",
+  "name": "CHAISE LOOP ROND",
+  "model": "LOOP ROND",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2350,
+   1590
+  ],
+  "cands": [
+   {
+    "id": 15349,
+    "name": "LOOP ROND",
+    "cat": "chaises",
+    "regular": 2350,
+    "sale": 1590,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R20",
+  "name": "CHAISE MILA",
+  "model": "MILA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2650,
+   1450
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R26",
+  "name": "CHAISE DALIA",
+  "model": "DALIA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2700,
+   1450
+  ],
+  "cands": [
+   {
+    "id": 15255,
+    "name": "DALIA",
+    "cat": "chaises",
+    "regular": 2700,
+    "sale": 1450,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R32",
+  "name": "CHAISE KYOTO",
+  "model": "KYOTO",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2900,
+   1550
+  ],
+  "cands": [
+   {
+    "id": 17828,
+    "name": "KYOTO",
+    "cat": "chaises",
+    "regular": 1550,
+    "sale": 1550,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R38",
+  "name": "CHAISE VITA",
+  "model": "VITA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2390,
+   1390
+  ],
+  "cands": [
+   {
+    "id": 15385,
+    "name": "VITA",
+    "cat": "chaises",
+    "regular": 1390,
+    "sale": 1390,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R44",
+  "name": "CHAISE WARREN",
+  "model": "WARREN",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2690,
+   1390
+  ],
+  "cands": [
+   {
+    "id": 15423,
+    "name": "WARREN",
+    "cat": "chaises",
+    "regular": 2690,
+    "sale": 1390,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R50",
+  "name": "CHAISE CLARA",
+  "model": "CLARA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2850,
+   1550
+  ],
+  "cands": [
+   {
+    "id": 15356,
+    "name": "CLARA",
+    "cat": "chaises",
+    "regular": 2850,
+    "sale": 1550,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R56",
+  "name": "CHAISE ELVANO",
+  "model": "ELVANO",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   3750,
+   1490
+  ],
+  "cands": [
+   {
+    "id": 17841,
+    "name": "ELVANO",
+    "cat": "chaises",
+    "regular": 0,
+    "sale": 0,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R62",
+  "name": "CHAISE COMO",
+  "model": "COMO",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2200,
+   1490
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R68",
+  "name": "CHAISE VIVO",
+  "model": "VIVO",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2550,
+   1390
+  ],
+  "cands": [
+   {
+    "id": 15295,
+    "name": "VIVO",
+    "cat": "chaises",
+    "regular": 1390,
+    "sale": 1390,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R74",
+  "name": "CHAISE BOSS",
+  "model": "BOSS",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   4950,
+   3450
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R80",
+  "name": "CHAISE ELIO",
+  "model": "ELIO",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2590,
+   1350
+  ],
+  "cands": [
+   {
+    "id": 17836,
+    "name": "ELIO",
+    "cat": "chaises",
+    "regular": 1350,
+    "sale": 1350,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil3!R86",
+  "name": "CHAISE CADY DESING",
+  "model": "CADY DESING",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   5250,
+   2750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R92",
+  "name": "CHAISE MILA EN METAL",
+  "model": "MILA EN METAL",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   1950,
+   1250
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R98",
+  "name": "CHAISE ROMA",
+  "model": "ROMA",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   2750,
+   1350
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil3!R104",
+  "name": "CHAISE CADY",
+  "model": "CADY",
+  "type": "Chaise",
+  "dims": null,
+  "price": [
+   5250,
+   2750
+  ],
+  "cands": [
+   {
+    "id": 17832,
+    "name": "CADY",
+    "cat": "canapes-fauteuils",
+    "regular": 2750,
+    "sale": 2750,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R2",
+  "name": "TABLE BASSE HEXAGONE",
+  "model": "HEXAGONE",
+  "type": "Table basse",
+  "dims": "120 CM",
+  "price": [
+   10450,
+   4490
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R8",
+  "name": "TABLE BASSE VALIA",
+  "model": "VALIA",
+  "type": "Table basse",
+  "dims": "120 CM",
+  "price": [
+   15500,
+   5950
+  ],
+  "cands": [
+   {
+    "id": 17777,
+    "name": "VALIA",
+    "cat": "tables-basses-dappoints",
+    "regular": 0,
+    "sale": 0,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R14",
+  "name": "TABLE BASSE NELLY",
+  "model": "NELLY",
+  "type": "Table basse",
+  "dims": "140*70 CM",
+  "price": [
+   8750,
+   5250
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R20",
+  "name": "TABLE BASSE LUNELA",
+  "model": "LUNELA",
+  "type": "Table basse",
+  "dims": "130*90 CM",
+  "price": [
+   13847,
+   9550
+  ],
+  "cands": [
+   {
+    "id": 17749,
+    "name": "LUNELA",
+    "cat": "tables-basses-dappoints",
+    "regular": 13847,
+    "sale": 9550,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R26",
+  "name": "TABLE BASSE ENZO",
+  "model": "ENZO",
+  "type": "Table basse",
+  "dims": "100 CM",
+  "price": [
+   4950,
+   2790
+  ],
+  "cands": [
+   {
+    "id": 16422,
+    "name": "ENZO , TABLE BASSE 100cm",
+    "cat": "tables-basses-dappoints",
+    "regular": 4950,
+    "sale": 2790,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R32",
+  "name": "TABLE BASSE FYONA",
+  "model": "FYONA",
+  "type": "Table basse",
+  "dims": "155*100 CM",
+  "price": [
+   13750,
+   6450
+  ],
+  "cands": [
+   {
+    "id": 16595,
+    "name": "FYONA , TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 13750,
+    "sale": 6450,
+    "desc": "155*100 CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R38",
+  "name": "TABLE BASSE LENY",
+  "model": "LENY",
+  "type": "Table basse",
+  "dims": "120 CM",
+  "price": [
+   11150,
+   5750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R44",
+  "name": "TABLE BASSE MADERA",
+  "model": "MADERA",
+  "type": "Table basse",
+  "dims": "110*110 CM",
+  "price": [
+   10590,
+   4950
+  ],
+  "cands": [
+   {
+    "id": 16702,
+    "name": "MADERA",
+    "cat": "tables-basses-dappoints",
+    "regular": 10950,
+    "sale": 4950,
+    "desc": "180*60CM",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R50",
+  "name": "TABLE BASSE OPERA",
+  "model": "OPERA",
+  "type": "Table basse",
+  "dims": "110*75 CM",
+  "price": [
+   3500,
+   2250
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R56",
+  "name": "TABLE BASSE MARIAH",
+  "model": "MARIAH",
+  "type": "Table basse",
+  "dims": "110 CM",
+  "price": [
+   16500,
+   7550
+  ],
+  "cands": [
+   {
+    "id": 16547,
+    "name": "MARIAH TABLE BASSE 100CM",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 7250,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R62",
+  "name": "TABLE BASSE MARIAH",
+  "model": "MARIAH",
+  "type": "Table basse",
+  "dims": "110 CM",
+  "price": [
+   16500,
+   7550
+  ],
+  "cands": [
+   {
+    "id": 16547,
+    "name": "MARIAH TABLE BASSE 100CM",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 7250,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R68",
+  "name": "TABLE BASSE OPALE",
+  "model": "OPALE",
+  "type": "Table basse",
+  "dims": "160*80 CM",
+  "price": [
+   9500,
+   5950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R74",
+  "name": "TABLE BASSE OLISA",
+  "model": "OLISA",
+  "type": "Table basse",
+  "dims": "150*75 CM",
+  "price": [
+   5990,
+   2590
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R80",
+  "name": "TABLE BASSE HARMONY 2",
+  "model": "HARMONY 2",
+  "type": "Table basse",
+  "dims": "120*90 CM",
+  "price": [
+   18500,
+   5750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R86",
+  "name": "TABLE BASSE OPALE",
+  "model": "OPALE",
+  "type": "Table basse",
+  "dims": "85 CM",
+  "price": [
+   4850,
+   2950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R92",
+  "name": "TABLE BASSE TREFLO",
+  "model": "TREFLO",
+  "type": "Table basse",
+  "dims": "100 CM",
+  "price": [
+   7750,
+   3590
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R98",
+  "name": "TABLE BASSE VEGA",
+  "model": "VEGA",
+  "type": "Table basse",
+  "dims": "120 CM",
+  "price": [
+   10500,
+   6750
+  ],
+  "cands": [
+   {
+    "id": 16734,
+    "name": "VEGA, TABLE D'APPOINT",
+    "cat": "tables-basses-dappoints",
+    "regular": 5850,
+    "sale": 3250,
+    "desc": "50 CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R104",
+  "name": "TABLE BASSE HARMONY RONDE 1",
+  "model": "HARMONY RONDE 1",
+  "type": "Table basse",
+  "dims": "120CM",
+  "price": [
+   22500,
+   4990
+  ],
+  "cands": [
+   {
+    "id": 16715,
+    "name": "HARMONY RONDE 1",
+    "cat": "tables-basses-dappoints",
+    "regular": 22500,
+    "sale": 4990,
+    "desc": "120*30 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R110",
+  "name": "TABLE BASSE ARCANO",
+  "model": "ARCANO",
+  "type": "Table basse",
+  "dims": "100*100 CM",
+  "price": [
+   8250,
+   3190
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R116",
+  "name": "TABLE BASSE ARCANO",
+  "model": "ARCANO",
+  "type": "Table basse",
+  "dims": "110 CM",
+  "price": [
+   9550,
+   3750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R122",
+  "name": "TABLE BASSE ARCANO",
+  "model": "ARCANO",
+  "type": "Table basse",
+  "dims": "90 CM",
+  "price": [
+   5450,
+   2590
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R128",
+  "name": "TABLE BASSE MARIAH",
+  "model": "MARIAH",
+  "type": "Table basse",
+  "dims": "130 CM",
+  "price": [
+   19500,
+   9250
+  ],
+  "cands": [
+   {
+    "id": 16547,
+    "name": "MARIAH TABLE BASSE 100CM",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 7250,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R134",
+  "name": "TABLE BASSE SCALA",
+  "model": "SCALA",
+  "type": "Table basse",
+  "dims": "100 CM",
+  "price": [
+   13500,
+   5650
+  ],
+  "cands": [
+   {
+    "id": 16573,
+    "name": "SCALA . TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 5650,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   },
+   {
+    "id": 16535,
+    "name": "SCALA , TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 5650,
+    "desc": "100*100 CM 70*70 CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R140",
+  "name": "TABLE BASSE SCALA",
+  "model": "SCALA",
+  "type": "Table basse",
+  "dims": "70 CM",
+  "price": [
+   11500,
+   3250
+  ],
+  "cands": [
+   {
+    "id": 16573,
+    "name": "SCALA . TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 5650,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   },
+   {
+    "id": 16535,
+    "name": "SCALA , TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 5650,
+    "desc": "100*100 CM 70*70 CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R146",
+  "name": "TABLE BASSE GLORIA",
+  "model": "GLORIA",
+  "type": "Table basse",
+  "dims": "100 CM",
+  "price": [
+   8450,
+   3990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R152",
+  "name": "TABLE BASSE GLORIA",
+  "model": "GLORIA",
+  "type": "Table basse",
+  "dims": "120 CM",
+  "price": [
+   9590,
+   4990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R158",
+  "name": "TABLE BASSE GLORIA",
+  "model": "GLORIA",
+  "type": "Table basse",
+  "dims": "90 CM",
+  "price": [
+   7750,
+   3590
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R164",
+  "name": "TABLE BASSE VIROLA",
+  "model": "VIROLA",
+  "type": "Table basse",
+  "dims": "120*34 CM",
+  "price": [
+   9850,
+   5500
+  ],
+  "cands": [
+   {
+    "id": 16450,
+    "name": "VIROLA ,TABLE BASSE 120*34",
+    "cat": "tables-basses-dappoints",
+    "regular": 9850,
+    "sale": 5500,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R170",
+  "name": "TABLE BASSE GALET 1",
+  "model": "GALET 1",
+  "type": "Table basse",
+  "dims": "110*106 CM",
+  "price": [
+   9950,
+   5750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R176",
+  "name": "TABLE BASSE GALET 2",
+  "model": "GALET 2",
+  "type": "Table basse",
+  "dims": "50*32 CM",
+  "price": [
+   3850,
+   2450
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R182",
+  "name": "TABLE BASSE GALET 3",
+  "model": "GALET 3",
+  "type": "Table basse",
+  "dims": "70*48 CM",
+  "price": [
+   5500,
+   3350
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R188",
+  "name": "TABLE BASSE SHENY",
+  "model": "SHENY",
+  "type": "Table basse",
+  "dims": "120*90 CM",
+  "price": [
+   9850,
+   5500
+  ],
+  "cands": [
+   {
+    "id": 16518,
+    "name": "SHENY TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 9850,
+    "sale": 5500,
+    "desc": "120*90 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R194",
+  "name": "TABLE BASSE DENISE",
+  "model": "DENISE",
+  "type": "Table basse",
+  "dims": "110*60 CM",
+  "price": [
+   10500,
+   6750
+  ],
+  "cands": [
+   {
+    "id": 16655,
+    "name": "DENISE ,TABLE D'APPOINT",
+    "cat": "tables-basses-dappoints",
+    "regular": 6500,
+    "sale": 3590,
+    "desc": "GM 60*60*47 CM PM 60*60*36 CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   },
+   {
+    "id": 16584,
+    "name": "DENISE . TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 10500,
+    "sale": 6750,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R200",
+  "name": "TABLE BASSE BLOCK",
+  "model": "BLOCK",
+  "type": "Table basse",
+  "dims": "110*110 CM",
+  "price": [
+   18000,
+   11990
+  ],
+  "cands": [
+   {
+    "id": 16614,
+    "name": "BLOCK , TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 18000,
+    "sale": 11990,
+    "desc": "110*110 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil4!R206",
+  "name": "TABLE BASSE STEP",
+  "model": "STEP",
+  "type": "Table basse",
+  "dims": "161*84*35,5 CM",
+  "price": [
+   10990,
+   5500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R212",
+  "name": "TABLE BASSE LINEA",
+  "model": "LINEA",
+  "type": "Table basse",
+  "dims": "168*72*34 CM",
+  "price": [
+   9950,
+   6590
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil4!R218",
+  "name": "TABLE BASSE PRADA",
+  "model": "PRADA",
+  "type": "Table basse",
+  "dims": "110*90 CM",
+  "price": [
+   7590,
+   4550
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R2",
+  "name": "TABLE A MANGER MANHATAN",
+  "model": "MANHATAN",
+  "type": "Table à manger",
+  "dims": "200*100 CM",
+  "price": [
+   20990,
+   10550
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R8",
+  "name": "TABLE A MANGER BOHEME",
+  "model": "BOHEME",
+  "type": "Table à manger",
+  "dims": "280*120 CM",
+  "price": [
+   43500,
+   24750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R14",
+  "name": "TABLE A MANGER DIVA",
+  "model": "DIVA",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   22500,
+   14850
+  ],
+  "cands": [
+   {
+    "id": 15570,
+    "name": "DIVA",
+    "cat": "table-de-salle-a-manger",
+    "regular": 11000,
+    "sale": 7250,
+    "desc": "110*110CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R20",
+  "name": "TABLE A MANGER DIVA",
+  "model": "DIVA",
+  "type": "Table à manger",
+  "dims": "110*110 CM",
+  "price": [
+   11000,
+   7250
+  ],
+  "cands": [
+   {
+    "id": 15570,
+    "name": "DIVA",
+    "cat": "table-de-salle-a-manger",
+    "regular": 11000,
+    "sale": 7250,
+    "desc": "110*110CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R26",
+  "name": "TABLE A MANGER ILLY",
+  "model": "ILLY",
+  "type": "Table à manger",
+  "dims": "280*120CM",
+  "price": [
+   31990,
+   18990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R32",
+  "name": "TABLE A MANGER LUCIA",
+  "model": "LUCIA",
+  "type": "Table à manger",
+  "dims": "200*100 CM",
+  "price": [
+   21000,
+   10850
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R38",
+  "name": "TABLE A MANGER CLARA",
+  "model": "CLARA",
+  "type": "Table à manger",
+  "dims": "240*120 CM",
+  "price": [
+   20500,
+   14500
+  ],
+  "cands": [
+   {
+    "id": 15554,
+    "name": "CLARA",
+    "cat": "table-de-salle-a-manger",
+    "regular": 16500,
+    "sale": 7350,
+    "desc": "130CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R44",
+  "name": "TABLE A MANGER SYRA",
+  "model": "SYRA",
+  "type": "Table à manger",
+  "dims": "220*120 CM",
+  "price": [
+   22550,
+   16500
+  ],
+  "cands": [
+   {
+    "id": 15526,
+    "name": "SYRA ,TABLE DE SALLE A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 32950,
+    "sale": 18500,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R50",
+  "name": "TABLE A MANGER VENISE",
+  "model": "VENISE",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   25000,
+   15550
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R56",
+  "name": "TABLE A MANGER ECHEC",
+  "model": "ECHEC",
+  "type": "Table à manger",
+  "dims": "280*120 CM",
+  "price": [
+   41000,
+   22550
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R62",
+  "name": "TABLE A MANGER TREFLO",
+  "model": "TREFLO",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   20500,
+   11500
+  ],
+  "cands": [
+   {
+    "id": 15508,
+    "name": "TREFLO,TABLE DE SALLE A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 20500,
+    "sale": 11500,
+    "desc": "220*110cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R68",
+  "name": "TABLE A MANGER ZENITH",
+  "model": "ZENITH",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   31500,
+   15550
+  ],
+  "cands": [
+   {
+    "id": 15603,
+    "name": "ZENITH, TABLE DE SALLE A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 31500,
+    "sale": 15550,
+    "desc": "220*110CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R74",
+  "name": "TABLE A MANGER BOHEME RONDE",
+  "model": "BOHEME RONDE",
+  "type": "Table à manger",
+  "dims": "130*75 CM",
+  "price": [
+   16000,
+   8750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R80",
+  "name": "TABLE A MANGER CLARA RONDE",
+  "model": "CLARA RONDE",
+  "type": "Table à manger",
+  "dims": "120CM",
+  "price": [
+   14500,
+   6750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R86",
+  "name": "TABLE A MANGER SYRA PM",
+  "model": "SYRA PM",
+  "type": "Table à manger",
+  "dims": "110*110 CM",
+  "price": [
+   13000,
+   6950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuil5!R92",
+  "name": "TABLE A MANGER ZENITH",
+  "model": "ZENITH",
+  "type": "Table à manger",
+  "dims": "130 CM",
+  "price": [
+   19550,
+   8550
+  ],
+  "cands": [
+   {
+    "id": 15603,
+    "name": "ZENITH, TABLE DE SALLE A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 31500,
+    "sale": 15550,
+    "desc": "220*110CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R98",
+  "name": "TABLE A MANGER AREA",
+  "model": "AREA",
+  "type": "Table à manger",
+  "dims": "200*100 CM",
+  "price": [
+   25250,
+   11500
+  ],
+  "cands": [
+   {
+    "id": 15481,
+    "name": "AREA ,TABLE DE SALLE A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 25500,
+    "sale": 11990,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R104",
+  "name": "TABLE A MANGER OPALE",
+  "model": "OPALE",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   22990,
+   10590
+  ],
+  "cands": [
+   {
+    "id": 17505,
+    "name": "OPALE ,TABLE  A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 22990,
+    "sale": 10590,
+    "desc": "220*110CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R110",
+  "name": "TABLE A MANGER BRIELLA",
+  "model": "BRIELLA",
+  "type": "Table à manger",
+  "dims": "200*100 CM",
+  "price": [
+   15000,
+   8990
+  ],
+  "cands": [
+   {
+    "id": 15499,
+    "name": "BRIELLA ,TABLE  MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 15550,
+    "sale": 8990,
+    "desc": "200*100cm",
+    "priceMatch": false,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R116",
+  "name": "TABLE A MANGER CLARA",
+  "model": "CLARA",
+  "type": "Table à manger",
+  "dims": "260*120 CM",
+  "price": [
+   24500,
+   15950
+  ],
+  "cands": [
+   {
+    "id": 15554,
+    "name": "CLARA",
+    "cat": "table-de-salle-a-manger",
+    "regular": 16500,
+    "sale": 7350,
+    "desc": "130CM",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuil5!R122",
+  "name": "TABLE A MANGER FLAVIA",
+  "model": "FLAVIA",
+  "type": "Table à manger",
+  "dims": "220*110 CM",
+  "price": [
+   20950,
+   11500
+  ],
+  "cands": [
+   {
+    "id": 15544,
+    "name": "FLAVIA ,TABLE  A MANGER",
+    "cat": "table-de-salle-a-manger",
+    "regular": 20950,
+    "sale": 11500,
+    "desc": "220*110CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R2",
+  "name": "TABLE D'APPOINT HEXAGONE",
+  "model": "HEXAGONE",
+  "type": "Table d'appoint",
+  "dims": null,
+  "price": [
+   5850,
+   2950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R8",
+  "name": "TABLE D'APPOINT ZENO GM",
+  "model": "ZENO GM",
+  "type": "Table d'appoint",
+  "dims": null,
+  "price": [
+   4250,
+   2250
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R14",
+  "name": "TABLE D'APOINT ZENO PM",
+  "model": "ZENO PM",
+  "type": "Table d'appoint",
+  "dims": null,
+  "price": [
+   4000,
+   1950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R20",
+  "name": "TABLE D'APPOINT MARIAH",
+  "model": "MARIAH",
+  "type": "Table d'appoint",
+  "dims": "40 CM",
+  "price": [
+   7950,
+   2990
+  ],
+  "cands": [
+   {
+    "id": 16547,
+    "name": "MARIAH TABLE BASSE 100CM",
+    "cat": "tables-basses-dappoints",
+    "regular": 13500,
+    "sale": 7250,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R26",
+  "name": "TABLE D'PPOINT DENISE",
+  "model": "DENISE",
+  "type": "Table d'appoint",
+  "dims": "60 CM",
+  "price": [
+   6500,
+   3590
+  ],
+  "cands": [
+   {
+    "id": 16655,
+    "name": "DENISE ,TABLE D'APPOINT",
+    "cat": "tables-basses-dappoints",
+    "regular": 6500,
+    "sale": 3590,
+    "desc": "GM 60*60*47 CM PM 60*60*36 CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   },
+   {
+    "id": 16584,
+    "name": "DENISE . TABLE BASSE",
+    "cat": "tables-basses-dappoints",
+    "regular": 10500,
+    "sale": 6750,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R32",
+  "name": "TABLE D'APPOINT STAR",
+  "model": "STAR",
+  "type": "Table d'appoint",
+  "dims": "44*53 CM",
+  "price": [
+   3950,
+   1950
+  ],
+  "cands": [
+   {
+    "id": 16782,
+    "name": "STAR",
+    "cat": "tables-basses-dappoints",
+    "regular": 3950,
+    "sale": 1950,
+    "desc": "44*53CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   },
+   {
+    "id": 16438,
+    "name": "STAR, TABLE D'APPOINT",
+    "cat": "tables-basses-dappoints",
+    "regular": 3950,
+    "sale": 1950,
+    "desc": "",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R38",
+  "name": "TABLE D'APPOINT NOYA GM",
+  "model": "NOYA GM",
+  "type": "Table d'appoint",
+  "dims": "60 CM",
+  "price": [
+   2450,
+   1190
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R44",
+  "name": "TABLE D'APPOINT NOYA PM",
+  "model": "NOYA PM",
+  "type": "Table d'appoint",
+  "dims": "40 CM",
+  "price": [
+   1950,
+   950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R50",
+  "name": "TABLE D'APPOINT JASMIN",
+  "model": "JASMIN",
+  "type": "Table d'appoint",
+  "dims": "45 CM",
+  "price": [
+   4550,
+   2350
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R56",
+  "name": "TABLE D'APPOINT JASMIN",
+  "model": "JASMIN",
+  "type": "Table d'appoint",
+  "dims": "65 CM",
+  "price": [
+   4750,
+   2750
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 1!R62",
+  "name": "TABLE D'APPOINT VALIA",
+  "model": "VALIA",
+  "type": "Table d'appoint",
+  "dims": "60 CM",
+  "price": [
+   6850,
+   2950
+  ],
+  "cands": [
+   {
+    "id": 17777,
+    "name": "VALIA",
+    "cat": "tables-basses-dappoints",
+    "regular": 0,
+    "sale": 0,
+    "desc": "",
+    "priceMatch": false,
+    "saleMatch": false,
+    "dimMatch": false
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R68",
+  "name": "TABLE D'APPOINT VEGA",
+  "model": "VEGA",
+  "type": "Table d'appoint",
+  "dims": "50 CM",
+  "price": [
+   5850,
+   3250
+  ],
+  "cands": [
+   {
+    "id": 16734,
+    "name": "VEGA, TABLE D'APPOINT",
+    "cat": "tables-basses-dappoints",
+    "regular": 5850,
+    "sale": 3250,
+    "desc": "50 CM",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R2",
+  "name": "BUFFET SANDRO",
+  "model": "SANDRO",
+  "type": "Buffet",
+  "dims": "200*50*76 CM",
+  "price": [
+   23500,
+   17600
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R8",
+  "name": "BUFFET BARI",
+  "model": "BARI",
+  "type": "Buffet",
+  "dims": "200*50",
+  "price": [
+   32000,
+   22400
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R14",
+  "name": "TOTEM 2",
+  "model": "TOTEM 2",
+  "type": null,
+  "dims": "100 CM",
+  "price": [
+   7450,
+   4990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R20",
+  "name": "BUFFET CALYRA",
+  "model": "CALYRA",
+  "type": "Buffet",
+  "dims": "180*50 CM",
+  "price": [
+   26500,
+   15950
+  ],
+  "cands": [
+   {
+    "id": 15944,
+    "name": "CALYRA",
+    "cat": "buffets-consoles",
+    "regular": 26500,
+    "sale": 15950,
+    "desc": "180*50 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R26",
+  "name": "BUFFET NUMA",
+  "model": "NUMA",
+  "type": "Buffet",
+  "dims": "60*47 CM",
+  "price": [
+   10000,
+   49990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R32",
+  "name": "ABELIA MEUBLE TV",
+  "model": "ABELIA",
+  "type": "Meuble TV",
+  "dims": "180*45 CM",
+  "price": [
+   17550,
+   9990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R38",
+  "name": "BUFFET NICOLA",
+  "model": "NICOLA",
+  "type": "Buffet",
+  "dims": "200*45 CM",
+  "price": [
+   21000,
+   10500
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R44",
+  "name": "BUFFET ORGA",
+  "model": "ORGA",
+  "type": "Buffet",
+  "dims": "200*50 CM",
+  "price": [
+   25500,
+   13550
+  ],
+  "cands": [
+   {
+    "id": 15906,
+    "name": "ORGA",
+    "cat": "buffets-consoles",
+    "regular": 25500,
+    "sale": 13550,
+    "desc": "200*50 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R50",
+  "name": "CONSOLE CEZAR",
+  "model": "CEZAR",
+  "type": "Console",
+  "dims": "120*50 CM",
+  "price": [
+   14850,
+   7450
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R56",
+  "name": "BUFFET IRONY",
+  "model": "IRONY",
+  "type": "Buffet",
+  "dims": "200*50 CM",
+  "price": [
+   22500,
+   14950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R62",
+  "name": "BYRAMIDE BUFFET",
+  "model": "BYRAMIDE",
+  "type": "Buffet",
+  "dims": "200*45 CM",
+  "price": [
+   23500,
+   14990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R68",
+  "name": "MEUBLE TV PYRAMIDE",
+  "model": "PYRAMIDE",
+  "type": "Meuble TV",
+  "dims": "200*45 CM",
+  "price": [
+   18500,
+   12250
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R74",
+  "name": "MEUBLE TV PYRAMIDE",
+  "model": "PYRAMIDE",
+  "type": "Meuble TV",
+  "dims": "180*45 CM",
+  "price": [
+   17550,
+   9990
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R80",
+  "name": "CONSOLE WAVY",
+  "model": "WAVY",
+  "type": "Console",
+  "dims": "117*46 CM",
+  "price": [
+   10500,
+   7950
+  ],
+  "cands": []
+ },
+ {
+  "source_id": "Feuille 2!R98",
+  "name": "BUFFET LUNARA",
+  "model": "LUNARA",
+  "type": "Buffet",
+  "dims": "165*100*40",
+  "price": [
+   13000,
+   8500
+  ],
+  "cands": [
+   {
+    "id": 16690,
+    "name": "LUNARA",
+    "cat": "tables-basses-dappoints",
+    "regular": 13000,
+    "sale": 8500,
+    "desc": "165*100*40 cm",
+    "priceMatch": true,
+    "saleMatch": true,
+    "dimMatch": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+<div class="wrap cart-page" data-cart-page>
+  <h1 class="display cart-page__title">{{ 'cart.title' | t }}</h1>
+  {%- if cart.item_count == 0 -%}
+    <div class="empty">
+      <p>{{ 'cart.empty' | t }}</p>
+      <a class="btn btn--solid" href="{{ routes.all_products_collection_url }}">{{ 'cart.continue' | t }}</a>
+    </div>
+  {%- else -%}
+    <form action="{{ routes.cart_url }}" method="post" class="cart-page__grid" id="cart-form">
+      <ul class="lines lines--page" role="list">
+        {%- for item in cart.items -%}
+          <li class="line" data-line="{{ forloop.index }}" data-key="{{ item.key }}">
+            <a class="line__media media-canvas" href="{{ item.url }}" tabindex="-1" aria-hidden="true">{%- if item.image -%}{{ item.image | image_url: width: 360 | image_tag: widths: '180, 360', sizes: '(min-width: 750px) 160px, 96px', loading: 'lazy', alt: '' }}{%- endif -%}</a>
+            <div class="line__info">
+              <p class="line__meta">{{ item.product.type }}</p>
+              <a class="line__title" href="{{ item.url }}">{{ item.product.metafields.misofa.modele.value | default: item.product_title }}</a>
+              {%- unless item.product.has_only_default_variant -%}<p class="line__meta">{% for o in item.options_with_values %}{{ o.name }} : {% if o.name == 'Dimensions' %}{% render 'dims', value: o.value %}{% else %}{{ o.value }}{% endif %}{% endfor %}</p>{%- endunless -%}
+              <div class="line__row">
+                <div class="qty qty--s">
+                  <button type="button" data-qty-step="-1" aria-label="{{ 'product.decrease' | t }}">{% render 'icon', icon: 'minus' %}</button>
+                  <input type="number" name="updates[]" inputmode="numeric" min="0" value="{{ item.quantity }}" data-qty-input aria-label="{{ 'cart.quantity_for' | t: title: item.product_title | escape }}">
+                  <button type="button" data-qty-step="1" aria-label="{{ 'product.increase' | t }}">{% render 'icon', icon: 'plus' %}</button>
+                </div>
+                <a class="line__remove" href="{{ item.url_to_remove }}" data-remove aria-label="{{ 'cart.remove' | t: title: item.product_title | escape }}">{{ 'cart.remove_short' | t }}</a>
+                <p class="line__price">{{ item.final_line_price | money }}{% if item.quantity > 1 %}<span class="muted small"> · {{ item.final_price | money }} / u.</span>{% endif %}</p>
+              </div>
+            </div>
+          </li>
+        {%- endfor -%}
+      </ul>
+      <aside class="cart-page__summary">
+        {%- if settings.cart_note -%}
+          <label class="field"><span>{{ 'cart.note' | t }}</span><textarea name="note" rows="3">{{ cart.note }}</textarea></label>
+        {%- endif -%}
+        <p class="cart-total"><span>{{ 'cart.subtotal' | t }}</span><span>{{ cart.total_price | money }}</span></p>
+        <p class="muted small">{{ 'cart.taxes_shipping' | t }}</p>
+        <noscript><button class="btn btn--line btn--block" type="submit" name="update">Mettre à jour</button></noscript>
+        <button class="btn btn--solid btn--block" type="submit" name="checkout">{{ 'cart.checkout' | t }}</button>
+      </aside>
+    </form>
+  {%- endif -%}
+  <p class="visually-hidden" role="status" data-cart-status></p>
+</div>
+{% schema %}
+{ "name": "Panier", "settings": [] }
+{% endschema %}

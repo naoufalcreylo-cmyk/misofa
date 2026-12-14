@@ -1,0 +1,1748 @@
+[
+ {
+  "source_id": "Feuil1!R2",
+  "sheet": "Feuil1",
+  "row": 2,
+  "name_raw": "SALON PUZZLE ",
+  "name": "SALON PUZZLE",
+  "dimensions_raw": "450*190 CM",
+  "price_initial": 28500,
+  "price_promo": 16750,
+  "discount_raw": "0.41",
+  "sheet_images": [
+   "image10.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R8",
+  "sheet": "Feuil1",
+  "row": 8,
+  "name_raw": "SALON  ÉLITE ",
+  "name": "SALON ÉLITE",
+  "dimensions_raw": "350*240 CM",
+  "price_initial": 24500,
+  "price_promo": 14850,
+  "discount_raw": "0.39",
+  "sheet_images": [
+   "image3.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R14",
+  "sheet": "Feuil1",
+  "row": 14,
+  "name_raw": "SALON CHARMY",
+  "name": "SALON CHARMY",
+  "dimensions_raw": "540*350 CM",
+  "price_initial": 65000,
+  "price_promo": 38750,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image2.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R20",
+  "sheet": "Feuil1",
+  "row": 20,
+  "name_raw": "SALON KAREN",
+  "name": "SALON KAREN",
+  "dimensions_raw": "380*310 CM",
+  "price_initial": 36500,
+  "price_promo": 24450,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image6.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R26",
+  "sheet": "Feuil1",
+  "row": 26,
+  "name_raw": "SALON BETTY",
+  "name": "SALON BETTY",
+  "dimensions_raw": "350*350 CM",
+  "price_initial": 38000,
+  "price_promo": 22450,
+  "discount_raw": "0.41",
+  "sheet_images": [
+   "image9.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R32",
+  "sheet": "Feuil1",
+  "row": 32,
+  "name_raw": "SALON ME-TIME GM",
+  "name": "SALON ME-TIME GM",
+  "dimensions_raw": "380*380 CM",
+  "price_initial": 45000,
+  "price_promo": 25950,
+  "discount_raw": "0.42",
+  "sheet_images": [
+   "image8.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R38",
+  "sheet": "Feuil1",
+  "row": 38,
+  "name_raw": "SALON VIERA",
+  "name": "SALON VIERA",
+  "dimensions_raw": "435*270*160 CM",
+  "price_initial": 45000,
+  "price_promo": 29990,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image5.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R44",
+  "sheet": "Feuil1",
+  "row": 44,
+  "name_raw": "SALON BENTLEY",
+  "name": "SALON BENTLEY",
+  "dimensions_raw": "450*250 CM",
+  "price_initial": 43000,
+  "price_promo": 29500,
+  "discount_raw": "0.31",
+  "sheet_images": [
+   "image11.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R50",
+  "sheet": "Feuil1",
+  "row": 50,
+  "name_raw": "SALON ARNO",
+  "name": "SALON ARNO",
+  "dimensions_raw": "440*300*160 CM",
+  "price_initial": 44990,
+  "price_promo": 23950,
+  "discount_raw": "0.46",
+  "sheet_images": [
+   "image7.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R56",
+  "sheet": "Feuil1",
+  "row": 56,
+  "name_raw": "SALON LOREN",
+  "name": "SALON LOREN",
+  "dimensions_raw": "400*260*140 CM",
+  "price_initial": 36000,
+  "price_promo": 19500,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image33.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R62",
+  "sheet": "Feuil1",
+  "row": 62,
+  "name_raw": "SALON HOLLYWOOD",
+  "name": "SALON HOLLYWOOD",
+  "dimensions_raw": "330*330 CM",
+  "price_initial": 33000,
+  "price_promo": 19950,
+  "discount_raw": "0.39",
+  "sheet_images": [
+   "image40.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R68",
+  "sheet": "Feuil1",
+  "row": 68,
+  "name_raw": "SALON BALERO GM",
+  "name": "SALON BALERO GM",
+  "dimensions_raw": "400*225 CM",
+  "price_initial": 18500,
+  "price_promo": 11500,
+  "discount_raw": "0.37",
+  "sheet_images": [
+   "image23.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R74",
+  "sheet": "Feuil1",
+  "row": 74,
+  "name_raw": "SALON ME-TIME ",
+  "name": "SALON ME-TIME",
+  "dimensions_raw": "425*265 CM",
+  "price_initial": 38000,
+  "price_promo": 22500,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image32.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R80",
+  "sheet": "Feuil1",
+  "row": 80,
+  "name_raw": "SALON DIVANO L",
+  "name": "SALON DIVANO L",
+  "dimensions_raw": "300*300 CM",
+  "price_initial": 23500,
+  "price_promo": 13950,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image20.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R86",
+  "sheet": "Feuil1",
+  "row": 86,
+  "name_raw": "SALON ORLANDO",
+  "name": "SALON ORLANDO",
+  "dimensions_raw": "242*314 CM",
+  "price_initial": 34650,
+  "price_promo": 14450,
+  "discount_raw": "0.58",
+  "sheet_images": [
+   "image52.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R92",
+  "sheet": "Feuil1",
+  "row": 92,
+  "name_raw": "SALON LIMOU PM",
+  "name": "SALON LIMOU PM",
+  "dimensions_raw": "300*185 CM",
+  "price_initial": 18990,
+  "price_promo": 13990,
+  "discount_raw": "0.26",
+  "sheet_images": [
+   "image13.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R98",
+  "sheet": "Feuil1",
+  "row": 98,
+  "name_raw": "SALON LEGNO",
+  "name": "SALON LEGNO",
+  "dimensions_raw": "300*300 CM",
+  "price_initial": 27500,
+  "price_promo": 14500,
+  "discount_raw": "0.47",
+  "sheet_images": [
+   "image21.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R104",
+  "sheet": "Feuil1",
+  "row": 104,
+  "name_raw": "SALON LIMOU GM",
+  "name": "SALON LIMOU GM",
+  "dimensions_raw": "420*230 CM",
+  "price_initial": 35990,
+  "price_promo": 24990,
+  "discount_raw": "0.3",
+  "sheet_images": [
+   "image45.png"
+  ]
+ },
+ {
+  "source_id": "Feuil1!R110",
+  "sheet": "Feuil1",
+  "row": 110,
+  "name_raw": "SALON BALERO PM",
+  "name": "SALON BALERO PM",
+  "dimensions_raw": "302*226,5*83 CM",
+  "price_initial": 15500,
+  "price_promo": 9500,
+  "discount_raw": null,
+  "sheet_images": [
+   "image15.png"
+  ]
+ },
+ {
+  "source_id": "Feuil2!R2",
+  "sheet": "Feuil2",
+  "row": 2,
+  "name_raw": "SALON BALERO U",
+  "name": "SALON BALERO U",
+  "dimensions_raw": "220*420*220 CM",
+  "price_initial": 27000,
+  "price_promo": 15850,
+  "discount_raw": "0.41",
+  "sheet_images": [
+   "image25.png"
+  ]
+ },
+ {
+  "source_id": "Feuil2!R8",
+  "sheet": "Feuil2",
+  "row": 8,
+  "name_raw": "SALON DIVANO EN U",
+  "name": "SALON DIVANO EN U",
+  "dimensions_raw": "430*300*300 CM",
+  "price_initial": 35500,
+  "price_promo": 21500,
+  "discount_raw": "0.39",
+  "sheet_images": []
+ },
+ {
+  "source_id": "Feuil2!R14",
+  "sheet": "Feuil2",
+  "row": 14,
+  "name_raw": "SALON ORLANDO U",
+  "name": "SALON ORLANDO U",
+  "dimensions_raw": "240*420 CM",
+  "price_initial": 54000,
+  "price_promo": 28990,
+  "discount_raw": "0.46",
+  "sheet_images": [
+   "image16.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R2",
+  "sheet": "Feuil3",
+  "row": 2,
+  "name_raw": "CHAISE ORIGA",
+  "name": "CHAISE ORIGA",
+  "dimensions_raw": null,
+  "price_initial": 3400,
+  "price_promo": 1950,
+  "discount_raw": "0.42",
+  "sheet_images": [
+   "image43.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R8",
+  "sheet": "Feuil3",
+  "row": 8,
+  "name_raw": "CHAISE OSAKA",
+  "name": "CHAISE OSAKA",
+  "dimensions_raw": null,
+  "price_initial": 1950,
+  "price_promo": 1350,
+  "discount_raw": "0.3",
+  "sheet_images": [
+   "image24.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R14",
+  "sheet": "Feuil3",
+  "row": 14,
+  "name_raw": "CHAISE LOOP ROND",
+  "name": "CHAISE LOOP ROND",
+  "dimensions_raw": null,
+  "price_initial": 2350,
+  "price_promo": 1590,
+  "discount_raw": "0.32",
+  "sheet_images": [
+   "image36.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R20",
+  "sheet": "Feuil3",
+  "row": 20,
+  "name_raw": "CHAISE MILA",
+  "name": "CHAISE MILA",
+  "dimensions_raw": null,
+  "price_initial": 2650,
+  "price_promo": 1450,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image26.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R26",
+  "sheet": "Feuil3",
+  "row": 26,
+  "name_raw": "CHAISE DALIA",
+  "name": "CHAISE DALIA",
+  "dimensions_raw": null,
+  "price_initial": 2700,
+  "price_promo": 1450,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image42.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R32",
+  "sheet": "Feuil3",
+  "row": 32,
+  "name_raw": "CHAISE KYOTO",
+  "name": "CHAISE KYOTO",
+  "dimensions_raw": null,
+  "price_initial": 2900,
+  "price_promo": 1550,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image31.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R38",
+  "sheet": "Feuil3",
+  "row": 38,
+  "name_raw": "CHAISE VITA",
+  "name": "CHAISE VITA",
+  "dimensions_raw": null,
+  "price_initial": 2390,
+  "price_promo": 1390,
+  "discount_raw": "0.41",
+  "sheet_images": [
+   "image12.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R44",
+  "sheet": "Feuil3",
+  "row": 44,
+  "name_raw": "CHAISE WARREN",
+  "name": "CHAISE WARREN",
+  "dimensions_raw": null,
+  "price_initial": 2690,
+  "price_promo": 1390,
+  "discount_raw": "0.48",
+  "sheet_images": [
+   "image17.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R50",
+  "sheet": "Feuil3",
+  "row": 50,
+  "name_raw": "CHAISE CLARA",
+  "name": "CHAISE CLARA",
+  "dimensions_raw": null,
+  "price_initial": 2850,
+  "price_promo": 1550,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image38.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R56",
+  "sheet": "Feuil3",
+  "row": 56,
+  "name_raw": "CHAISE ELVANO",
+  "name": "CHAISE ELVANO",
+  "dimensions_raw": null,
+  "price_initial": 3750,
+  "price_promo": 1490,
+  "discount_raw": "0.6",
+  "sheet_images": [
+   "image19.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R62",
+  "sheet": "Feuil3",
+  "row": 62,
+  "name_raw": "CHAISE COMO",
+  "name": "CHAISE COMO",
+  "dimensions_raw": null,
+  "price_initial": 2200,
+  "price_promo": 1490,
+  "discount_raw": "0.32",
+  "sheet_images": [
+   "image86.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R68",
+  "sheet": "Feuil3",
+  "row": 68,
+  "name_raw": "CHAISE VIVO",
+  "name": "CHAISE VIVO",
+  "dimensions_raw": null,
+  "price_initial": 2550,
+  "price_promo": 1390,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image30.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R74",
+  "sheet": "Feuil3",
+  "row": 74,
+  "name_raw": "CHAISE BOSS",
+  "name": "CHAISE BOSS",
+  "dimensions_raw": null,
+  "price_initial": 4950,
+  "price_promo": 3450,
+  "discount_raw": "0.3",
+  "sheet_images": [
+   "image14.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R80",
+  "sheet": "Feuil3",
+  "row": 80,
+  "name_raw": "CHAISE ELIO",
+  "name": "CHAISE ELIO",
+  "dimensions_raw": null,
+  "price_initial": 2590,
+  "price_promo": 1350,
+  "discount_raw": "0.47",
+  "sheet_images": [
+   "image48.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R86",
+  "sheet": "Feuil3",
+  "row": 86,
+  "name_raw": "CHAISE CADY DESING",
+  "name": "CHAISE CADY DESING",
+  "dimensions_raw": null,
+  "price_initial": 5250,
+  "price_promo": 2750,
+  "discount_raw": "0.48",
+  "sheet_images": [
+   "image41.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R92",
+  "sheet": "Feuil3",
+  "row": 92,
+  "name_raw": "CHAISE MILA EN METAL",
+  "name": "CHAISE MILA EN METAL",
+  "dimensions_raw": null,
+  "price_initial": 1950,
+  "price_promo": 1250,
+  "discount_raw": "0.35",
+  "sheet_images": [
+   "image70.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R98",
+  "sheet": "Feuil3",
+  "row": 98,
+  "name_raw": "CHAISE ROMA",
+  "name": "CHAISE ROMA",
+  "dimensions_raw": null,
+  "price_initial": 2750,
+  "price_promo": 1350,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image83.png"
+  ]
+ },
+ {
+  "source_id": "Feuil3!R104",
+  "sheet": "Feuil3",
+  "row": 104,
+  "name_raw": "CHAISE CADY   ",
+  "name": "CHAISE CADY",
+  "dimensions_raw": null,
+  "price_initial": 5250,
+  "price_promo": 2750,
+  "discount_raw": "0.48",
+  "sheet_images": []
+ },
+ {
+  "source_id": "Feuil4!R2",
+  "sheet": "Feuil4",
+  "row": 2,
+  "name_raw": "TABLE BASSE HEXAGONE",
+  "name": "TABLE BASSE HEXAGONE",
+  "dimensions_raw": "120 CM",
+  "price_initial": 10450,
+  "price_promo": 4490,
+  "discount_raw": "0.56",
+  "sheet_images": [
+   "image18.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R8",
+  "sheet": "Feuil4",
+  "row": 8,
+  "name_raw": "TABLE BASSE VALIA",
+  "name": "TABLE BASSE VALIA",
+  "dimensions_raw": "120 CM",
+  "price_initial": 15500,
+  "price_promo": 5950,
+  "discount_raw": "0.6",
+  "sheet_images": [
+   "image56.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R14",
+  "sheet": "Feuil4",
+  "row": 14,
+  "name_raw": "TABLE BASSE NELLY",
+  "name": "TABLE BASSE NELLY",
+  "dimensions_raw": "140*70 CM",
+  "price_initial": 8750,
+  "price_promo": 5250,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image49.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R20",
+  "sheet": "Feuil4",
+  "row": 20,
+  "name_raw": "TABLE BASSE LUNELA",
+  "name": "TABLE BASSE LUNELA",
+  "dimensions_raw": "130*90 CM",
+  "price_initial": 13847,
+  "price_promo": 9550,
+  "discount_raw": "0.3",
+  "sheet_images": [
+   "image39.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R26",
+  "sheet": "Feuil4",
+  "row": 26,
+  "name_raw": "TABLE BASSE ENZO",
+  "name": "TABLE BASSE ENZO",
+  "dimensions_raw": "100 CM",
+  "price_initial": 4950,
+  "price_promo": 2790,
+  "discount_raw": "0.43",
+  "sheet_images": [
+   "image37.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R32",
+  "sheet": "Feuil4",
+  "row": 32,
+  "name_raw": "TABLE BASSE FYONA",
+  "name": "TABLE BASSE FYONA",
+  "dimensions_raw": "155*100 CM",
+  "price_initial": 13750,
+  "price_promo": 6450,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image47.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R38",
+  "sheet": "Feuil4",
+  "row": 38,
+  "name_raw": "TABLE BASSE LENY",
+  "name": "TABLE BASSE LENY",
+  "dimensions_raw": "120 CM",
+  "price_initial": 11150,
+  "price_promo": 5750,
+  "discount_raw": "0.47",
+  "sheet_images": [
+   "image54.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R44",
+  "sheet": "Feuil4",
+  "row": 44,
+  "name_raw": "TABLE BASSE MADERA",
+  "name": "TABLE BASSE MADERA",
+  "dimensions_raw": "110*110 CM",
+  "price_initial": 10590,
+  "price_promo": 4950,
+  "discount_raw": "0.54",
+  "sheet_images": [
+   "image34.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R50",
+  "sheet": "Feuil4",
+  "row": 50,
+  "name_raw": "TABLE BASSE OPERA",
+  "name": "TABLE BASSE OPERA",
+  "dimensions_raw": "110*75 CM",
+  "price_initial": 3500,
+  "price_promo": 2250,
+  "discount_raw": "0.35",
+  "sheet_images": [
+   "image98.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R56",
+  "sheet": "Feuil4",
+  "row": 56,
+  "name_raw": "TABLE BASSE MARIAH",
+  "name": "TABLE BASSE MARIAH",
+  "dimensions_raw": "110 CM",
+  "price_initial": 16500,
+  "price_promo": 7550,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image71.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R62",
+  "sheet": "Feuil4",
+  "row": 62,
+  "name_raw": "TABLE BASSE MARIAH",
+  "name": "TABLE BASSE MARIAH",
+  "dimensions_raw": "110 CM",
+  "price_initial": 16500,
+  "price_promo": 7550,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image35.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R68",
+  "sheet": "Feuil4",
+  "row": 68,
+  "name_raw": "TABLE BASSE OPALE",
+  "name": "TABLE BASSE OPALE",
+  "dimensions_raw": "160*80 CM",
+  "price_initial": 9500,
+  "price_promo": 5950,
+  "discount_raw": "0.37",
+  "sheet_images": [
+   "image69.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R74",
+  "sheet": "Feuil4",
+  "row": 74,
+  "name_raw": "TABLE BASSE OLISA",
+  "name": "TABLE BASSE OLISA",
+  "dimensions_raw": "150*75 CM",
+  "price_initial": 5990,
+  "price_promo": 2590,
+  "discount_raw": "0.56",
+  "sheet_images": [
+   "image22.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R80",
+  "sheet": "Feuil4",
+  "row": 80,
+  "name_raw": "TABLE BASSE HARMONY 2",
+  "name": "TABLE BASSE HARMONY 2",
+  "dimensions_raw": "120*90 CM",
+  "price_initial": 18500,
+  "price_promo": 5750,
+  "discount_raw": "0.68",
+  "sheet_images": [
+   "image59.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R86",
+  "sheet": "Feuil4",
+  "row": 86,
+  "name_raw": "TABLE BASSE OPALE",
+  "name": "TABLE BASSE OPALE",
+  "dimensions_raw": "85 CM",
+  "price_initial": 4850,
+  "price_promo": 2950,
+  "discount_raw": "0.38",
+  "sheet_images": [
+   "image114.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R92",
+  "sheet": "Feuil4",
+  "row": 92,
+  "name_raw": "TABLE BASSE TREFLO",
+  "name": "TABLE BASSE TREFLO",
+  "dimensions_raw": "100 CM",
+  "price_initial": 7750,
+  "price_promo": 3590,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image53.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R98",
+  "sheet": "Feuil4",
+  "row": 98,
+  "name_raw": "TABLE BASSE VEGA",
+  "name": "TABLE BASSE VEGA",
+  "dimensions_raw": "120 CM",
+  "price_initial": 10500,
+  "price_promo": 6750,
+  "discount_raw": "0.35",
+  "sheet_images": [
+   "image51.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R104",
+  "sheet": "Feuil4",
+  "row": 104,
+  "name_raw": "TABLE BASSE HARMONY RONDE 1",
+  "name": "TABLE BASSE HARMONY RONDE 1",
+  "dimensions_raw": "120CM",
+  "price_initial": 22500,
+  "price_promo": 4990,
+  "discount_raw": "0.78",
+  "sheet_images": [
+   "image27.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R110",
+  "sheet": "Feuil4",
+  "row": 110,
+  "name_raw": "TABLE BASSE ARCANO",
+  "name": "TABLE BASSE ARCANO",
+  "dimensions_raw": "100*100 CM",
+  "price_initial": 8250,
+  "price_promo": 3190,
+  "discount_raw": "0.61",
+  "sheet_images": [
+   "image28.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R116",
+  "sheet": "Feuil4",
+  "row": 116,
+  "name_raw": "TABLE BASSE ARCANO",
+  "name": "TABLE BASSE ARCANO",
+  "dimensions_raw": "110 CM",
+  "price_initial": 9550,
+  "price_promo": 3750,
+  "discount_raw": "0.6",
+  "sheet_images": [
+   "image100.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R122",
+  "sheet": "Feuil4",
+  "row": 122,
+  "name_raw": "TABLE BASSE ARCANO",
+  "name": "TABLE BASSE ARCANO",
+  "dimensions_raw": "90 CM",
+  "price_initial": 5450,
+  "price_promo": 2590,
+  "discount_raw": "0.51",
+  "sheet_images": [
+   "image95.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R128",
+  "sheet": "Feuil4",
+  "row": 128,
+  "name_raw": "TABLE BASSE MARIAH ",
+  "name": "TABLE BASSE MARIAH",
+  "dimensions_raw": "130 CM",
+  "price_initial": 19500,
+  "price_promo": 9250,
+  "discount_raw": "0.52",
+  "sheet_images": [
+   "image35.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R134",
+  "sheet": "Feuil4",
+  "row": 134,
+  "name_raw": "TABLE BASSE SCALA",
+  "name": "TABLE BASSE SCALA",
+  "dimensions_raw": "100 CM",
+  "price_initial": 13500,
+  "price_promo": 5650,
+  "discount_raw": "0.58",
+  "sheet_images": [
+   "image46.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R140",
+  "sheet": "Feuil4",
+  "row": 140,
+  "name_raw": "TABLE BASSE SCALA",
+  "name": "TABLE BASSE SCALA",
+  "dimensions_raw": "70 CM",
+  "price_initial": 11500,
+  "price_promo": 3250,
+  "discount_raw": "0.71",
+  "sheet_images": [
+   "image46.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R146",
+  "sheet": "Feuil4",
+  "row": 146,
+  "name_raw": "TABLE BASSE GLORIA",
+  "name": "TABLE BASSE GLORIA",
+  "dimensions_raw": "100 CM",
+  "price_initial": 8450,
+  "price_promo": 3990,
+  "discount_raw": "0.52",
+  "sheet_images": [
+   "image44.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R152",
+  "sheet": "Feuil4",
+  "row": 152,
+  "name_raw": "TABLE BASSE GLORIA",
+  "name": "TABLE BASSE GLORIA",
+  "dimensions_raw": "120 CM",
+  "price_initial": 9590,
+  "price_promo": 4990,
+  "discount_raw": "0.48",
+  "sheet_images": [
+   "image44.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R158",
+  "sheet": "Feuil4",
+  "row": 158,
+  "name_raw": "TABLE BASSE GLORIA",
+  "name": "TABLE BASSE GLORIA",
+  "dimensions_raw": "90 CM",
+  "price_initial": 7750,
+  "price_promo": 3590,
+  "discount_raw": "0.52",
+  "sheet_images": [
+   "image29.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R164",
+  "sheet": "Feuil4",
+  "row": 164,
+  "name_raw": "TABLE BASSE VIROLA",
+  "name": "TABLE BASSE VIROLA",
+  "dimensions_raw": "120*34 CM",
+  "price_initial": 9850,
+  "price_promo": 5500,
+  "discount_raw": "0.44",
+  "sheet_images": [
+   "image61.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R170",
+  "sheet": "Feuil4",
+  "row": 170,
+  "name_raw": "TABLE BASSE GALET 1",
+  "name": "TABLE BASSE GALET 1",
+  "dimensions_raw": "110*106 CM",
+  "price_initial": 9950,
+  "price_promo": 5750,
+  "discount_raw": "0.42",
+  "sheet_images": [
+   "image112.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R176",
+  "sheet": "Feuil4",
+  "row": 176,
+  "name_raw": "TABLE BASSE GALET 2",
+  "name": "TABLE BASSE GALET 2",
+  "dimensions_raw": "50*32 CM",
+  "price_initial": 3850,
+  "price_promo": 2450,
+  "discount_raw": "0.36",
+  "sheet_images": [
+   "image112.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R182",
+  "sheet": "Feuil4",
+  "row": 182,
+  "name_raw": "TABLE BASSE GALET 3",
+  "name": "TABLE BASSE GALET 3",
+  "dimensions_raw": "70*48 CM",
+  "price_initial": 5500,
+  "price_promo": 3350,
+  "discount_raw": "0.39",
+  "sheet_images": [
+   "image112.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R188",
+  "sheet": "Feuil4",
+  "row": 188,
+  "name_raw": "TABLE BASSE SHENY",
+  "name": "TABLE BASSE SHENY",
+  "dimensions_raw": "120*90 CM",
+  "price_initial": 9850,
+  "price_promo": 5500,
+  "discount_raw": "0.44",
+  "sheet_images": [
+   "image58.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R194",
+  "sheet": "Feuil4",
+  "row": 194,
+  "name_raw": "TABLE BASSE DENISE",
+  "name": "TABLE BASSE DENISE",
+  "dimensions_raw": "110*60 CM",
+  "price_initial": 10500,
+  "price_promo": 6750,
+  "discount_raw": "0.36",
+  "sheet_images": [
+   "image81.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R200",
+  "sheet": "Feuil4",
+  "row": 200,
+  "name_raw": "TABLE BASSE BLOCK",
+  "name": "TABLE BASSE BLOCK",
+  "dimensions_raw": "110*110 CM",
+  "price_initial": 18000,
+  "price_promo": 11990,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image55.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R206",
+  "sheet": "Feuil4",
+  "row": 206,
+  "name_raw": "TABLE BASSE STEP",
+  "name": "TABLE BASSE STEP",
+  "dimensions_raw": "161*84*35,5 CM",
+  "price_initial": 10990,
+  "price_promo": 5500,
+  "discount_raw": "0.49",
+  "sheet_images": [
+   "image60.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R212",
+  "sheet": "Feuil4",
+  "row": 212,
+  "name_raw": "TABLE BASSE LINEA",
+  "name": "TABLE BASSE LINEA",
+  "dimensions_raw": "168*72*34 CM",
+  "price_initial": 9950,
+  "price_promo": 6590,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image72.png"
+  ]
+ },
+ {
+  "source_id": "Feuil4!R218",
+  "sheet": "Feuil4",
+  "row": 218,
+  "name_raw": "TABLE BASSE PRADA",
+  "name": "TABLE BASSE PRADA",
+  "dimensions_raw": "110*90 CM",
+  "price_initial": 7590,
+  "price_promo": 4550,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image50.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R2",
+  "sheet": "Feuil5",
+  "row": 2,
+  "name_raw": "TABLE A MANGER MANHATAN",
+  "name": "TABLE A MANGER MANHATAN",
+  "dimensions_raw": "200*100 CM",
+  "price_initial": 20990,
+  "price_promo": 10550,
+  "discount_raw": "0.49",
+  "sheet_images": [
+   "image104.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R8",
+  "sheet": "Feuil5",
+  "row": 8,
+  "name_raw": "TABLE A MANGER BOHEME",
+  "name": "TABLE A MANGER BOHEME",
+  "dimensions_raw": "280*120 CM",
+  "price_initial": 43500,
+  "price_promo": 24750,
+  "discount_raw": "0.43",
+  "sheet_images": [
+   "image78.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R14",
+  "sheet": "Feuil5",
+  "row": 14,
+  "name_raw": "TABLE A MANGER DIVA",
+  "name": "TABLE A MANGER DIVA",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 22500,
+  "price_promo": 14850,
+  "discount_raw": "0.34",
+  "sheet_images": [
+   "image82.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R20",
+  "sheet": "Feuil5",
+  "row": 20,
+  "name_raw": "TABLE A MANGER DIVA",
+  "name": "TABLE A MANGER DIVA",
+  "dimensions_raw": "110*110 CM",
+  "price_initial": 11000,
+  "price_promo": 7250,
+  "discount_raw": "0.34",
+  "sheet_images": [
+   "image77.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R26",
+  "sheet": "Feuil5",
+  "row": 26,
+  "name_raw": "TABLE A MANGER ILLY",
+  "name": "TABLE A MANGER ILLY",
+  "dimensions_raw": "280*120CM",
+  "price_initial": 31990,
+  "price_promo": 18990,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image85.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R32",
+  "sheet": "Feuil5",
+  "row": 32,
+  "name_raw": "TABLE A MANGER LUCIA",
+  "name": "TABLE A MANGER LUCIA",
+  "dimensions_raw": "200*100 CM",
+  "price_initial": 21000,
+  "price_promo": 10850,
+  "discount_raw": "0.48",
+  "sheet_images": [
+   "image64.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R38",
+  "sheet": "Feuil5",
+  "row": 38,
+  "name_raw": "TABLE A MANGER CLARA",
+  "name": "TABLE A MANGER CLARA",
+  "dimensions_raw": "240*120 CM",
+  "price_initial": 20500,
+  "price_promo": 14500,
+  "discount_raw": "0.29",
+  "sheet_images": [
+   "image74.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R44",
+  "sheet": "Feuil5",
+  "row": 44,
+  "name_raw": "TABLE A MANGER SYRA",
+  "name": "TABLE A MANGER SYRA",
+  "dimensions_raw": "220*120 CM",
+  "price_initial": 22550,
+  "price_promo": 16500,
+  "discount_raw": "0.26",
+  "sheet_images": [
+   "image57.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R50",
+  "sheet": "Feuil5",
+  "row": 50,
+  "name_raw": "TABLE A MANGER VENISE",
+  "name": "TABLE A MANGER VENISE",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 25000,
+  "price_promo": 15550,
+  "discount_raw": "0.36",
+  "sheet_images": [
+   "image62.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R56",
+  "sheet": "Feuil5",
+  "row": 56,
+  "name_raw": "TABLE A MANGER ECHEC",
+  "name": "TABLE A MANGER ECHEC",
+  "dimensions_raw": "280*120 CM",
+  "price_initial": 41000,
+  "price_promo": 22550,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image67.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R62",
+  "sheet": "Feuil5",
+  "row": 62,
+  "name_raw": "TABLE A MANGER TREFLO",
+  "name": "TABLE A MANGER TREFLO",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 20500,
+  "price_promo": 11500,
+  "discount_raw": "0.44",
+  "sheet_images": [
+   "image106.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R68",
+  "sheet": "Feuil5",
+  "row": 68,
+  "name_raw": "TABLE A MANGER ZENITH",
+  "name": "TABLE A MANGER ZENITH",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 31500,
+  "price_promo": 15550,
+  "discount_raw": "0.51",
+  "sheet_images": [
+   "image87.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R74",
+  "sheet": "Feuil5",
+  "row": 74,
+  "name_raw": "TABLE A MANGER BOHEME RONDE",
+  "name": "TABLE A MANGER BOHEME RONDE",
+  "dimensions_raw": "130*75 CM",
+  "price_initial": 16000,
+  "price_promo": 8750,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image68.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R80",
+  "sheet": "Feuil5",
+  "row": 80,
+  "name_raw": "TABLE A MANGER CLARA RONDE",
+  "name": "TABLE A MANGER CLARA RONDE",
+  "dimensions_raw": "120CM",
+  "price_initial": 14500,
+  "price_promo": 6750,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image105.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R86",
+  "sheet": "Feuil5",
+  "row": 86,
+  "name_raw": "TABLE A MANGER SYRA PM",
+  "name": "TABLE A MANGER SYRA PM",
+  "dimensions_raw": "110*110 CM",
+  "price_initial": 13000,
+  "price_promo": 6950,
+  "discount_raw": "0.46",
+  "sheet_images": [
+   "image65.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R92",
+  "sheet": "Feuil5",
+  "row": 92,
+  "name_raw": "TABLE A MANGER ZENITH",
+  "name": "TABLE A MANGER ZENITH",
+  "dimensions_raw": "130 CM",
+  "price_initial": 19550,
+  "price_promo": 8550,
+  "discount_raw": "0.56",
+  "sheet_images": [
+   "image80.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R98",
+  "sheet": "Feuil5",
+  "row": 98,
+  "name_raw": "TABLE A MANGER AREA",
+  "name": "TABLE A MANGER AREA",
+  "dimensions_raw": "200*100 CM",
+  "price_initial": 25250,
+  "price_promo": 11500,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image88.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R104",
+  "sheet": "Feuil5",
+  "row": 104,
+  "name_raw": "TABLE A MANGER OPALE",
+  "name": "TABLE A MANGER OPALE",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 22990,
+  "price_promo": 10590,
+  "discount_raw": "0.53",
+  "sheet_images": [
+   "image74.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R110",
+  "sheet": "Feuil5",
+  "row": 110,
+  "name_raw": "TABLE A MANGER BRIELLA",
+  "name": "TABLE A MANGER BRIELLA",
+  "dimensions_raw": "200*100 CM",
+  "price_initial": 15000,
+  "price_promo": 8990,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image79.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R116",
+  "sheet": "Feuil5",
+  "row": 116,
+  "name_raw": "TABLE A MANGER CLARA",
+  "name": "TABLE A MANGER CLARA",
+  "dimensions_raw": "260*120 CM",
+  "price_initial": 24500,
+  "price_promo": 15950,
+  "discount_raw": "0.35",
+  "sheet_images": [
+   "image75.png"
+  ]
+ },
+ {
+  "source_id": "Feuil5!R122",
+  "sheet": "Feuil5",
+  "row": 122,
+  "name_raw": "TABLE A MANGER FLAVIA",
+  "name": "TABLE A MANGER FLAVIA",
+  "dimensions_raw": "220*110 CM",
+  "price_initial": 20950,
+  "price_promo": 11500,
+  "discount_raw": "0.45",
+  "sheet_images": [
+   "image73.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R2",
+  "sheet": "Feuille 1",
+  "row": 2,
+  "name_raw": "TABLE D'APPOINT HEXAGONE",
+  "name": "TABLE D'APPOINT HEXAGONE",
+  "dimensions_raw": null,
+  "price_initial": 5850,
+  "price_promo": 2950,
+  "discount_raw": "0.49",
+  "sheet_images": [
+   "image117.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R8",
+  "sheet": "Feuille 1",
+  "row": 8,
+  "name_raw": "TABLE D'APPOINT ZENO GM",
+  "name": "TABLE D'APPOINT ZENO GM",
+  "dimensions_raw": null,
+  "price_initial": 4250,
+  "price_promo": 2250,
+  "discount_raw": "0.47",
+  "sheet_images": [
+   "image84.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R14",
+  "sheet": "Feuille 1",
+  "row": 14,
+  "name_raw": "TABLE D'APOINT ZENO PM",
+  "name": "TABLE D'APOINT ZENO PM",
+  "dimensions_raw": null,
+  "price_initial": 4000,
+  "price_promo": 1950,
+  "discount_raw": "0.51",
+  "sheet_images": [
+   "image84.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R20",
+  "sheet": "Feuille 1",
+  "row": 20,
+  "name_raw": "TABLE D'APPOINT MARIAH",
+  "name": "TABLE D'APPOINT MARIAH",
+  "dimensions_raw": "40 CM",
+  "price_initial": 7950,
+  "price_promo": 2990,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image113.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R26",
+  "sheet": "Feuille 1",
+  "row": 26,
+  "name_raw": "TABLE D'PPOINT DENISE",
+  "name": "TABLE D'PPOINT DENISE",
+  "dimensions_raw": "60 CM",
+  "price_initial": 6500,
+  "price_promo": 3590,
+  "discount_raw": "0.44",
+  "sheet_images": [
+   "image90.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R32",
+  "sheet": "Feuille 1",
+  "row": 32,
+  "name_raw": "TABLE D'APPOINT STAR",
+  "name": "TABLE D'APPOINT STAR",
+  "dimensions_raw": "44*53 CM",
+  "price_initial": 3950,
+  "price_promo": 1950,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image111.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R38",
+  "sheet": "Feuille 1",
+  "row": 38,
+  "name_raw": "TABLE D'APPOINT NOYA GM",
+  "name": "TABLE D'APPOINT NOYA GM",
+  "dimensions_raw": "60 CM",
+  "price_initial": 2450,
+  "price_promo": 1190,
+  "discount_raw": "0.51",
+  "sheet_images": [
+   "image76.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R44",
+  "sheet": "Feuille 1",
+  "row": 44,
+  "name_raw": "TABLE D'APPOINT NOYA PM",
+  "name": "TABLE D'APPOINT NOYA PM",
+  "dimensions_raw": "40 CM",
+  "price_initial": 1950,
+  "price_promo": 950,
+  "discount_raw": "0.51",
+  "sheet_images": [
+   "image76.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R50",
+  "sheet": "Feuille 1",
+  "row": 50,
+  "name_raw": "TABLE D'APPOINT JASMIN",
+  "name": "TABLE D'APPOINT JASMIN",
+  "dimensions_raw": "45 CM",
+  "price_initial": 4550,
+  "price_promo": 2350,
+  "discount_raw": "0.48",
+  "sheet_images": [
+   "image109.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R56",
+  "sheet": "Feuille 1",
+  "row": 56,
+  "name_raw": "TABLE D'APPOINT JASMIN",
+  "name": "TABLE D'APPOINT JASMIN",
+  "dimensions_raw": "65 CM",
+  "price_initial": 4750,
+  "price_promo": 2750,
+  "discount_raw": "0.42",
+  "sheet_images": [
+   "image116.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R62",
+  "sheet": "Feuille 1",
+  "row": 62,
+  "name_raw": "TABLE D'APPOINT VALIA",
+  "name": "TABLE D'APPOINT VALIA",
+  "dimensions_raw": "60 CM",
+  "price_initial": 6850,
+  "price_promo": 2950,
+  "discount_raw": "0.55",
+  "sheet_images": [
+   "image99.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 1!R68",
+  "sheet": "Feuille 1",
+  "row": 68,
+  "name_raw": "TABLE D'APPOINT VEGA",
+  "name": "TABLE D'APPOINT VEGA",
+  "dimensions_raw": "50 CM",
+  "price_initial": 5850,
+  "price_promo": 3250,
+  "discount_raw": "0.44",
+  "sheet_images": [
+   "image92.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R2",
+  "sheet": "Feuille 2",
+  "row": 2,
+  "name_raw": "BUFFET SANDRO",
+  "name": "BUFFET SANDRO",
+  "dimensions_raw": "200*50*76 CM",
+  "price_initial": 23500,
+  "price_promo": 17600,
+  "discount_raw": "0.23",
+  "sheet_images": [
+   "image107.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R8",
+  "sheet": "Feuille 2",
+  "row": 8,
+  "name_raw": "BUFFET BARI",
+  "name": "BUFFET BARI",
+  "dimensions_raw": "200*50",
+  "price_initial": 32000,
+  "price_promo": 22400,
+  "discount_raw": "0.3",
+  "sheet_images": [
+   "image93.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R14",
+  "sheet": "Feuille 2",
+  "row": 14,
+  "name_raw": "TOTEM 2",
+  "name": "TOTEM 2",
+  "dimensions_raw": "100 CM",
+  "price_initial": 7450,
+  "price_promo": 4990,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image103.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R20",
+  "sheet": "Feuille 2",
+  "row": 20,
+  "name_raw": "BUFFET CALYRA",
+  "name": "BUFFET CALYRA",
+  "dimensions_raw": "180*50 CM",
+  "price_initial": 26500,
+  "price_promo": 15950,
+  "discount_raw": "0.4",
+  "sheet_images": [
+   "image118.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R26",
+  "sheet": "Feuille 2",
+  "row": 26,
+  "name_raw": "BUFFET NUMA",
+  "name": "BUFFET NUMA",
+  "dimensions_raw": "60*47 CM",
+  "price_initial": 10000,
+  "price_promo": 49990,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image89.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R32",
+  "sheet": "Feuille 2",
+  "row": 32,
+  "name_raw": "ABELIA MEUBLE TV",
+  "name": "ABELIA MEUBLE TV",
+  "dimensions_raw": "180*45 CM",
+  "price_initial": 17550,
+  "price_promo": 9990,
+  "discount_raw": "0.43",
+  "sheet_images": [
+   "image121.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R38",
+  "sheet": "Feuille 2",
+  "row": 38,
+  "name_raw": "BUFFET NICOLA",
+  "name": "BUFFET NICOLA",
+  "dimensions_raw": "200*45 CM",
+  "price_initial": 21000,
+  "price_promo": 10500,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image101.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R44",
+  "sheet": "Feuille 2",
+  "row": 44,
+  "name_raw": "BUFFET ORGA",
+  "name": "BUFFET ORGA",
+  "dimensions_raw": "200*50 CM",
+  "price_initial": 25500,
+  "price_promo": 13550,
+  "discount_raw": "0.46",
+  "sheet_images": [
+   "image115.jpg"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R50",
+  "sheet": "Feuille 2",
+  "row": 50,
+  "name_raw": "CONSOLE CEZAR",
+  "name": "CONSOLE CEZAR",
+  "dimensions_raw": "120*50 CM",
+  "price_initial": 14850,
+  "price_promo": 7450,
+  "discount_raw": "0.5",
+  "sheet_images": [
+   "image110.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R56",
+  "sheet": "Feuille 2",
+  "row": 56,
+  "name_raw": "BUFFET IRONY",
+  "name": "BUFFET IRONY",
+  "dimensions_raw": "200*50 CM",
+  "price_initial": 22500,
+  "price_promo": 14950,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image120.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R62",
+  "sheet": "Feuille 2",
+  "row": 62,
+  "name_raw": "BYRAMIDE BUFFET",
+  "name": "BYRAMIDE BUFFET",
+  "dimensions_raw": "200*45 CM",
+  "price_initial": 23500,
+  "price_promo": 14990,
+  "discount_raw": "0.36",
+  "sheet_images": [
+   "image119.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R68",
+  "sheet": "Feuille 2",
+  "row": 68,
+  "name_raw": "MEUBLE TV PYRAMIDE",
+  "name": "MEUBLE TV PYRAMIDE",
+  "dimensions_raw": "200*45 CM",
+  "price_initial": 18500,
+  "price_promo": 12250,
+  "discount_raw": "0.33",
+  "sheet_images": [
+   "image96.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R74",
+  "sheet": "Feuille 2",
+  "row": 74,
+  "name_raw": "MEUBLE TV PYRAMIDE",
+  "name": "MEUBLE TV PYRAMIDE",
+  "dimensions_raw": "180*45 CM",
+  "price_initial": 17550,
+  "price_promo": 9990,
+  "discount_raw": "0.55",
+  "sheet_images": [
+   "image96.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R80",
+  "sheet": "Feuille 2",
+  "row": 80,
+  "name_raw": "CONSOLE WAVY ",
+  "name": "CONSOLE WAVY",
+  "dimensions_raw": "117*46 CM",
+  "price_initial": 10500,
+  "price_promo": 7950,
+  "discount_raw": "0.24",
+  "sheet_images": [
+   "image94.png"
+  ]
+ },
+ {
+  "source_id": "Feuille 2!R98",
+  "sheet": "Feuille 2",
+  "row": 98,
+  "name_raw": "BUFFET LUNARA",
+  "name": "BUFFET LUNARA",
+  "dimensions_raw": "165*100*40",
+  "price_initial": 13000,
+  "price_promo": 8500,
+  "discount_raw": "0.35",
+  "sheet_images": [
+   "image91.png"
+  ]
+ }
+]

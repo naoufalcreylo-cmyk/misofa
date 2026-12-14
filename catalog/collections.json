@@ -1,0 +1,563 @@
+[
+ {
+  "handle": "salon",
+  "title": "Salon",
+  "parent": null,
+  "description": "Salons d’angle, salons en U, canapés, fauteuils et tables pour le séjour.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Salon d'angle"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Salon en U"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Canapé"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Fauteuil"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Pouf"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table basse"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table d'appoint"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Meuble TV"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2-3-4.png",
+  "products_count": 86
+ },
+ {
+  "handle": "salons-d-angle",
+  "title": "Salons d’angle",
+  "parent": "salon",
+  "description": "Salons d’angle MISOFA, avec leurs dimensions d’encombrement.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Salon d'angle"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2-3-4.png",
+  "products_count": 19
+ },
+ {
+  "handle": "salons-en-u",
+  "title": "Salons en U",
+  "parent": "salon",
+  "description": "Salons en U pour les grands séjours.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Salon en U"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/07/Z.jpg",
+  "products_count": 4
+ },
+ {
+  "handle": "canapes",
+  "title": "Canapés",
+  "parent": "salon",
+  "description": "Canapés MISOFA.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Canapé"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/06/b.png",
+  "products_count": 7
+ },
+ {
+  "handle": "fauteuils",
+  "title": "Fauteuils & poufs",
+  "parent": "salon",
+  "description": "Fauteuils et poufs.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Fauteuil"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Pouf"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/09/SNOW-scaled.jpg",
+  "products_count": 8
+ },
+ {
+  "handle": "tables-basses",
+  "title": "Tables basses",
+  "parent": "salon",
+  "description": "Tables basses, rondes, carrées et rectangulaires.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table basse"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/06/t.png",
+  "products_count": 34
+ },
+ {
+  "handle": "tables-d-appoint",
+  "title": "Tables d’appoint",
+  "parent": "salon",
+  "description": "Tables d’appoint à placer près d’un canapé ou d’un fauteuil.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table d'appoint"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/67-1.png",
+  "products_count": 12
+ },
+ {
+  "handle": "meubles-tv",
+  "title": "Meubles TV",
+  "parent": "salon",
+  "description": "Meubles TV.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Meuble TV"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/3-8.png",
+  "products_count": 2
+ },
+ {
+  "handle": "salle-a-manger",
+  "title": "Salle à manger",
+  "parent": null,
+  "description": "Tables à manger, chaises et buffets.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table à manger"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Chaise"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Buffet"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/8-4.png",
+  "products_count": 46
+ },
+ {
+  "handle": "tables-a-manger",
+  "title": "Tables à manger",
+  "parent": "salle-a-manger",
+  "description": "Tables à manger, rectangulaires et rondes.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table à manger"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/8-4.png",
+  "products_count": 20
+ },
+ {
+  "handle": "chaises",
+  "title": "Chaises",
+  "parent": "salle-a-manger",
+  "description": "Chaises de salle à manger.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Chaise"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2025.png",
+  "products_count": 18
+ },
+ {
+  "handle": "buffets",
+  "title": "Buffets",
+  "parent": "salle-a-manger",
+  "description": "Buffets et enfilades.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Buffet"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/6-1-4.png",
+  "products_count": 8
+ },
+ {
+  "handle": "chambre",
+  "title": "Chambre",
+  "parent": null,
+  "description": "Lits et tables de chevet.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Lit"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Matelas"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table de chevet"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Commode"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/5-2-8.png",
+  "products_count": 10
+ },
+ {
+  "handle": "lits",
+  "title": "Lits",
+  "parent": "chambre",
+  "description": "Lits.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Lit"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/5-2-8.png",
+  "products_count": 3
+ },
+ {
+  "handle": "matelas",
+  "title": "Matelas",
+  "parent": "chambre",
+  "description": "",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Matelas"
+   }
+  ],
+  "in_menu": false,
+  "image": null,
+  "products_count": 0
+ },
+ {
+  "handle": "tables-de-chevet",
+  "title": "Tables de chevet",
+  "parent": "chambre",
+  "description": "Tables de chevet.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Table de chevet"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/8-2-3.png",
+  "products_count": 7
+ },
+ {
+  "handle": "commodes",
+  "title": "Commodes",
+  "parent": "chambre",
+  "description": "",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Commode"
+   }
+  ],
+  "in_menu": false,
+  "image": null,
+  "products_count": 0
+ },
+ {
+  "handle": "rangements",
+  "title": "Rangements",
+  "parent": null,
+  "description": "Armoires, bibliothèques et consoles.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Armoire"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Bibliothèque"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Console"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/4-1-3.png",
+  "products_count": 13
+ },
+ {
+  "handle": "armoires",
+  "title": "Armoires",
+  "parent": "rangements",
+  "description": "Armoires.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Armoire"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/4-1-3.png",
+  "products_count": 1
+ },
+ {
+  "handle": "bibliotheques",
+  "title": "Bibliothèques",
+  "parent": "rangements",
+  "description": "Bibliothèques et étagères.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Bibliothèque"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/1-3-copie.png",
+  "products_count": 5
+ },
+ {
+  "handle": "consoles",
+  "title": "Consoles",
+  "parent": "rangements",
+  "description": "Consoles.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Console"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/1-2-6.png",
+  "products_count": 7
+ },
+ {
+  "handle": "decoration",
+  "title": "Décoration",
+  "parent": null,
+  "description": "Miroirs, coussins et objets de décoration.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Miroir"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Coussin"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Objet décoratif"
+   },
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Luminaire"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2-3-1.png",
+  "products_count": 3
+ },
+ {
+  "handle": "miroirs",
+  "title": "Miroirs",
+  "parent": "decoration",
+  "description": "Miroirs.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Miroir"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2-3-1.png",
+  "products_count": 2
+ },
+ {
+  "handle": "coussins",
+  "title": "Coussins",
+  "parent": "decoration",
+  "description": "Coussins.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Coussin"
+   }
+  ],
+  "in_menu": false,
+  "image": null,
+  "products_count": 0
+ },
+ {
+  "handle": "objets-decoratifs",
+  "title": "Objets décoratifs",
+  "parent": "decoration",
+  "description": "Objets décoratifs.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Objet décoratif"
+   }
+  ],
+  "in_menu": false,
+  "image": null,
+  "products_count": 0
+ },
+ {
+  "handle": "luminaires",
+  "title": "Luminaires",
+  "parent": "decoration",
+  "description": "Luminaires.",
+  "disjunctive": true,
+  "rules": [
+   {
+    "column": "type",
+    "relation": "equals",
+    "condition": "Luminaire"
+   }
+  ],
+  "in_menu": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/deco-70.png",
+  "products_count": 1
+ },
+ {
+  "handle": "exterieur",
+  "title": "Extérieur",
+  "parent": null,
+  "description": "",
+  "disjunctive": true,
+  "rules": [],
+  "in_menu": false,
+  "image": null,
+  "products_count": 0
+ },
+ {
+  "handle": "promotions",
+  "title": "Prix remisés",
+  "parent": null,
+  "description": "Pièces dont le prix de vente est inférieur au prix initial.",
+  "disjunctive": false,
+  "rules": [
+   {
+    "column": "tag",
+    "relation": "equals",
+    "condition": "promo"
+   }
+  ],
+  "in_menu": false,
+  "merchant_controlled": true,
+  "image": "https://misofa.ma/wp-content/uploads/2026/05/2-3-4.png",
+  "products_count": 156
+ }
+]

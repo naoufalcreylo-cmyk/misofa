@@ -1,0 +1,15 @@
+{%- comment -%}
+  Responsive image. Params: image (required), sizes, class, loading ('lazy'|'eager'), priority (true = fetchpriority high), alt, widths.
+  Never upscales: widths above the source width are dropped by image_url.
+{%- endcomment -%}
+{%- if image != blank -%}
+  {%- assign _w = widths | default: '360, 540, 720, 900, 1100, 1300, 1600' -%}
+  {%- assign _alt = alt | default: image.alt | default: '' -%}
+  {%- if priority -%}
+    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: 'eager', fetchpriority: 'high' }}
+  {%- else -%}
+    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: loading | default: 'lazy' }}
+  {%- endif -%}
+{%- else -%}
+  {{ 'image' | placeholder_svg_tag: 'placeholder' }}
+{%- endif -%}

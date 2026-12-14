@@ -1,0 +1,265 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-editorial",
+      "settings": {
+        "image": "shopify://shop_images/site-15652_1.jpg",
+        "eyebrow": "MISOFA, Casablanca",
+        "heading": "Le mobilier qui donne une présence à votre intérieur.",
+        "text": "<p>Salons, tables, chaises et rangements contemporains, présentés avec leurs dimensions et leurs prix, en ligne et au showroom de Californie.</p>",
+        "cta_label": "Explorer les collections",
+        "cta_link": "shopify://collections/salon",
+        "link2_label": "Visiter le showroom",
+        "link2_link": "shopify://pages/showroom",
+        "caption": "salon VIERA au showroom",
+        "caption_link": "shopify://products/salon-viera",
+        "layout": "image-right",
+        "frame": true
+      }
+    },
+    "mosaic": {
+      "type": "collection-mosaic",
+      "blocks": {
+        "salon": {
+          "type": "collection",
+          "settings": {
+            "collection": "salon",
+            "image": "shopify://shop_images/site-15635_1.jpg",
+            "size": "feature"
+          }
+        },
+        "sam": {
+          "type": "collection",
+          "settings": {
+            "collection": "salle-a-manger",
+            "image": "shopify://shop_images/site-15544_2.jpg",
+            "size": "half"
+          }
+        },
+        "chambre": {
+          "type": "collection",
+          "settings": {
+            "collection": "chambre",
+            "image": "shopify://shop_images/site-16214_1.jpg",
+            "size": "half"
+          }
+        },
+        "rangements": {
+          "type": "collection",
+          "settings": {
+            "collection": "rangements",
+            "image": "shopify://shop_images/site-15785_2.jpg",
+            "size": "third"
+          }
+        },
+        "deco": {
+          "type": "collection",
+          "settings": {
+            "collection": "decoration",
+            "image": "shopify://shop_images/site-15453_2.jpg",
+            "size": "third"
+          }
+        },
+        "tables": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables-basses",
+            "image": "shopify://shop_images/site-16595_2.jpg",
+            "size": "third"
+          }
+        }
+      },
+      "block_order": [
+        "salon",
+        "sam",
+        "chambre",
+        "rangements",
+        "deco",
+        "tables"
+      ],
+      "settings": {
+        "heading": "Explorer les collections",
+        "link_label": "Toutes les collections",
+        "link": "shopify://collections"
+      }
+    },
+    "selection": {
+      "type": "product-selection",
+      "blocks": {
+        "t1": {
+          "type": "tab",
+          "settings": {
+            "label": "Salons d’angle",
+            "collection": "salons-d-angle"
+          }
+        },
+        "t2": {
+          "type": "tab",
+          "settings": {
+            "label": "Tables basses",
+            "collection": "tables-basses"
+          }
+        },
+        "t3": {
+          "type": "tab",
+          "settings": {
+            "label": "Tables à manger",
+            "collection": "tables-a-manger"
+          }
+        },
+        "t4": {
+          "type": "tab",
+          "settings": {
+            "label": "Chaises",
+            "collection": "chaises"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "settings": {
+        "eyebrow": "",
+        "heading": "La sélection MISOFA",
+        "limit": 10
+      }
+    },
+    "spotlight": {
+      "type": "editorial-spotlight",
+      "blocks": {
+        "p1": {
+          "type": "product",
+          "settings": {
+            "product": "fauteuil-berkeley"
+          }
+        }
+      },
+      "block_order": [
+        "p1"
+      ],
+      "settings": {
+        "image_main": "shopify://shop_images/site-16117_2.jpg",
+        "image_detail": "shopify://shop_images/site-16117_0.jpg",
+        "eyebrow": "Pièce en vue",
+        "heading": "Fauteuil BERKELEY",
+        "text": "<p>Un volume rond, presque sculpté, et un motif graphique qui court sur toute l’assise. Une pièce qui se suffit à elle-même, près d’une fenêtre ou face au salon.</p>",
+        "layout": "image-left"
+      }
+    },
+    "room": {
+      "type": "shop-the-room",
+      "blocks": {
+        "h1": {
+          "type": "hotspot",
+          "settings": {
+            "product": "table-a-manger-zenith",
+            "x": 52,
+            "y": 64
+          }
+        },
+        "h2": {
+          "type": "hotspot",
+          "settings": {
+            "product": "chaise-clara",
+            "x": 22,
+            "y": 74
+          }
+        },
+        "c1": {
+          "type": "complement",
+          "settings": {
+            "product": "buffet-orga"
+          }
+        },
+        "c2": {
+          "type": "complement",
+          "settings": {
+            "product": "console-wavy"
+          }
+        },
+        "c3": {
+          "type": "complement",
+          "settings": {
+            "product": "miroir-wavy"
+          }
+        }
+      },
+      "block_order": [
+        "h1",
+        "h2",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "settings": {
+        "eyebrow": "Salle à manger",
+        "heading": "Composer un intérieur",
+        "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom.</p>",
+        "image": "shopify://shop_images/site-15591_3.jpg",
+        "label_scene": "Sur la photo",
+        "label_extras": "Pour compléter"
+      }
+    },
+    "story": {
+      "type": "brand-story",
+      "blocks": {
+        "f1": {
+          "type": "fact",
+          "settings": {
+            "label": "Showroom",
+            "value": "Californie, Casablanca"
+          }
+        },
+        "f2": {
+          "type": "fact",
+          "settings": {
+            "label": "Univers",
+            "value": "Salon, salle à manger, chambre, rangements, décoration"
+          }
+        },
+        "f3": {
+          "type": "fact",
+          "settings": {
+            "label": "Ouvert",
+            "value": "7 jours sur 7"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "settings": {
+        "eyebrow": "L’univers MISOFA",
+        "heading": "Une maison de mobilier contemporain à Casablanca.",
+        "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.",
+        "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom, pour choisir en connaissance de cause.</p>",
+        "image": "",
+        "link_label": "Découvrir MISOFA",
+        "link": "shopify://pages/l-univers-misofa"
+      }
+    },
+    "showroom": {
+      "type": "showroom",
+      "settings": {
+        "image": "shopify://shop_images/site-16047_2.jpg",
+        "eyebrow": "Showroom",
+        "heading": "Voir les pièces avant de choisir.",
+        "text": "<p>Salons, tables et rangements sont exposés au showroom MISOFA de Californie.</p>"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "mosaic",
+    "selection",
+    "spotlight",
+    "room",
+    "story",
+    "showroom"
+  ]
+}

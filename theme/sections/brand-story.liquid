@@ -1,0 +1,41 @@
+{%- assign s = section.settings -%}
+<section class="section story" aria-labelledby="story-{{ section.id }}">
+  <div class="wrap story__grid">
+    <div class="story__head">
+      {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+      <h2 class="h2" id="story-{{ section.id }}">{{ s.heading }}</h2>
+    </div>
+    <div class="story__body">
+      {%- if s.statement != blank -%}<p class="story__statement">{{ s.statement }}</p>{%- endif -%}
+      {%- if s.text != blank -%}<div class="rte">{{ s.text }}</div>{%- endif -%}
+      {%- if section.blocks.size > 0 -%}
+        <dl class="facts">
+          {%- for block in section.blocks -%}
+            <div class="facts__row" {{ block.shopify_attributes }}><dt>{{ block.settings.label }}</dt><dd>{{ block.settings.value }}</dd></div>
+          {%- endfor -%}
+        </dl>
+      {%- endif -%}
+      {%- if s.link_label != blank -%}<a class="link-arrow" href="{{ s.link }}">{{ s.link_label }} {% render 'icon', icon: 'arrow' %}</a>{%- endif -%}
+    </div>
+    {%- if s.image != blank -%}
+      <figure class="story__figure media-canvas">{%- render 'media', image: s.image, sizes: '(min-width: 1024px) 30vw, 100vw', class: 'story__img', alt: s.image.alt -%}</figure>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "L’univers MISOFA",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "L’univers MISOFA" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Une maison de mobilier contemporain à Casablanca." },
+    { "type": "textarea", "id": "statement", "label": "Phrase forte" },
+    { "type": "richtext", "id": "text", "label": "Texte", "info": "Faits vérifiés uniquement : histoire, savoir-faire, fabrication et garanties doivent être confirmés par MISOFA." },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "link_label", "label": "Lien" },
+    { "type": "url", "id": "link", "label": "Destination" }
+  ],
+  "blocks": [ { "type": "fact", "name": "Repère", "settings": [ { "type": "text", "id": "label", "label": "Intitulé" }, { "type": "text", "id": "value", "label": "Valeur" } ] } ],
+  "max_blocks": 6,
+  "presets": [ { "name": "L’univers MISOFA" } ]
+}
+{% endschema %}

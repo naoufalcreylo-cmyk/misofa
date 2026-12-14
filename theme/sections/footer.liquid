@@ -1,0 +1,66 @@
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div class="ftr__brand">
+        <a href="{{ routes.root_url }}" class="ftr__logo">{% render 'logo' %}</a>
+        {%- if section.settings.statement != blank -%}<p class="ftr__statement">{{ section.settings.statement }}</p>{%- endif -%}
+      </div>
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'menu' -%}
+            {%- assign m = block.settings.menu -%}
+            {%- if m.links.size > 0 -%}
+              <nav class="ftr__col" aria-label="{{ block.settings.title | default: m.title | escape }}" {{ block.shopify_attributes }}>
+                <p class="ftr__title">{{ block.settings.title | default: m.title }}</p>
+                <ul role="list">
+                  {%- for l in m.links -%}
+                    {%- if l.type == 'collection_link' and l.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                    <li><a href="{{ l.url }}">{{ l.title }}</a></li>
+                  {%- endfor -%}
+                </ul>
+              </nav>
+            {%- endif -%}
+          {%- when 'contact' -%}
+            <div class="ftr__col ftr__contact" {{ block.shopify_attributes }}>
+              <p class="ftr__title">{{ block.settings.title }}</p>
+              <address>
+                {%- if settings.address != blank -%}<p>{{ settings.address | newline_to_br }}</p>{%- endif -%}
+                {%- if settings.hours != blank -%}<p class="muted">{{ settings.hours | newline_to_br }}</p>{%- endif -%}
+                <p>
+                  {%- if settings.phone != blank -%}<a href="tel:{{ settings.phone | remove: ' ' }}">{{ settings.phone }}</a><br>{%- endif -%}
+                  {%- if settings.email != blank -%}<a href="mailto:{{ settings.email }}">{{ settings.email }}</a>{%- endif -%}
+                </p>
+              </address>
+              {%- if settings.maps_url != blank -%}<a class="link-arrow" href="{{ settings.maps_url }}" target="_blank" rel="noopener">{{ 'general.itinerary' | t }} {% render 'icon', icon: 'arrow' %}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
+            </div>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+    <div class="ftr__bottom">
+      <p class="ftr__copy">© {{ 'now' | date: '%Y' }} {{ shop.name }}</p>
+      {%- if shop.policies.size > 0 -%}
+        <ul class="ftr__legal" role="list">
+          {%- for policy in shop.policies -%}<li><a href="{{ policy.url }}">{{ policy.title }}</a></li>{%- endfor -%}
+        </ul>
+      {%- endif -%}
+      <ul class="ftr__social" role="list" aria-label="{{ 'general.social' | t }}">
+        {%- if settings.social_instagram != blank -%}<li><a href="{{ settings.social_instagram }}" target="_blank" rel="noopener">{% render 'icon', icon: 'instagram' %}<span class="visually-hidden">Instagram ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
+        {%- if settings.social_tiktok != blank -%}<li><a href="{{ settings.social_tiktok }}" target="_blank" rel="noopener">{% render 'icon', icon: 'tiktok' %}<span class="visually-hidden">TikTok ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
+        {%- if settings.social_facebook != blank -%}<li><a href="{{ settings.social_facebook }}" target="_blank" rel="noopener">{% render 'icon', icon: 'facebook' %}<span class="visually-hidden">Facebook ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
+      </ul>
+    </div>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Pied de page",
+  "class": "section-footer",
+  "settings": [
+    { "type": "text", "id": "statement", "label": "Phrase de présentation", "default": "Mobilier contemporain, présenté en ligne et au showroom de Casablanca." }
+  ],
+  "blocks": [
+    { "type": "menu", "name": "Menu", "settings": [ { "type": "text", "id": "title", "label": "Titre" }, { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" } ] },
+    { "type": "contact", "name": "Contact", "limit": 1, "settings": [ { "type": "text", "id": "title", "label": "Titre", "default": "Showroom" }, { "type": "paragraph", "content": "Adresse, horaires, téléphone et e-mail : Paramètres du thème > Contact et showroom." } ] }
+  ]
+}
+{% endschema %}

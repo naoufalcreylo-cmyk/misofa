@@ -1,0 +1,313 @@
+{
+  "_doc": "Reviewed decisions for tools/build-catalog.js (2026-12-14). Keys of sheet rows are stable keys 'type|model|dims' (row numbers shift when the client inserts rows). Every entry here is listed in catalog/reconciliation.csv. Change a decision here, never in the generated files.",
+  "site_matches": {
+    "_doc": "sheet stable key -> WooCommerce product id judged to be the SAME product (identity). Field conflicts are still reported; the sheet wins for name/dims/prices. Site images are added only for these.",
+    "Salon d'angle|BETTY|350*350 CM": 15677,
+    "Salon d'angle|LOREN|400*260*140 CM": 15725,
+    "Salon d'angle|ME-TIME|425*265 CM": 15701,
+    "Salon d'angle|DIVANO L|300*300 CM": 15660,
+    "Salon d'angle|ORLANDO|242*314 CM": 15686,
+    "Salon d'angle|BALERO PM|302*226,5*83 CM": 17769,
+    "Salon d'angle|ARNO|440*300*160 CM": 15644,
+    "Salon d'angle|VIERA|435*270*160 CM": 15652,
+    "Salon en U|DIVANO EN U|430*300*300 CM": 17814,
+    "Chaise|ORIGA|": 15393,
+    "Chaise|OSAKA|": 17849,
+    "Chaise|LOOP ROND|": 15349,
+    "Chaise|DALIA|": 15255,
+    "Chaise|KYOTO|": 17828,
+    "Chaise|VITA|": 15385,
+    "Chaise|WARREN|": 15423,
+    "Chaise|CLARA|": 15356,
+    "Chaise|ELVANO|": 17841,
+    "Chaise|VIVO|": 15295,
+    "Chaise|ELIO|": 17836,
+    "Chaise|CADY|": 17832,
+    "Table basse|LUNELA|130*90 CM": 17749,
+    "Table basse|ENZO|100 CM": 16422,
+    "Table basse|FYONA|155*100 CM": 16595,
+    "Table basse|OPALE|85 CM": 16414,
+    "Table basse|HARMONY RONDE 1|120CM": 16715,
+    "Table basse|SCALA|100 CM": 16535,
+    "Table basse|VIROLA|120*34 CM": 16450,
+    "Table basse|SHENY|120*90 CM": 16518,
+    "Table basse|DENISE|110*60 CM": 16584,
+    "Table basse|BLOCK|110*110 CM": 16614,
+    "Table à manger|MANHATAN|200*100 CM": 15517,
+    "Table à manger|DIVA|110*110 CM": 15570,
+    "Table à manger|TREFLO|220*110 CM": 15508,
+    "Table à manger|ZENITH|220*110 CM": 15603,
+    "Table à manger|ZENITH|130 CM": 15591,
+    "Table à manger|AREA|200*100 CM": 15481,
+    "Table à manger|OPALE|220*110 CM": 17505,
+    "Table à manger|BRIELLA|200*100 CM": 15499,
+    "Table à manger|FLAVIA|220*110 CM": 15544,
+    "Table d'appoint|DENISE|60 CM": 16655,
+    "Table d'appoint|STAR|44*53 CM": 16438,
+    "Table d'appoint|VEGA|50 CM": 16734,
+    "Table d'appoint|JASMIN|45 CM": 16694,
+    "Table d'appoint|JASMIN|65 CM": 16559,
+    "Buffet|CALYRA|180*50 CM": 15944,
+    "Buffet|ORGA|200*50 CM": 15906,
+    "Buffet|LUNARA|165*100*40": 16690,
+    "Buffet|PYRAMIDE|200*45 CM": 15955,
+    "Meuble TV|ABELIA|180*45 CM": 15922,
+    "Console|WAVY|117*46 CM": 16346
+  },
+  "site_duplicates_of_matched": {
+    "16573": "Table basse|SCALA|100 CM",
+    "16782": "Table d'appoint|STAR|44*53 CM",
+    "_doc": "Site products that repeat an already matched product (same name, prices and images). Not imported; their URL redirects to the matched product."
+  },
+  "site_unresolved": {
+    "15526": "SYRA site 32 950 / 18 500 (no size) vs sheet SYRA 220*120 22 550 / 16 500 and SYRA PM",
+    "15554": "CLARA table à manger 130 cm (16 500 / 7 350): size absent from the sheet (240*120, 260*120, CLARA RONDE 120 cm)",
+    "15612": "OPALE RONDE (22 990 / 10 590, same prices as OPALE 220*110): absent from the sheet",
+    "15693": "LIMOU (site 32 500 / 24 990) vs sheet LIMOU GM (35 990 / 24 990) and LIMOU PM: which size is the site product?",
+    "16430": "HARMONY 1 table basse 120*30 22 500 / 4 990: same prices as sheet HARMONY RONDE 1 (matched to site HARMONY RONDE 1)",
+    "16546": "SEDIA PM table d'appoint 40 cm 7 950 / 2 990: same size and prices as sheet MARIAH table d'appoint 40 cm — same product renamed?",
+    "16547": "MARIAH TABLE BASSE 100CM (13 500 / 7 250): size absent from the sheet (sheet has 110 cm and 130 cm)",
+    "16702": "MADERA site 180*60 cm, 10 950 / 4 950 vs sheet MADERA 110*110 cm, 10 590 / 4 950",
+    "17773": "VALIA GM 15 500 / 15 500 vs sheet VALIA table basse 120 cm 15 500 / 5 950",
+    "17777": "VALIA (price 0) vs sheet VALIA table basse 120 cm and VALIA table d'appoint 60 cm",
+    "_doc": "Same model name and category as a sheet row, but values disagree too much to treat as the same product, or the site item may be another size. NOT imported (would risk a duplicate). Owner must decide. Old URL redirects to the collection."
+  },
+  "site_junk": {
+    "16474": "TABLES BASSES & D'APPOINTS 9 (no category, price 0)",
+    "16783": "TABLES BASSES & D'APPOINTS 100 (price 0)",
+    "_doc": "Site records that are not sellable products (placeholder titles, no price). Not imported."
+  },
+  "sheet_aliases": {
+    "_doc": "Sheet rows that describe the same product as another row (no variant): merged, the first key is kept.",
+    "Chaise|CADY DESING|": "Chaise|CADY|"
+  },
+  "sheet_duplicate_rows": {
+    "_doc": "Exact duplicate rows (same name, dims and prices). Kept once; the extra photo is added to the product gallery.",
+    "Feuil4!R62": "Feuil4!R56"
+  },
+  "name_corrections": {
+    "_doc": "Display spelling proposed for obvious typos. The source spelling is preserved in metafield misofa.source_name and listed in the reconciliation. Remove an entry to publish the source spelling.",
+    "BYRAMIDE": "PYRAMIDE",
+    "CADY DESING": "CADY",
+    "MANHATAN": "MANHATTAN"
+  },
+  "type_overrides": {
+    "_doc": "Product type when the sheet name does not state it.",
+    "Feuille 2|TOTEM 2": null
+  },
+  "draft_reasons": {
+    "_doc": "Sheet keys imported as DRAFT with the blocking reason.",
+    "?|TOTEM 2|100 CM": "famille de produit non indiquée (la photo montre un meuble à 2 portes) : à confirmer"
+  },
+  "site_only_types": {
+    "15445": [
+      "Miroir",
+      "title"
+    ],
+    "15453": [
+      "Miroir",
+      "site"
+    ],
+    "15535": [
+      "Table à manger",
+      "title"
+    ],
+    "15562": [
+      "Table à manger",
+      "site"
+    ],
+    "15635": [
+      "Salon en U",
+      "site"
+    ],
+    "15785": [
+      "Bibliothèque",
+      "photo"
+    ],
+    "15904": [
+      "Bibliothèque",
+      "photo"
+    ],
+    "15914": [
+      "Console",
+      "title"
+    ],
+    "15930": [
+      "Console",
+      "photo"
+    ],
+    "15936": [
+      "Console",
+      "photo"
+    ],
+    "15972": [
+      "Console",
+      "title"
+    ],
+    "15979": [
+      "Bibliothèque",
+      "photo"
+    ],
+    "15986": [
+      "Bibliothèque",
+      "photo"
+    ],
+    "15994": [
+      "Armoire",
+      "title"
+    ],
+    "16002": [
+      "Bibliothèque",
+      "photo"
+    ],
+    "16017": [
+      "Canapé ou fauteuil",
+      "unknown"
+    ],
+    "16027": [
+      "Canapé",
+      "title"
+    ],
+    "16047": [
+      "Canapé",
+      "photo"
+    ],
+    "16056": [
+      "Fauteuil",
+      "title (1 place)"
+    ],
+    "16060": [
+      "Canapé",
+      "title"
+    ],
+    "16061": [
+      "Canapé",
+      "photo"
+    ],
+    "16117": [
+      "Fauteuil",
+      "title"
+    ],
+    "16128": [
+      "Canapé",
+      "title"
+    ],
+    "16135": [
+      "Pouf",
+      "title"
+    ],
+    "16142": [
+      "Fauteuil",
+      "title"
+    ],
+    "16151": [
+      "Canapé",
+      "title"
+    ],
+    "16195": [
+      "Lit",
+      "site"
+    ],
+    "16205": [
+      "Lit",
+      "site"
+    ],
+    "16214": [
+      "Lit",
+      "site"
+    ],
+    "16352": [
+      "Table de chevet",
+      "title"
+    ],
+    "16359": [
+      "Table de chevet",
+      "title"
+    ],
+    "16365": [
+      "Table de chevet",
+      "title"
+    ],
+    "16371": [
+      "Table de chevet",
+      "title"
+    ],
+    "16378": [
+      "Table de chevet",
+      "title"
+    ],
+    "16387": [
+      "Table de chevet",
+      "title"
+    ],
+    "16395": [
+      "Table de chevet",
+      "title"
+    ],
+    "16463": [
+      "Table d'appoint",
+      "title"
+    ],
+    "16628": [
+      "Table basse",
+      "title"
+    ],
+    "16641": [
+      "Table d'appoint",
+      "title"
+    ],
+    "16667": [
+      "Console",
+      "title"
+    ],
+    "16706": [
+      "Table basse",
+      "site"
+    ],
+    "16720": [
+      "Table basse",
+      "title"
+    ],
+    "16747": [
+      "Table basse",
+      "site"
+    ],
+    "16756": [
+      "Table basse",
+      "site"
+    ],
+    "17009": [
+      "Luminaire",
+      "title"
+    ],
+    "17015": [
+      "Objet décoratif",
+      "site"
+    ],
+    "17761": [
+      "Fauteuil",
+      "title (1 place)"
+    ],
+    "17765": [
+      "Canapé",
+      "title"
+    ],
+    "17845": [
+      "Chaise",
+      "site"
+    ],
+    "17875": [
+      "Fauteuil",
+      "photo"
+    ],
+    "17879": [
+      "Fauteuil",
+      "photo"
+    ],
+    "17883": [
+      "Fauteuil",
+      "photo"
+    ],
+    "_doc": "Product type for site-only products. 'photo' = classified from the product photo because the title does not say it."
+  }
+}

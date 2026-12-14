@@ -1,0 +1,42 @@
+{
+  "current": {
+    "logo_width": 104,
+    "logo_width_mobile": 78,
+    "color_background": "#FFFFFF",
+    "color_text": "#111111",
+    "color_muted": "#666666",
+    "color_line": "#E8E8E8",
+    "color_surface": "#F7F7F7",
+    "color_media": "#F5F5F4",
+    "type_header_font": "jost_n4",
+    "type_body_font": "figtree_n4",
+    "heading_scale": 100,
+    "page_width": 1560,
+    "section_spacing": "regular",
+    "card_ratio": "4/3",
+    "card_secondary_image": true,
+    "card_show_type": true,
+    "card_show_dimensions": true,
+    "card_show_discount": true,
+    "whatsapp_number": "212622022320",
+    "whatsapp_intro": "Bonjour MISOFA, je souhaite un conseil sur :",
+    "phone": "+212 622 022 320",
+    "email": "info@misofa.ma",
+    "address": "181 bd El Hachemi El Filali (ex Taddart)\nCalifornie, Casablanca",
+    "hours": "Lundi – samedi : 9 h 30 – 20 h 30\nDimanche : 10 h – 19 h 30",
+    "maps_url": "https://www.google.com/maps?q=33.55434527413802,-7.623847484654184",
+    "social_instagram": "https://www.instagram.com/misofa.ma/",
+    "social_tiktok": "https://www.tiktok.com/@misofa.ma",
+    "social_facebook": "",
+    "product_delivery_text": "",
+    "product_care_text": "",
+    "product_missing_info": "Une dimension, une matière ou un délai à préciser ? Nous vous répondons.",
+    "cart_type": "drawer",
+    "cart_note": true
+  },
+  "presets": {
+    "Default": {
+      "logo_width": 104
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{%- paginate search.results by 24 -%}
+<div class="wrap search-page">
+  <h1 class="display">{{ 'search.title' | t }}</h1>
+  <form action="{{ routes.search_url }}" method="get" role="search" class="search-form search-form--page">
+    <label class="visually-hidden" for="search-page-input">{{ 'search.placeholder' | t }}</label>
+    {% render 'icon', icon: 'search' %}
+    <input id="search-page-input" class="search-form__input" type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'search.placeholder' | t }}">
+    <input type="hidden" name="options[prefix]" value="last">
+    <button class="btn btn--solid btn--s" type="submit">{{ 'search.submit' | t }}</button>
+  </form>
+  {%- if search.performed -%}
+    <p class="toolbar__count" role="status">{{ 'search.results_count' | t: count: search.results_count, terms: search.terms }}</p>
+    {%- if search.results_count > 0 -%}
+      <ul class="grid grid--4" role="list">
+        {%- for item in search.results -%}
+          {%- if item.object_type == 'product' -%}<li>{% render 'product-card', product: item %}</li>
+          {%- else -%}<li class="search-page__other"><a href="{{ item.url }}"><span class="eyebrow">{{ item.object_type }}</span>{{ item.title }}</a></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+      {% render 'pagination', paginate: paginate %}
+    {%- else -%}
+      <div class="empty"><p>{{ 'search.no_results' | t: terms: search.terms }}</p><a class="btn btn--line" href="{{ routes.collections_url }}">{{ '404.cta' | t }}</a></div>
+    {%- endif -%}
+  {%- endif -%}
+</div>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Résultats de recherche", "settings": [] }
+{% endschema %}

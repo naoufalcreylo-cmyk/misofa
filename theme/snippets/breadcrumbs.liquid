@@ -1,0 +1,51 @@
+{%- comment -%}
+  Breadcrumbs derived from the main menu (no hard-coded tree): Home / parent universe / collection / product.
+  Product: primary collection = metafield misofa.collection_principale (handle), else the collection in the URL, else the first menu collection containing it.
+{%- endcomment -%}
+{%- liquid
+  assign menu = linklists['main-menu']
+  assign crumb_parent = nil
+  assign crumb_col = nil
+  if request.page_type == 'collection'
+    assign target_url = collection.url
+  elsif request.page_type == 'product'
+    assign primary = product.metafields.misofa.collection_principale.value
+    if collection
+      assign target_url = collection.url
+    elsif primary != blank and collections[primary] != blank
+      assign target_url = collections[primary].url
+    else
+      assign target_url = product.collections.first.url
+    endif
+  endif
+  for l in menu.links
+    if l.url == target_url
+      assign crumb_parent = l
+    endif
+    for c in l.links
+      if c.url == target_url
+        assign crumb_parent = l
+        assign crumb_col = c
+      endif
+    endfor
+  endfor
+-%}
+<nav class="crumbs" aria-label="{{ 'general.breadcrumbs' | t }}">
+  <ol>
+    <li><a href="{{ routes.root_url }}">{{ 'general.home' | t }}</a></li>
+    {%- if crumb_parent -%}
+      {%- if request.page_type == 'collection' and crumb_col == nil -%}
+        <li><span aria-current="page">{{ crumb_parent.title }}</span></li>
+      {%- else -%}
+        <li><a href="{{ crumb_parent.url }}">{{ crumb_parent.title }}</a></li>
+      {%- endif -%}
+    {%- endif -%}
+    {%- if crumb_col -%}
+      {%- if request.page_type == 'collection' -%}<li><span aria-current="page">{{ crumb_col.title }}</span></li>
+      {%- else -%}<li><a href="{{ crumb_col.url }}">{{ crumb_col.title }}</a></li>{%- endif -%}
+    {%- elsif request.page_type == 'collection' and crumb_parent == nil -%}
+      <li><span aria-current="page">{{ collection.title }}</span></li>
+    {%- endif -%}
+    {%- if request.page_type == 'product' -%}<li><span aria-current="page">{{ product.metafields.misofa.modele.value | default: product.title }}</span></li>{%- endif -%}
+  </ol>
+</nav>

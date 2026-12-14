@@ -1,0 +1,47 @@
+{%- comment -%}
+  Product card. Params: product, sizes, loading, index.
+  The whole card is a link to the product page: furniture needs its configuration chosen there (no quick add).
+{%- endcomment -%}
+{%- liquid
+  assign img = product.featured_media.preview_image | default: product.featured_image
+  assign img2 = nil
+  if settings.card_secondary_image and product.media.size > 1
+    assign img2 = product.media[1].preview_image
+  endif
+  assign model = product.metafields.misofa.modele.value | default: product.title
+  assign dims = product.metafields.misofa.dimensions.value
+  assign dim_option = nil
+  for option in product.options_with_values
+    if option.name == 'Dimensions'
+      assign dim_option = option
+    endif
+  endfor
+  assign sizes = sizes | default: '(min-width: 1400px) 22vw, (min-width: 1024px) 30vw, (min-width: 750px) 45vw, 92vw'
+-%}
+<article class="card{% if product.available == false %} card--soldout{% endif %}">
+  <a class="card__link" href="{{ product.url }}">
+    <div class="card__media media-canvas">
+      {%- if img -%}
+        {%- render 'media', image: img, sizes: sizes, class: 'card__img', loading: loading, alt: product.title -%}
+        {%- if img2 -%}{%- render 'media', image: img2, sizes: sizes, class: 'card__img card__img--alt', loading: 'lazy', alt: '' -%}{%- endif -%}
+      {%- else -%}
+        {{ 'product-1' | placeholder_svg_tag: 'placeholder' }}
+      {%- endif -%}
+      {%- if product.available == false -%}<span class="card__flag">{{ 'product.sold_out' | t }}</span>{%- endif -%}
+    </div>
+    <div class="card__body">
+      {%- if settings.card_show_type and product.type != blank -%}<p class="card__type">{{ product.type }}</p>{%- endif -%}
+      <h3 class="card__title">{{ model }}</h3>
+      {%- if settings.card_show_dimensions -%}
+        {%- if dim_option and dim_option.values.size > 1 -%}
+          <p class="card__meta">{{ 'product.dimension_options' | t: count: dim_option.values.size }}</p>
+        {%- elsif dim_option -%}
+          <p class="card__meta">{% render 'dims', value: dim_option.values.first %}</p>
+        {%- elsif dims != blank -%}
+          <p class="card__meta">{% render 'dims', value: dims %}</p>
+        {%- endif -%}
+      {%- endif -%}
+      {%- render 'price', product: product, class: 'card__price' -%}
+    </div>
+  </a>
+</article>

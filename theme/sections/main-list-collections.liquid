@@ -1,0 +1,25 @@
+{%- comment -%} All collections, grouped by universe following the main menu (never lists empty collections). {%- endcomment -%}
+{%- assign menu = linklists['main-menu'] -%}
+<div class="wrap list-cols">
+  <h1 class="display">{{ section.settings.heading }}</h1>
+  {%- for l in menu.links -%}
+    {%- if l.type == 'collection_link' and l.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+    <section class="list-cols__group" aria-labelledby="lc-{{ forloop.index }}">
+      <div class="section-head"><h2 class="h2" id="lc-{{ forloop.index }}">{{ l.title }}</h2><a class="link-arrow" href="{{ l.url }}">{{ 'general.view_all' | t }} {% render 'icon', icon: 'arrow' %}</a></div>
+      <ul class="grid grid--4" role="list">
+        {%- for c in l.links -%}
+          {%- if c.object == blank or c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+          <li>
+            <a class="tile__link" href="{{ c.url }}">
+              <span class="tile__media media-canvas">{%- render 'media', image: c.object.featured_image, sizes: '(min-width: 1024px) 23vw, 46vw', class: 'tile__img', alt: '' -%}</span>
+              <span class="tile__cap"><span class="tile__title">{{ c.title }}</span><span class="tile__count">{{ 'general.pieces' | t: count: c.object.all_products_count }}</span></span>
+            </a>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </section>
+  {%- endfor -%}
+</div>
+{% schema %}
+{ "name": "Liste des collections", "settings": [ { "type": "text", "id": "heading", "label": "Titre", "default": "Collections" } ] }
+{% endschema %}

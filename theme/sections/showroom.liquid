@@ -1,0 +1,57 @@
+{%- comment -%} Showroom and advice. Visiting, asking for advice and buying are kept as three distinct paths. Contact data: theme settings. {%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- capture wa_msg %}{{ settings.whatsapp_intro }} {{ s.whatsapp_topic }}{% endcapture -%}
+{%- capture wa %}{% render 'whatsapp-url', message: wa_msg %}{% endcapture -%}
+<section class="section showroom" aria-labelledby="show-{{ section.id }}">
+  <div class="wrap">
+    <div class="showroom__grid">
+      {%- if s.image != blank -%}
+        <figure class="showroom__figure media-canvas">{%- render 'media', image: s.image, sizes: '(min-width: 1024px) 46vw, 100vw', class: 'showroom__img', alt: s.image.alt -%}</figure>
+      {%- endif -%}
+      <div class="showroom__content">
+        {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+        <h2 class="h2" id="show-{{ section.id }}">{{ s.heading }}</h2>
+        {%- if s.text != blank -%}<div class="rte">{{ s.text }}</div>{%- endif -%}
+        <div class="paths">
+          <div class="paths__item">
+            <h3 class="paths__title">{{ 'showroom.visit' | t }}</h3>
+            {%- if settings.address != blank -%}<p>{{ settings.address | newline_to_br }}</p>{%- endif -%}
+            {%- if settings.hours != blank -%}<p class="muted">{{ settings.hours | newline_to_br }}</p>{%- endif -%}
+            {%- if settings.maps_url != blank -%}<a class="link-arrow" href="{{ settings.maps_url }}" target="_blank" rel="noopener">{{ 'general.itinerary' | t }} {% render 'icon', icon: 'arrow' %}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
+          </div>
+          <div class="paths__item">
+            <h3 class="paths__title">{{ 'showroom.advice' | t }}</h3>
+            {%- if s.advice_text != blank -%}<p>{{ s.advice_text }}</p>{%- endif -%}
+            <ul class="paths__links" role="list">
+              {%- if wa != blank -%}<li><a href="{{ wa | strip }}" target="_blank" rel="noopener">{% render 'icon', icon: 'whatsapp' %}{{ 'general.whatsapp' | t }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a></li>{%- endif -%}
+              {%- if settings.phone != blank -%}<li><a href="tel:{{ settings.phone | remove: ' ' }}">{% render 'icon', icon: 'phone' %}{{ settings.phone }}</a></li>{%- endif -%}
+              {%- if settings.email != blank -%}<li><a href="mailto:{{ settings.email }}">{% render 'icon', icon: 'mail' %}{{ settings.email }}</a></li>{%- endif -%}
+            </ul>
+          </div>
+          <div class="paths__item">
+            <h3 class="paths__title">{{ 'showroom.buy' | t }}</h3>
+            {%- if s.buy_text != blank -%}<p>{{ s.buy_text }}</p>{%- endif -%}
+            {%- if s.buy_link_label != blank -%}<a class="link-arrow" href="{{ s.buy_link | default: routes.all_products_collection_url }}">{{ s.buy_link_label }} {% render 'icon', icon: 'arrow' %}</a>{%- endif -%}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Showroom et conseil",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo du showroom", "info": "Utiliser une vraie photo du showroom MISOFA." },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Showroom" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Voir les pièces avant de choisir." },
+    { "type": "richtext", "id": "text", "label": "Texte" },
+    { "type": "text", "id": "advice_text", "label": "Texte « Demander conseil »", "default": "Une question sur une dimension, une finition ou une composition : écrivez-nous ou appelez le showroom." },
+    { "type": "text", "id": "whatsapp_topic", "label": "Objet du message WhatsApp", "default": "votre showroom et vos collections." },
+    { "type": "text", "id": "buy_text", "label": "Texte « Acheter »", "default": "Ajoutez vos pièces au panier et finalisez la commande en ligne." },
+    { "type": "text", "id": "buy_link_label", "label": "Lien « Acheter »", "default": "Voir toutes les pièces" },
+    { "type": "url", "id": "buy_link", "label": "Destination" }
+  ],
+  "presets": [ { "name": "Showroom et conseil" } ]
+}
+{% endschema %}

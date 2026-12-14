@@ -1,0 +1,56 @@
+{%- comment -%}
+  Signature section: an interior scene, a close detail and an index of the pieces shown, set on an asymmetric grid.
+  Only list pieces that are really visible in the photographs.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="section spot spot--{{ s.layout }}" aria-labelledby="spot-{{ section.id }}">
+  <div class="wrap spot__grid">
+    <figure class="spot__main media-canvas">
+      {%- render 'media', image: s.image_main, sizes: '(min-width: 1024px) 54vw, 100vw', class: 'spot__img', alt: s.image_main.alt -%}
+    </figure>
+    <div class="spot__side">
+      {%- if s.image_detail != blank -%}
+        <figure class="spot__detail media-canvas">
+          {%- render 'media', image: s.image_detail, sizes: '(min-width: 1024px) 22vw, 50vw', class: 'spot__img', alt: s.image_detail.alt -%}
+        </figure>
+      {%- endif -%}
+      <div class="spot__text">
+        {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+        <h2 class="h2" id="spot-{{ section.id }}">{{ s.heading }}</h2>
+        {%- if s.text != blank -%}<div class="rte">{{ s.text }}</div>{%- endif -%}
+      </div>
+      {%- if section.blocks.size > 0 -%}
+        <ol class="index" role="list">
+          {%- for block in section.blocks -%}
+            {%- assign p = block.settings.product -%}
+            {%- if p == blank -%}{%- continue -%}{%- endif -%}
+            <li class="index__row" {{ block.shopify_attributes }}>
+              <a href="{{ p.url }}">
+                <span class="index__n">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+                <span class="index__name"><span class="index__type">{{ p.type }}</span>{{ p.metafields.misofa.modele.value | default: p.title }}</span>
+                {%- render 'price', product: p, class: 'index__price' -%}
+                {% render 'icon', icon: 'arrow' %}
+              </a>
+            </li>
+          {%- endfor -%}
+        </ol>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Pièce en vue",
+  "settings": [
+    { "type": "image_picker", "id": "image_main", "label": "Photo d’intérieur" },
+    { "type": "image_picker", "id": "image_detail", "label": "Photo de détail" },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Pièce en vue" },
+    { "type": "text", "id": "heading", "label": "Titre" },
+    { "type": "richtext", "id": "text", "label": "Texte", "info": "Décrire ce que montre la photo. Pas de matière ni de promesse non confirmée." },
+    { "type": "select", "id": "layout", "label": "Disposition", "options": [ { "value": "image-left", "label": "Photo à gauche" }, { "value": "image-right", "label": "Photo à droite" } ], "default": "image-left" }
+  ],
+  "blocks": [ { "type": "product", "name": "Pièce visible", "settings": [ { "type": "product", "id": "product", "label": "Produit" } ] } ],
+  "max_blocks": 4,
+  "presets": [ { "name": "Pièce en vue" } ]
+}
+{% endschema %}

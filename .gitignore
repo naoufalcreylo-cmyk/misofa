@@ -1,0 +1,8 @@
+node_modules/
+# Raw client sources (Google Sheet export, site downloads): large and internal — rebuilt locally, see docs/02
+sources/
+# Third-party reference screenshots (competitors, Shopify demo themes): not ours to publish
+research/
+catalog/shopify-products.ready.csv
+catalog/snapshots/
+*.log
