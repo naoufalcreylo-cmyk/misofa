@@ -23,7 +23,15 @@
       assign crumb_parent = l
     endif
     for c in l.links
-      if c.url == target_url
+      # a level-2 item with links is a menu heading: its links are the collections
+      if c.links.size > 0
+        for g in c.links
+          if g.url == target_url
+            assign crumb_parent = l
+            assign crumb_col = g
+          endif
+        endfor
+      elsif c.url == target_url
         assign crumb_parent = l
         assign crumb_col = c
       endif

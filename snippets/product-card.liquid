@@ -1,5 +1,5 @@
 {%- comment -%}
-  Product card. Params: product, sizes, loading, index.
+  Product card. Params: product, sizes, loading, index, flag (short label over the image, e.g. « Sur la photo »).
   The whole card is a link to the product page: furniture needs its configuration chosen there (no quick add).
 {%- endcomment -%}
 {%- liquid
@@ -16,18 +16,24 @@
       assign dim_option = option
     endif
   endfor
+  # White product images are 4:3 (tools/make-white-images.js) and are shown whole. A square or portrait
+  # interior photo fills the frame instead of floating in it.
+  assign photo = false
+  if img and img.aspect_ratio < 1.3
+    assign photo = true
+  endif
   assign sizes = sizes | default: '(min-width: 1400px) 22vw, (min-width: 1024px) 30vw, (min-width: 750px) 45vw, 92vw'
 -%}
 <article class="card{% if product.available == false %} card--soldout{% endif %}">
   <a class="card__link" href="{{ product.url }}">
-    <div class="card__media media-canvas">
+    <div class="card__media media-canvas{% if photo %} card__media--photo{% endif %}">
       {%- if img -%}
         {%- render 'media', image: img, sizes: sizes, class: 'card__img', loading: loading, alt: product.title -%}
         {%- if img2 -%}{%- render 'media', image: img2, sizes: sizes, class: 'card__img card__img--alt', loading: 'lazy', alt: '' -%}{%- endif -%}
       {%- else -%}
         {{ 'product-1' | placeholder_svg_tag: 'placeholder' }}
       {%- endif -%}
-      {%- if product.available == false -%}<span class="card__flag">{{ 'product.sold_out' | t }}</span>{%- endif -%}
+      {%- if product.available == false -%}<span class="card__flag">{{ 'product.sold_out' | t }}</span>{%- elsif flag != blank -%}<span class="card__flag card__flag--soft">{{ flag }}</span>{%- endif -%}
     </div>
     <div class="card__body">
       {%- if settings.card_show_type and product.type != blank -%}<p class="card__type">{{ product.type }}</p>{%- endif -%}
