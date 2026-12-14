@@ -19,43 +19,6 @@
         "caption_link": "shopify://products/salon-arno"
       }
     },
-    "service": {
-      "type": "service-points",
-      "settings": {},
-      "blocks": {
-        "p1": {
-          "type": "point",
-          "settings": {
-            "icon": "pin",
-            "title": "Showroom à Casablanca",
-            "text": "Californie — les pièces sont à voir sur place",
-            "link": "shopify://pages/showroom"
-          }
-        },
-        "p2": {
-          "type": "point",
-          "settings": {
-            "icon": "whatsapp",
-            "title": "Conseil sur WhatsApp",
-            "text": "Dimensions, coloris, disponibilité : réponse d’un conseiller",
-            "link": "shopify://pages/contact"
-          }
-        },
-        "p3": {
-          "type": "point",
-          "settings": {
-            "icon": "check",
-            "title": "Prix affichés TTC",
-            "text": "Dimensions et prix communiqués pour chaque modèle"
-          }
-        }
-      },
-      "block_order": [
-        "p1",
-        "p2",
-        "p3"
-      ]
-    },
     "departments": {
       "type": "department-list",
       "settings": {
@@ -495,7 +458,6 @@
   },
   "order": [
     "hero",
-    "service",
     "departments",
     "selection",
     "promos",
