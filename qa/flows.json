@@ -1,6 +1,6 @@
 {
   "base": "http://localhost:4400",
-  "date": "2026-12-14T23:38:48.579Z",
+  "date": "2026-12-15T00:01:17.040Z",
   "passed": 95,
   "failed": 0,
   "results": [
@@ -127,7 +127,7 @@
     {
       "name": "home: every internal link returns 200",
       "pass": true,
-      "detail": "57 links"
+      "detail": "56 links"
     },
     {
       "name": "home: every department shortcut leads to products",

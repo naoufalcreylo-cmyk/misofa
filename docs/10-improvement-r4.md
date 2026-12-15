@@ -72,3 +72,17 @@ Before/after: `qa/r4/compare2/` (home 1440 / 768 / 390).
   visible e.g. on « table » search results for BOHÈME. Needs new photography, not code.
 - Checkout is not emulated locally; cart and drawer are emulated by the preview server.
 - The ranked search is a preview approximation of Shopify's storefront search.
+
+## 6. Round 4c — rich, separate L'univers MISOFA and Showroom pages
+
+- **L'univers MISOFA** (`/pages/l-univers-misofa`) : hero (salon en U + mur d'art), brand story,
+  « Cinq univers pour toute la maison » (tuiles blanches Salon / Salle à manger / Chambre / Rangements / Décoration),
+  collage « Trois pièces de la maison » (photos d'intérieur liées aux collections), bloc showroom en fin de page.
+- **Showroom** (`/pages/showroom`) : hero avec deux CTA (« Itinéraire » Google Maps, « Nous contacter »),
+  bloc adresse/horaires/contact, scène « Dans l'espace d'exposition » (canapé ÉLITE), galerie « L'espace en images »
+  (3 photos), « Les familles exposées ».
+- **Images uniques** : audit des 32 images éditoriales des templates — chaque photo n'apparaît que sur une seule
+  page (vérifié par script ; les vignettes produits des cartes restent naturellement partagées).
+- Les deux pages étaient déjà liées dans le menu (L'univers MISOFA, Showroom) — liens vérifiés.
+
+Checks : validate-theme 0/0, qa-flows 95/95. ZIP rebuilt. Shots: `qa/r4/after4/`.
