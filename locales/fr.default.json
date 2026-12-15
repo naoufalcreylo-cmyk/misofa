@@ -167,6 +167,8 @@
   "showroom": {
     "address": "Adresse",
     "hours": "Horaires",
+    "phone": "Téléphone",
+    "map_title": "Carte Google Maps du showroom MISOFA",
     "advice": "Demander conseil"
   },
   "newsletter": {
