@@ -86,3 +86,11 @@ Before/after: `qa/r4/compare2/` (home 1440 / 768 / 390).
 - Les deux pages étaient déjà liées dans le menu (L'univers MISOFA, Showroom) — liens vérifiés.
 
 Checks : validate-theme 0/0, qa-flows 95/95. ZIP rebuilt. Shots: `qa/r4/after4/`.
+
+## 7. Round 4d — store location section on the Showroom page
+
+- New `store-location` section (inspired by a competitor layout, redone in the MISOFA system):
+  address / hours / phone rows with icons, « Itinéraire » (real Google Maps listing) and WhatsApp
+  buttons, and an interactive keyless Google Maps embed centred on the showroom address.
+- It replaces the plain info columns on `/pages/showroom`; all texts are merchant-editable.
+- Checks: validate-theme 0/0, qa-flows 95/95. Shots: `qa/r4/after5/`.

@@ -15,24 +15,21 @@
         "cta2_link": "shopify://pages/contact"
       }
     },
-    "visit": {
-      "type": "showroom",
-      "settings": {
-        "image": "shopify://shop_images/site-15603_4.jpg",
-        "eyebrow": "Adresse et horaires",
-        "heading": "Le showroom de Californie, à Casablanca.",
-        "text": "<p>Salons, tables et rangements sont exposés sur place. Un conseiller répond à vos questions de dimensions, de coloris et de disponibilité.</p>"
-      }
-    },
     "room": {
       "type": "shop-the-room",
       "blocks": {
         "h1": {
           "type": "hotspot",
-          "settings": { "product": "canape-elite", "x": 30, "y": 62 }
+          "settings": {
+            "product": "canape-elite",
+            "x": 30,
+            "y": 62
+          }
         }
       },
-      "block_order": ["h1"],
+      "block_order": [
+        "h1"
+      ],
       "settings": {
         "eyebrow": "Au showroom",
         "heading": "Dans l’espace d’exposition",
@@ -42,24 +39,89 @@
     },
     "galerie": {
       "type": "editorial-collage",
-      "settings": { "heading": "L’espace en images", "layout": "right" },
-      "blocks": {
-        "g1": { "type": "item", "settings": { "image": "shopify://shop_images/site-16047_3.jpg", "heading": "Le coin salon", "collection": "salon" } },
-        "g2": { "type": "item", "settings": { "image": "shopify://shop_images/site-15517_1.jpg", "heading": "Les tables à manger", "collection": "salle-a-manger" } },
-        "g3": { "type": "item", "settings": { "image": "shopify://shop_images/site-15652_2.jpg", "heading": "Les canapés", "collection": "canapes" } }
+      "settings": {
+        "heading": "L’espace en images",
+        "layout": "right"
       },
-      "block_order": ["g1", "g2", "g3"]
+      "blocks": {
+        "g1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-16047_3.jpg",
+            "heading": "Le coin salon",
+            "collection": "salon"
+          }
+        },
+        "g2": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-15517_1.jpg",
+            "heading": "Les tables à manger",
+            "collection": "salle-a-manger"
+          }
+        },
+        "g3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/site-15652_2.jpg",
+            "heading": "Les canapés",
+            "collection": "canapes"
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3"
+      ]
     },
     "familles": {
       "type": "department-list",
-      "settings": { "heading": "Les familles exposées" },
-      "blocks": {
-        "f1": { "type": "collection", "settings": { "collection": "salon", "label": "Salon", "image": "shopify://shop_images/white-misofa-image8.jpg" } },
-        "f2": { "type": "collection", "settings": { "collection": "salle-a-manger", "label": "Salle à manger", "image": "shopify://shop_images/white-misofa-image82.jpg" } },
-        "f3": { "type": "collection", "settings": { "collection": "rangements", "label": "Rangements", "image": "shopify://shop_images/white-misofa-image120.jpg" } }
+      "settings": {
+        "heading": "Les familles exposées"
       },
-      "block_order": ["f1", "f2", "f3"]
+      "blocks": {
+        "f1": {
+          "type": "collection",
+          "settings": {
+            "collection": "salon",
+            "label": "Salon",
+            "image": "shopify://shop_images/white-misofa-image8.jpg"
+          }
+        },
+        "f2": {
+          "type": "collection",
+          "settings": {
+            "collection": "salle-a-manger",
+            "label": "Salle à manger",
+            "image": "shopify://shop_images/white-misofa-image82.jpg"
+          }
+        },
+        "f3": {
+          "type": "collection",
+          "settings": {
+            "collection": "rangements",
+            "label": "Rangements",
+            "image": "shopify://shop_images/white-misofa-image120.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3"
+      ]
+    },
+    "location": {
+      "type": "store-location",
+      "settings": {}
     }
   },
-  "order": ["hero", "visit", "room", "galerie", "familles"]
+  "order": [
+    "hero",
+    "location",
+    "room",
+    "galerie",
+    "familles"
+  ]
 }

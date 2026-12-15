@@ -1,6 +1,6 @@
 {
   "base": "http://localhost:4400",
-  "date": "2026-12-15T00:01:17.040Z",
+  "date": "2026-12-15T00:13:17.973Z",
   "passed": 95,
   "failed": 0,
   "results": [
@@ -252,7 +252,7 @@
     {
       "name": "variant: gallery shows variant image",
       "pass": true,
-      "detail": "thumb 6"
+      "detail": "thumb 5"
     },
     {
       "name": "zoom: opens dialog",
