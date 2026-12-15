@@ -119,9 +119,9 @@
   },
   "order": [
     "hero",
-    "location",
     "room",
     "galerie",
-    "familles"
+    "familles",
+    "location"
   ]
 }

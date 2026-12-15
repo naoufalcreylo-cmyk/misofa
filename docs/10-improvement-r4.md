@@ -92,5 +92,5 @@ Checks : validate-theme 0/0, qa-flows 95/95. ZIP rebuilt. Shots: `qa/r4/after4/`
 - New `store-location` section (inspired by a competitor layout, redone in the MISOFA system):
   address / hours / phone rows with icons, « Itinéraire » (real Google Maps listing) and WhatsApp
   buttons, and an interactive keyless Google Maps embed centred on the showroom address.
-- It replaces the plain info columns on `/pages/showroom`; all texts are merchant-editable.
+- It replaces the plain info columns on `/pages/showroom` and sits at the end of the page (hero → exposition → galerie → familles → localisation) ; all texts are merchant-editable.
 - Checks: validate-theme 0/0, qa-flows 95/95. Shots: `qa/r4/after5/`.
