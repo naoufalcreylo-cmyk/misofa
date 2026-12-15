@@ -1,51 +1,64 @@
 {
   "sections": {
+    "hero": {
+      "type": "hero-banner",
+      "settings": {
+        "image": "shopify://shop_images/site-17814_2.jpg",
+        "height": "medium",
+        "position": "bottom-left",
+        "overlay": 35,
+        "label": "L’univers MISOFA",
+        "heading": "Une maison de mobilier contemporain à Casablanca.",
+        "cta_label": "Explorer les collections",
+        "cta_link": "shopify://collections"
+      }
+    },
     "story": {
       "type": "brand-story",
       "blocks": {
-        "f1": {
-          "type": "fact",
-          "settings": {
-            "label": "Showroom",
-            "value": "Californie, Casablanca"
-          }
-        },
-        "f2": {
-          "type": "fact",
-          "settings": {
-            "label": "Univers",
-            "value": "Salon, salle à manger, chambre, rangements, décoration"
-          }
-        }
+        "f1": { "type": "fact", "settings": { "label": "Showroom", "value": "Californie, Casablanca" } },
+        "f2": { "type": "fact", "settings": { "label": "Univers", "value": "Salon, salle à manger, chambre, rangements, décoration" } }
       },
-      "block_order": [
-        "f1",
-        "f2"
-      ],
+      "block_order": ["f1", "f2"],
       "settings": {
         "eyebrow": "L’univers MISOFA",
-        "heading": "Une maison de mobilier contemporain à Casablanca.",
+        "heading": "Des pièces choisies pour composer une maison entière.",
         "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.",
         "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom.</p>",
         "image": "shopify://shop_images/site-15508_1.jpg"
       }
     },
-    "main": {
-      "type": "main-page",
-      "settings": {
-        "narrow": true
-      }
+    "univers": {
+      "type": "department-list",
+      "settings": { "heading": "Cinq univers pour toute la maison" },
+      "blocks": {
+        "u1": { "type": "collection", "settings": { "collection": "salon", "label": "Salon", "image": "shopify://shop_images/white-misofa-image33.jpg" } },
+        "u2": { "type": "collection", "settings": { "collection": "salle-a-manger", "label": "Salle à manger", "image": "shopify://shop_images/white-misofa-image104.jpg" } },
+        "u3": { "type": "collection", "settings": { "collection": "chambre", "label": "Chambre", "image": "shopify://shop_images/white-site-15994_0.jpg" } },
+        "u4": { "type": "collection", "settings": { "collection": "rangements", "label": "Rangements", "image": "shopify://shop_images/white-site-15972_0.jpg" } },
+        "u5": { "type": "collection", "settings": { "collection": "decoration", "label": "Décoration", "image": "shopify://shop_images/white-site-17009_0.jpg" } }
+      },
+      "block_order": ["u1", "u2", "u3", "u4", "u5"]
+    },
+    "collage": {
+      "type": "editorial-collage",
+      "settings": { "heading": "Trois pièces de la maison", "layout": "left" },
+      "blocks": {
+        "c1": { "type": "item", "settings": { "image": "shopify://shop_images/site-15652_1.jpg", "collection": "salon", "heading": "Le salon" } },
+        "c2": { "type": "item", "settings": { "image": "shopify://shop_images/site-15603_1.jpg", "collection": "salle-a-manger", "heading": "La salle à manger" } },
+        "c3": { "type": "item", "settings": { "image": "shopify://shop_images/site-16195_2.jpg", "collection": "chambre", "heading": "La chambre" } }
+      },
+      "block_order": ["c1", "c2", "c3"]
     },
     "showroom": {
       "type": "showroom",
       "settings": {
-        "image": "shopify://shop_images/site-16047_2.jpg"
+        "image": "shopify://shop_images/site-15686_1.jpg",
+        "eyebrow": "Showroom MISOFA",
+        "heading": "Voir les pièces avant de choisir.",
+        "text": "<p>Salons, tables et rangements sont exposés au showroom de Californie, à Casablanca.</p>"
       }
     }
   },
-  "order": [
-    "main",
-    "story",
-    "showroom"
-  ]
+  "order": ["hero", "story", "univers", "collage", "showroom"]
 }
