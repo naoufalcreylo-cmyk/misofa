@@ -4,7 +4,7 @@
       "type": "main-collection",
       "settings": {
         "per_page": 24,
-        "columns": "4",
+        "columns": "3",
         "show_description": true,
         "show_image": true,
         "show_chips": true,
@@ -15,9 +15,13 @@
           "type": "visual",
           "settings": {
             "collection": "salon",
-            "image": "shopify://shop_images/site-15677_1.jpg",
-            "caption": "salon BETTY",
-            "text": "<p>Salons d’angle, en U, canapés et fauteuils, avec les tables basses et meubles TV qui les accompagnent.</p>"
+            "image": "shopify://shop_images/site-16595_1.jpg",
+            "caption": "table basse FYONA",
+            "text": "<p>Salons d’angle, en U, canapés et fauteuils, avec les tables basses et meubles TV qui les accompagnent.</p>",
+            "tile_image": "shopify://shop_images/site-15652_2.jpg",
+            "tile_title": "Vu au showroom",
+            "tile_caption": "salon VIERA",
+            "tile_link": "shopify://products/salon-viera"
           }
         },
         "v2": {
@@ -26,7 +30,11 @@
             "collection": "salons-d-angle",
             "image": "shopify://shop_images/site-15701_1.jpg",
             "caption": "salon ME TIME",
-            "text": "<p>Des salons en L, à placer contre deux murs ou à poser au milieu de la pièce.</p>"
+            "text": "<p>Des salons en L, à placer contre deux murs ou à poser au milieu de la pièce.</p>",
+            "tile_image": "shopify://shop_images/site-15686_1.jpg",
+            "tile_title": "Vu au showroom",
+            "tile_caption": "salon ORLANDO",
+            "tile_link": "shopify://products/salon-orlando"
           }
         },
         "v3": {
@@ -35,7 +43,10 @@
             "collection": "salle-a-manger",
             "image": "shopify://shop_images/site-15591_3.jpg",
             "caption": "table ZENITH et chaises CLARA",
-            "text": "<p>Tables à manger, chaises et buffets.</p>"
+            "text": "<p>Tables à manger, chaises et buffets.</p>",
+            "tile_image": "shopify://shop_images/site-15603_2.jpg",
+            "tile_title": "Vu au showroom",
+            "tile_caption": "table ZENITH"
           }
         },
         "v4": {
@@ -51,9 +62,13 @@
           "type": "visual",
           "settings": {
             "collection": "chambre",
-            "image": "shopify://shop_images/site-16195_4.jpg",
-            "caption": "lit CLOUD",
-            "text": "<p>Lits en plusieurs largeurs et tables de chevet.</p>"
+            "image": "shopify://shop_images/site-16395_1.jpg",
+            "caption": "chevet LUXIO",
+            "text": "<p>Lits en plusieurs largeurs et tables de chevet.</p>",
+            "tile_image": "shopify://shop_images/site-16195_4.jpg",
+            "tile_title": "Vu au showroom",
+            "tile_caption": "lit CLOUD",
+            "tile_link": "shopify://products/lit-cloud-160x200"
           }
         },
         "v6": {
@@ -69,8 +84,8 @@
           "type": "visual",
           "settings": {
             "collection": "rangements",
-            "image": "shopify://shop_images/site-15994_1.jpg",
-            "caption": "armoire ABELIA",
+            "image": "shopify://shop_images/site-15904_2.jpg",
+            "caption": "bibliothèque BO-DAD",
             "text": "<p>Armoires, bibliothèques et consoles.</p>"
           }
         },
@@ -87,9 +102,53 @@
           "type": "visual",
           "settings": {
             "collection": "tables-basses",
-            "image": "shopify://shop_images/site-15660_2.jpg",
-            "caption": "salon DIVANO L",
-            "text": ""
+            "image": "shopify://shop_images/site-16422_2.jpg",
+            "caption": "table basse ENZO",
+            "text": "",
+            "tile_image": "shopify://shop_images/site-16414_3.jpg",
+            "tile_title": "Bois et marbre",
+            "tile_caption": "table basse OPALE",
+            "tile_link": "shopify://products/table-basse-opale-85cm"
+          }
+        },
+        "v10": {
+          "type": "visual",
+          "settings": {
+            "collection": "tables-a-manger",
+            "image": "shopify://shop_images/site-15603_2.jpg",
+            "caption": "table ZENITH"
+          }
+        },
+        "v11": {
+          "type": "visual",
+          "settings": {
+            "collection": "tables-de-chevet",
+            "image": "shopify://shop_images/site-16371_1.jpg",
+            "caption": "chevet OSCAR hêtre"
+          }
+        },
+        "v12": {
+          "type": "visual",
+          "settings": {
+            "collection": "bibliotheques",
+            "image": "shopify://shop_images/site-15904_2.jpg",
+            "caption": "bibliothèque BO-DAD"
+          }
+        },
+        "v13": {
+          "type": "visual",
+          "settings": {
+            "collection": "meubles-tv",
+            "image": "shopify://shop_images/site-15922_2.jpg",
+            "caption": "meuble TV ABELIA"
+          }
+        },
+        "v14": {
+          "type": "visual",
+          "settings": {
+            "collection": "tables-d-appoint",
+            "image": "shopify://shop_images/site-16463_1.jpg",
+            "caption": "table d’appoint MOON"
           }
         }
       },
@@ -102,7 +161,12 @@
         "v6",
         "v7",
         "v8",
-        "v9"
+        "v9",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14"
       ]
     }
   },

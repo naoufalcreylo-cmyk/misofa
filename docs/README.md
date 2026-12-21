@@ -46,3 +46,4 @@ The domain and the current misofa.ma site have not been touched.
 - Answer the open catalogue decisions.
 
 | [10-refonte-360.md](10-refonte-360.md) | Refonte « Cadre » : direction, constats, changements, images, tests, publication |
+| [11-refonte-arcade.md](11-refonte-arcade.md) | Deuxième refonte « Arcade » : diagnostic, direction, pages, images et fidélité, tests, publication |

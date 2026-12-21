@@ -7,6 +7,16 @@
   assign model = product.metafields.misofa.modele.value | default: product.title
   assign mf = product.metafields.misofa
   assign media_count = product.media.size
+  assign mosaic = false
+  if section.settings.gallery_layout == 'mosaic' and media_count > 1
+    assign mosaic = true
+  endif
+  assign type_coll = nil
+  for c in product.collections
+    if c.title == product.type
+      assign type_coll = c
+    endif
+  endfor
   assign featured = current.featured_media | default: product.featured_media
   assign gal_ratio = product.featured_media.preview_image.aspect_ratio | default: 1.333
   if gal_ratio < 1
@@ -38,11 +48,11 @@
   </div>
   <div class="wrap pdp__grid">
     {%- comment -%} Gallery {%- endcomment -%}
-    <section class="gallery" aria-label="{{ 'product.gallery' | t }}" data-gallery style="--gal-ratio: {{ gal_ratio }}">
+    <section class="gallery{% if mosaic %} gallery--mosaic{% endif %}" aria-label="{{ 'product.gallery' | t }}" data-gallery style="--gal-ratio: {{ gal_ratio }}">
       <div class="gallery__viewport">
         <ul class="gallery__track" role="list" data-gallery-track>
           {%- for m in product.media -%}
-            <li class="gallery__slide media-canvas" data-media-id="{{ m.id }}" id="media-{{ section.id }}-{{ m.id }}"{% if m.id == featured.id %} data-current{% endif %}>
+            <li class="gallery__slide media-canvas{% if forloop.first %} is-wide{% endif %}" data-media-id="{{ m.id }}" id="media-{{ section.id }}-{{ m.id }}"{% if m.id == featured.id %} data-current{% endif %}>
               {%- if forloop.first -%}
                 {%- render 'media', image: m.preview_image, sizes: '(min-width: 1024px) 58vw, 100vw', class: 'gallery__img', priority: true, alt: m.alt -%}
               {%- else -%}
@@ -78,7 +88,7 @@
         {%- case block.type -%}
           {%- when 'header' -%}
             <div class="buy__header" {{ block.shopify_attributes }}>
-              {%- if product.type != blank -%}<p class="eyebrow">{{ product.type }}</p>{%- endif -%}
+              {%- if product.type != blank -%}<p class="eyebrow buy__family">{% if type_coll %}<a href="{{ type_coll.url }}">{{ product.type }}</a>{% else %}{{ product.type }}{% endif %}</p>{%- endif -%}
               <h1 class="buy__title">{{ model }}</h1>
               {%- if dims_now != blank -%}
                 {%- assign dim_groups_now = dims_now | split: ' cm ' -%}
@@ -281,6 +291,12 @@
 {
   "name": "Fiche produit",
   "class": "section-product",
+  "settings": [
+    { "type": "select", "id": "gallery_layout", "label": "Galerie sur ordinateur", "default": "mosaic", "options": [
+      { "value": "mosaic", "label": "Mosaïque (toutes les vues, panneau d’achat fixe)" },
+      { "value": "carousel", "label": "Carrousel avec vignettes" }
+    ], "info": "Sur téléphone, la galerie défile toujours horizontalement." }
+  ],
   "blocks": [
     { "type": "header", "name": "Famille et nom", "limit": 1 },
     { "type": "price", "name": "Prix", "limit": 1 },

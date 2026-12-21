@@ -1,448 +1,41 @@
 {
   "sections": {
-    "selection": {
-      "type": "featured-products",
-      "blocks": {},
-      "block_order": [],
-      "settings": {
-        "show_from_price": true,
-        "layout": "grid",
-        "heading": "La sélection MISOFA",
-        "text": "Du salon à la chambre, huit pièces de la collection actuelle.",
-        "limit": 8,
-        "link_label": "Toutes les collections",
-        "link_url": "/collections",
-        "products": [
-          "salon-karen",
-          "canape-moon",
-          "fauteuil-serenity",
-          "table-basse-lunela",
-          "table-a-manger-syra",
-          "chaise-cady",
-          "lit-alba",
-          "buffet-orga"
-        ]
-      }
-    },
-    "promos": {
-      "type": "featured-products",
-      "blocks": {},
-      "block_order": [],
-      "settings": {
-        "show_from_price": true,
-        "layout": "grid",
-        "eyebrow": "Prix en baisse",
-        "heading": "Les bonnes affaires",
-        "text": "Parmi les plus fortes remises en cours, quatre pièces de quatre familles.",
-        "limit": 4,
-        "show_savings": true,
-        "products": [
-          "fauteuil-berkeley",
-          "canape-wave",
-          "table-a-manger-area",
-          "chaise-roma"
-        ]
-      }
-    },
-    "room": {
-      "type": "shop-the-room",
-      "blocks": {
-        "h1": {
-          "type": "hotspot",
-          "settings": {
-            "product": "table-a-manger-zenith",
-            "x": 52,
-            "y": 64
-          }
-        },
-        "h2": {
-          "type": "hotspot",
-          "settings": {
-            "product": "chaise-clara",
-            "x": 22,
-            "y": 74
-          }
-        },
-        "c1": {
-          "type": "complement",
-          "settings": {
-            "product": "table-a-manger-echec"
-          }
-        },
-        "c2": {
-          "type": "complement",
-          "settings": {
-            "product": "chaise-origa"
-          }
-        },
-        "l1": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-a-manger",
-            "label": "Tables à manger"
-          }
-        },
-        "l2": {
-          "type": "collection",
-          "settings": {
-            "collection": "chaises",
-            "label": "Chaises"
-          }
-        },
-        "l3": {
-          "type": "collection",
-          "settings": {
-            "collection": "buffets",
-            "label": "Buffets"
-          }
-        }
-      },
-      "block_order": [
-        "h1",
-        "h2",
-        "c1",
-        "c2",
-        "l1",
-        "l2",
-        "l3"
-      ],
-      "settings": {
-        "eyebrow": "Salle à manger",
-        "heading": "Autour de la table",
-        "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom.</p>",
-        "image": "shopify://shop_images/site-15591_3.jpg",
-        "label_scene": "Sur la photo",
-        "show_note": true
-      }
-    },
-    "guide": {
-      "type": "buying-guide",
-      "settings": {
-        "eyebrow": "Bien choisir",
-        "heading": "Avant de commander",
-        "text": "<p>Cinq vérifications avant de choisir une pièce.</p>",
-        "help_title": "Avec MISOFA",
-        "help_text": "Une mesure à confirmer, une question sur un modèle : écrivez-nous ou appelez le showroom.",
-        "whatsapp_topic": "une question avant de commander."
-      },
-      "blocks": {
-        "q1": {
-          "type": "question",
-          "settings": {
-            "question": "Le meuble tient-il dans la pièce ?",
-            "answer": "<p>Mesurez la longueur et la profondeur disponibles, puis comparez-les aux dimensions indiquées sur la fiche (en centimètres). Marquez l’emprise au sol avec du ruban adhésif pour juger du volume et des passages autour.</p>"
-          }
-        },
-        "q2": {
-          "type": "question",
-          "settings": {
-            "question": "Angle à gauche ou à droite : comment le lire ?",
-            "answer": "<p>Placez-vous face au salon, comme pour vous y asseoir : le côté du retour indique l’orientation. Tenez compte des fenêtres, des portes et de la télévision, puis vérifiez avec nous l’orientation disponible pour le modèle choisi.</p>"
-          }
-        },
-        "q3": {
-          "type": "question",
-          "settings": {
-            "question": "L’accès jusqu’à la pièce est-il suffisant ?",
-            "answer": "<p>Mesurez la largeur et la hauteur des portes, des couloirs, de l’escalier et de l’ascenseur. Pour une grande pièce (salon d’angle, salon en U, buffet), comparez ces mesures à la plus petite dimension du meuble et signalez tout passage étroit avant de commander.</p>"
-          }
-        },
-        "q4": {
-          "type": "question",
-          "settings": {
-            "question": "Salon d’angle, en U ou canapé ?",
-            "answer": "<p>Le canapé droit convient aux pièces étroites ou ouvertes ; le salon d’angle occupe un coin et offre plus de places ; le salon en U entoure une table basse et demande une grande pièce. Comparez la longueur de chaque côté à celle de vos murs.</p>"
-          }
-        },
-        "q5": {
-          "type": "question",
-          "settings": {
-            "question": "Quelle taille de table à manger choisir ?",
-            "answer": "<p>Repère courant : environ 60 cm de largeur par convive, et un passage d’environ 80 cm autour de la table pour reculer les chaises. Les dimensions de chaque table figurent sur sa fiche.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4",
-        "q5"
-      ]
-    },
-    "showroom": {
-      "type": "showroom",
-      "settings": {
-        "image": "shopify://shop_images/site-16047_4.jpg",
-        "eyebrow": "Showroom",
-        "heading": "Voir les pièces avant de choisir.",
-        "text": "<p>Salons, tables et rangements sont exposés au showroom MISOFA de Californie, à Casablanca.</p>"
-      }
-    },
-    "salon": {
-      "type": "featured-products",
-      "blocks": {
-        "l1": {
-          "type": "collection",
-          "settings": {
-            "collection": "salons-d-angle",
-            "label": "Salons d’angle",
-            "text": "En L, pour s’adosser à deux murs ou délimiter le coin salon."
-          }
-        },
-        "l2": {
-          "type": "collection",
-          "settings": {
-            "collection": "salons-en-u",
-            "label": "Salons en U",
-            "text": "Trois côtés autour de la table basse, pour recevoir nombreux."
-          }
-        },
-        "l3": {
-          "type": "collection",
-          "settings": {
-            "collection": "canapes",
-            "label": "Canapés",
-            "text": "Une assise droite, face à la télévision ou dos à un espace ouvert."
-          }
-        },
-        "l4": {
-          "type": "collection",
-          "settings": {
-            "collection": "fauteuils",
-            "label": "Fauteuils & poufs",
-            "text": "Une place de plus autour du canapé."
-          }
-        }
-      },
-      "block_order": [
-        "l1",
-        "l2",
-        "l3",
-        "l4"
-      ],
-      "settings": {
-        "show_from_price": true,
-        "layout": "top",
-        "eyebrow": "Salon",
-        "heading": "Le salon, selon vos envies",
-        "text": "Choisissez d’abord la forme, puis le modèle.",
-        "limit": 4,
-        "products": [
-          "salon-bentley",
-          "salon-balero-u",
-          "canape-berkeley",
-          "fauteuil-moon"
-        ]
-      }
-    },
-    "chambre": {
-      "type": "featured-products",
-      "blocks": {
-        "l1": {
-          "type": "collection",
-          "settings": {
-            "collection": "lits",
-            "label": "Lits"
-          }
-        },
-        "l2": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-de-chevet",
-            "label": "Tables de chevet"
-          }
-        },
-        "l3": {
-          "type": "collection",
-          "settings": {
-            "collection": "armoires",
-            "label": "Armoires"
-          }
-        }
-      },
-      "block_order": [
-        "l1",
-        "l2",
-        "l3"
-      ],
-      "settings": {
-        "show_from_price": true,
-        "layout": "feature",
-        "eyebrow": "Chambre",
-        "heading": "Pour la chambre",
-        "text": "Des lits en plusieurs largeurs, et les chevets qui les accompagnent.",
-        "limit": 4,
-        "image": "shopify://shop_images/site-16195_4.jpg",
-        "caption_product": "lit-cloud",
-        "image_right": true,
-        "products": [
-          "lit-cloud",
-          "lit-butterfly",
-          "table-de-chevet-nico",
-          "table-de-chevet-oscar"
-        ]
-      }
-    },
-    "complements": {
-      "type": "featured-products",
-      "blocks": {
-        "l1": {
-          "type": "collection",
-          "settings": {
-            "collection": "buffets",
-            "label": "Buffets"
-          }
-        },
-        "l2": {
-          "type": "collection",
-          "settings": {
-            "collection": "consoles",
-            "label": "Consoles"
-          }
-        },
-        "l3": {
-          "type": "collection",
-          "settings": {
-            "collection": "bibliotheques",
-            "label": "Bibliothèques"
-          }
-        },
-        "l4": {
-          "type": "collection",
-          "settings": {
-            "collection": "meubles-tv",
-            "label": "Meubles TV"
-          }
-        },
-        "l5": {
-          "type": "collection",
-          "settings": {
-            "collection": "miroirs",
-            "label": "Miroirs"
-          }
-        },
-        "l6": {
-          "type": "collection",
-          "settings": {
-            "collection": "luminaires",
-            "label": "Luminaires"
-          }
-        }
-      },
-      "block_order": [
-        "l1",
-        "l2",
-        "l3",
-        "l4",
-        "l5",
-        "l6"
-      ],
-      "settings": {
-        "show_from_price": true,
-        "layout": "aside",
-        "eyebrow": "Rangements et décoration",
-        "heading": "Les pièces qui complètent l’intérieur",
-        "limit": 6,
-        "products": [
-          "buffet-calyra",
-          "console-elara",
-          "meuble-tv-abelia",
-          "buffet-lunara",
-          "console-maria",
-          "miroir-wavy"
-        ]
-      }
-    },
-    "hero_cadre": {
-      "type": "hero-cadre",
-      "blocks": {
-        "f1": {
-          "type": "fact",
-          "settings": {
-            "title": "Showroom",
-            "text": "181 bd El Hachemi El Filali, Californie",
-            "link": "/pages/showroom"
-          }
-        },
-        "f2": {
-          "type": "fact",
-          "settings": {
-            "title": "Horaires",
-            "text": "Lun.–sam. 9 h 30 – 20 h 30 · dim. 10 h – 19 h 30",
-            "link": ""
-          }
-        },
-        "f3": {
-          "type": "fact",
-          "settings": {
-            "title": "Conseil",
-            "text": "WhatsApp +212 622 022 320",
-            "link": "https://wa.me/212622022320"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f2",
-        "f3"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/site-15686_1.jpg",
-        "image_inset": "shopify://shop_images/site-15652_1.jpg",
-        "label": "MISOFA, Casablanca",
-        "heading": "L’intérieur, à la juste mesure.",
-        "text": "<p>Salons, tables, lits et rangements, à découvrir en ligne et au showroom de Californie, à Casablanca.</p>",
-        "cta_label": "Explorer le salon",
-        "cta_link": "shopify://collections/salon",
-        "cta2_label": "Visiter le showroom",
-        "cta2_link": "shopify://pages/showroom",
-        "caption": "salon ORLANDO",
-        "caption_link": "/products/salon-orlando",
-        "caption_inset": "salon VIERA",
-        "caption_inset_link": "/products/salon-viera"
-      }
-    },
-    "rooms": {
-      "type": "room-index",
+    "hero": {
+      "type": "hero-arcade",
       "blocks": {
         "r1": {
           "type": "room",
           "settings": {
             "collection": "salon",
-            "text": "Salons d’angle, en U, canapés, fauteuils et tables basses.",
-            "image": "shopify://shop_images/site-15652_2.jpg"
+            "label": "Salon"
           }
         },
         "r2": {
           "type": "room",
           "settings": {
             "collection": "salle-a-manger",
-            "text": "Tables à manger, chaises et buffets.",
-            "image": "shopify://shop_images/site-15591_3.jpg"
+            "label": "Salle à manger"
           }
         },
         "r3": {
           "type": "room",
           "settings": {
             "collection": "chambre",
-            "text": "Lits et tables de chevet.",
-            "image": "shopify://shop_images/site-16195_4.jpg"
+            "label": "Chambre"
           }
         },
         "r4": {
           "type": "room",
           "settings": {
             "collection": "rangements",
-            "text": "Armoires, bibliothèques et consoles.",
-            "image": "shopify://shop_images/site-15785_1.jpg"
+            "label": "Rangements"
           }
         },
         "r5": {
           "type": "room",
           "settings": {
             "collection": "decoration",
-            "text": "Coussins et pièces de décoration."
+            "label": "Décoration"
           }
         }
       },
@@ -454,36 +47,119 @@
         "r5"
       ],
       "settings": {
-        "eyebrow": "Par pièce",
-        "heading": "Choisir par pièce"
+        "image": "shopify://shop_images/site-16414_3.jpg",
+        "overlay": 40,
+        "eyebrow": "MISOFA · Casablanca",
+        "heading": "Habiter",
+        "heading_em": "avec caractère.",
+        "text": "Salons, tables, lits et rangements, à découvrir en ligne et au showroom de Californie.",
+        "cta_label": "Découvrir le salon",
+        "cta_link": "shopify://collections/salon",
+        "cta2_label": "Venir au showroom",
+        "cta2_link": "shopify://pages/showroom",
+        "caption_prefix": "Sur l’image :",
+        "caption": "table basse OPALE",
+        "caption_link": "shopify://products/table-basse-opale-85cm",
+        "index_label": "Par pièce"
       }
     },
-    "principles": {
-      "type": "principles",
+    "spaces": {
+      "type": "arches",
+      "blocks": {
+        "a1": {
+          "type": "space",
+          "settings": {
+            "collection": "salon",
+            "label": "Salon",
+            "image": "shopify://shop_images/site-16595_1.jpg",
+            "caption": "table basse FYONA"
+          }
+        },
+        "a2": {
+          "type": "space",
+          "settings": {
+            "collection": "salle-a-manger",
+            "label": "Salle à manger",
+            "image": "shopify://shop_images/site-15591_3.jpg",
+            "caption": "table ZENITH, chaises CLARA"
+          }
+        },
+        "a3": {
+          "type": "space",
+          "settings": {
+            "collection": "chambre",
+            "label": "Chambre",
+            "image": "shopify://shop_images/site-16395_1.jpg",
+            "caption": "chevet LUXIO"
+          }
+        },
+        "a4": {
+          "type": "space",
+          "settings": {
+            "collection": "rangements",
+            "label": "Rangements",
+            "image": "shopify://shop_images/site-15904_2.jpg",
+            "caption": "bibliothèque BO-DAD"
+          }
+        }
+      },
+      "block_order": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      "settings": {
+        "eyebrow": "Les espaces",
+        "heading": "Entrer",
+        "heading_em": "par la pièce.",
+        "text": "Quatre espaces, et le nombre de pièces disponibles dans chacun, mis à jour avec le catalogue."
+      }
+    },
+    "selection": {
+      "type": "curated",
+      "settings": {
+        "eyebrow": "La sélection",
+        "heading": "Cinq pièces,",
+        "heading_em": "pour commencer.",
+        "text": "Un salon d’angle, un canapé, un fauteuil, une table basse et un lit : chacun vendu séparément, à son propre prix.",
+        "products": [
+          "salon-karen",
+          "canape-moon-4-places",
+          "fauteuil-serenity",
+          "table-basse-lunela-130x90cm",
+          "lit-cloud-160x200"
+        ],
+        "link_label": "Toutes les collections",
+        "link_url": "shopify://collections/all"
+      }
+    },
+    "scene": {
+      "type": "scene-band",
       "blocks": {
         "p1": {
           "type": "point",
           "settings": {
-            "title": "Les cotes sur la fiche",
-            "text": "Dimensions en centimètres et, quand il existe, le plan coté du modèle.",
-            "link_label": "Voir un exemple",
-            "link": "/products/salon-karen"
+            "title": "Les cotes, sur chaque fiche",
+            "text": "Largeur, profondeur ou diamètre, communiqués par MISOFA ; souvent avec le plan coté.",
+            "link_label": "Exemple : salon KAREN",
+            "link": "shopify://products/salon-karen"
           }
         },
         "p2": {
           "type": "point",
           "settings": {
-            "title": "Voir avant de choisir",
-            "text": "Salons, tables et rangements sont exposés au showroom de Californie, à Casablanca.",
-            "link_label": "Le showroom",
+            "title": "Voir la pièce avant de choisir",
+            "text": "Salons, tables et rangements sont exposés au showroom de Californie.",
+            "link_label": "Adresse et horaires",
             "link": "shopify://pages/showroom"
           }
         },
         "p3": {
           "type": "point",
           "settings": {
-            "title": "Une mesure à confirmer",
-            "text": "Une question sur une dimension ou un modèle : écrivez-nous sur WhatsApp ou appelez le showroom.",
+            "title": "Une question, une réponse",
+            "text": "Une matière, une couleur ou un délai à préciser : écrivez sur WhatsApp.",
             "link_label": "Écrire sur WhatsApp",
             "link": "https://wa.me/212622022320"
           }
@@ -495,27 +171,82 @@
         "p3"
       ],
       "settings": {
-        "tone": "deep",
+        "tone": "terracotta",
+        "image_left": false,
         "eyebrow": "La juste mesure",
-        "heading": "Choisir une pièce, c’est d’abord la mesurer.",
+        "heading": "Choisir une pièce,",
+        "heading_em": "c’est d’abord la mesurer.",
         "text": "",
-        "image": "shopify://shop_images/site-15660_1.jpg",
-        "caption": "salon DIVANO L",
-        "caption_link": "/products/salon-divano-l"
+        "image": "shopify://shop_images/site-16463_1.jpg",
+        "caption": "table d’appoint MOON",
+        "caption_link": "shopify://products/table-appoint-moon"
+      }
+    },
+    "spotlight": {
+      "type": "spotlight",
+      "settings": {
+        "product": "table-basse-enzo-100cm",
+        "image": "shopify://shop_images/site-16422_2.jpg",
+        "eyebrow": "Pièce à la une",
+        "text": "",
+        "cta_label": "Voir la pièce",
+        "plate_caption": "La pièce, sur fond blanc"
+      }
+    },
+    "promos": {
+      "type": "product-selection",
+      "blocks": {
+        "t1": {
+          "type": "tab",
+          "settings": {
+            "label": "Prix en cours",
+            "products": [
+              "salon-orlando",
+              "evora-3-places",
+              "fauteuil-lyna-1-place",
+              "table-basse-harmony-ronde-1-120cm",
+              "table-appoint-elly",
+              "table-a-manger-zenith-110",
+              "mila-tabouret",
+              "buffet-scalene",
+              "chevet-oscar-noyer",
+              "bibliotheque-bo-dad"
+            ]
+          }
+        }
+      },
+      "block_order": [
+        "t1"
+      ],
+      "settings": {
+        "eyebrow": "Prix en cours",
+        "heading": "Les remises du moment",
+        "limit": 10
+      }
+    },
+    "showroom": {
+      "type": "showroom-band",
+      "settings": {
+        "image": "shopify://shop_images/site-16047_4.jpg",
+        "caption": "Le showroom MISOFA, Californie",
+        "eyebrow": "Showroom · Casablanca",
+        "heading": "Voir, toucher,",
+        "heading_em": "puis choisir.",
+        "text": "<p>Les pièces exposées au showroom de Californie se découvrent sur place, avec l’équipe MISOFA.</p>",
+        "cta_label": "Préparer la visite",
+        "cta_link": "shopify://pages/showroom",
+        "wa_label": "Écrire sur WhatsApp",
+        "whatsapp_topic": "votre showroom et vos collections."
       }
     }
   },
   "order": [
-    "hero_cadre",
-    "rooms",
+    "hero",
+    "spaces",
     "selection",
-    "principles",
-    "salon",
-    "room",
-    "chambre",
+    "scene",
+    "spotlight",
     "promos",
-    "complements",
-    "showroom",
-    "guide"
+    "showroom"
   ]
 }

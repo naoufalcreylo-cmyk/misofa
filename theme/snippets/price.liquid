@@ -2,7 +2,6 @@
   Params: product (or variant via `target`), class. Shows compare-at only when it is higher than the price (no invented discount).
 {%- endcomment -%}
 {%- liquid
-  assign target = variant | default: product.selected_or_first_available_variant
   if variant
     assign p = variant.price
     assign c = variant.compare_at_price

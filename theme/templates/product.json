@@ -59,7 +59,10 @@
         "description",
         "care",
         "delivery"
-      ]
+      ],
+      "settings": {
+        "gallery_layout": "mosaic"
+      }
     },
     "complements": {
       "type": "product-complements",
@@ -79,10 +82,100 @@
         "heading_related": "Dans la même famille",
         "limit": 8
       }
+    },
+    "scene": {
+      "type": "product-scene",
+      "settings": {
+        "eyebrow": "Dans un intérieur",
+        "heading": "Imaginer",
+        "heading_em": "la pièce.",
+        "family_label": "Voir la collection"
+      },
+      "blocks": {
+        "s1": {
+          "type": "scene",
+          "settings": {
+            "types": "Salons d’angle\nSalons en U\nCanapés\nFauteuils & poufs",
+            "image": "shopify://shop_images/site-16595_1.jpg",
+            "text": "Un salon se compose avec ce qui l’entoure : table basse, tapis, lumière.",
+            "caption": "table basse FYONA",
+            "link": "shopify://products/table-basse-fyona-155x100cm"
+          }
+        },
+        "s2": {
+          "type": "scene",
+          "settings": {
+            "types": "Tables basses",
+            "image": "shopify://shop_images/site-16422_2.jpg",
+            "text": "Une table basse se choisit à la hauteur de l’assise et à la place laissée autour.",
+            "caption": "table basse ENZO",
+            "link": "shopify://products/table-basse-enzo-100cm"
+          }
+        },
+        "s3": {
+          "type": "scene",
+          "settings": {
+            "types": "Tables d’appoint",
+            "image": "shopify://shop_images/site-16463_1.jpg",
+            "text": "À côté d’un fauteuil ou au bout d’un canapé.",
+            "caption": "table d’appoint MOON",
+            "link": "shopify://products/table-appoint-moon"
+          }
+        },
+        "s4": {
+          "type": "scene",
+          "settings": {
+            "types": "Tables à manger\nChaises\nBuffets",
+            "image": "shopify://shop_images/site-15591_3.jpg",
+            "text": "Une table, ses chaises et l’espace pour circuler autour.",
+            "caption": "table ZENITH, chaises CLARA"
+          }
+        },
+        "s5": {
+          "type": "scene",
+          "settings": {
+            "types": "Lits\nTables de chevet",
+            "image": "shopify://shop_images/site-16395_1.jpg",
+            "text": "Un lit, ses chevets et la lumière du soir.",
+            "caption": "chevet LUXIO",
+            "link": "shopify://products/chevet-luxio"
+          }
+        },
+        "s6": {
+          "type": "scene",
+          "settings": {
+            "types": "Bibliothèques\nArmoires\nConsoles",
+            "image": "shopify://shop_images/site-15904_2.jpg",
+            "text": "Des rangements ouverts ou fermés, contre un mur ou au milieu de la pièce.",
+            "caption": "bibliothèque BO-DAD",
+            "link": "shopify://products/bibliotheque-bo-dad"
+          }
+        },
+        "s7": {
+          "type": "scene",
+          "settings": {
+            "types": "Meubles TV",
+            "image": "shopify://shop_images/site-15922_2.jpg",
+            "text": "Sous l’écran, à la largeur du mur.",
+            "caption": "meuble TV ABELIA",
+            "link": "shopify://products/meuble-tv-abelia"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ]
     }
   },
   "order": [
     "main",
+    "scene",
     "complements",
     "recos"
   ]

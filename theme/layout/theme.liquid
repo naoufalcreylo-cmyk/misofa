@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="{{ settings.color_background }}">
   <link rel="canonical" href="{{ canonical_url }}">
-  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
   <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
   {%- if settings.favicon != blank -%}
     <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 64, height: 64 }}">
@@ -30,11 +29,13 @@
   {%- assign body_font_medium = body_font | font_modify: 'weight', '500' -%}
   {%- assign body_font_semibold = body_font | font_modify: 'weight', '600' -%}
   {%- assign heading_font_medium = heading_font | font_modify: 'weight', '500' -%}
-  <link rel="preload" as="font" href="{{ body_font | font_url }}" type="font/woff2" crossorigin>
-  <link rel="preload" as="font" href="{{ heading_font | font_url }}" type="font/woff2" crossorigin>
+  {%- assign heading_font_italic = heading_font | font_modify: 'style', 'italic' -%}
+  {{ body_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+  {{ heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
   <style>
     {{ heading_font | font_face: font_display: 'swap' }}
     {{ heading_font_medium | font_face: font_display: 'swap' }}
+    {{ heading_font_italic | font_face: font_display: 'swap' }}
     {{ body_font | font_face: font_display: 'swap' }}
     {{ body_font_medium | font_face: font_display: 'swap' }}
     {{ body_font_semibold | font_face: font_display: 'swap' }}
@@ -65,7 +66,7 @@
     }
   </style>
   {{ 'misofa.css' | asset_url | stylesheet_tag }}
-  {{ 'misofa-cadre.css' | asset_url | stylesheet_tag }}
+  {{ 'misofa-arcade.css' | asset_url | stylesheet_tag }}
   <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
   <script src="{{ 'misofa.js' | asset_url }}" defer></script>
   {{ content_for_header }}

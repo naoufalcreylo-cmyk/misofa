@@ -1,7 +1,8 @@
 {%- comment -%}
   Header, two levels on desktop (reference: Wonder theme, Nook preset, rebuilt here as original code).
-  Row 1: logo, central rounded search field with predictive results, account (when customer accounts are on) and cart.
-  Row 2: departments from the main menu (level 1) with dropdowns (level 2), then the secondary menu.
+  One row (refonte « Arcade »): logo, departments from the main menu (level 1) with dropdowns (level 2) and the secondary menu,
+  then a search button (opens the predictive search dialog), account (when customer accounts are on) and cart.
+  On the home page the header can sit over the opening photo (transparent until the page scrolls), only when the first section is the opening.
   Navigation comes entirely from Shopify menus (Online Store > Navigation). A collection link whose collection
   has no product is skipped, so an empty destination is never shown.
   Dropdowns are text-only panels sized by their content and anchored under their department
@@ -11,7 +12,7 @@
   assign menu = section.settings.menu
   assign menu2 = section.settings.menu_secondary
 -%}
-<header class="hdr" data-header>
+<header class="hdr{% if request.page_type == 'index' and section.settings.overlay_home %} hdr--overlay{% endif %}" data-header>
   <div class="hdr__bar wrap">
     <button class="hdr__icon hdr__burger" type="button" aria-controls="nav-drawer" aria-expanded="false" data-open="nav-drawer">
       {% render 'icon', icon: 'menu' %}<span class="visually-hidden">{{ 'header.open_menu' | t }}</span>
@@ -21,22 +22,79 @@
       <a href="{{ routes.root_url }}" class="logo__link">{% render 'logo' %}</a>
     </div>
 
-    <div class="hsearch" data-hsearch>
-      <form class="hsearch__form" action="{{ routes.search_url }}" method="get" role="search" data-predictive>
-        <label class="visually-hidden" for="hdr-search-input">{{ 'search.placeholder' | t }}</label>
-        <button class="hsearch__submit" type="submit">{% render 'icon', icon: 'search' %}<span class="visually-hidden">{{ 'search.submit' | t }}</span></button>
-        <input id="hdr-search-input" class="hsearch__input" type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'search.placeholder' | t }}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-          role="combobox" aria-expanded="false" aria-controls="hdr-search-results" aria-autocomplete="list">
-        <input type="hidden" name="options[prefix]" value="last">
-      </form>
-      <div class="hsearch__panel predictive" id="hdr-search-results" aria-live="polite" data-predictive-results hidden>
-        {%- render 'search-suggestions', collections: section.settings.search_suggestions -%}
-      </div>
-    </div>
+    <nav class="nav" aria-label="{{ 'header.main_nav' | t }}">
+      <ul class="nav__list" role="list">
+        {%- for link in menu.links -%}
+          {%- if link.type == 'collection_link' and link.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+          {%- if link.links.size > 0 -%}
+            {%- comment -%}
+              Level 2 items that hold level 3 links are column headings (e.g. « Salons & assises »). Empty
+              collections are skipped. Simple departments get a single short list.
+            {%- endcomment -%}
+            {%- liquid
+              assign child_count = 0
+              assign has_groups = false
+              for child in link.links
+                if child.links.size > 0
+                  assign has_groups = true
+                endif
+                if child.type == 'collection_link' and child.object.all_products_count == 0
+                  continue
+                endif
+                assign child_count = child_count | plus: 1
+              endfor
+            -%}
+            <li class="nav__item" data-mega>
+              <button class="nav__top{% if link.active or link.child_active %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="mega-{{ forloop.index }}">
+                <span>{{ link.title }}</span>{% render 'icon', icon: 'chevron' %}
+              </button>
+              <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}" id="mega-{{ forloop.index }}" hidden>
+                {%- if has_groups -%}
+                  <div class="mega__groups">
+                    {%- for child in link.links -%}
+                      {%- if child.links.size > 0 -%}
+                        {%- capture items -%}
+                          {%- for g in child.links -%}
+                            {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                            <li><a class="mega__link" href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+                          {%- endfor -%}
+                        {%- endcapture -%}
+                        {%- if items != blank -%}
+                          <div class="mega__group">
+                            <p class="mega__heading" id="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ child.title }}</p>
+                            <ul class="mega__list" role="list" aria-labelledby="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ items }}</ul>
+                          </div>
+                        {%- endif -%}
+                      {%- else -%}
+                        {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                        <div class="mega__group"><ul class="mega__list" role="list"><li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li></ul></div>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </div>
+                {%- else -%}
+                  <ul class="mega__list" role="list">
+                    {%- for child in link.links -%}
+                      {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
+                      <li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+                    {%- endfor -%}
+                  </ul>
+                {%- endif -%}
+                <a class="mega__all" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{% render 'view-all-label', link: link %}{% render 'icon', icon: 'arrow' %}</a>
+              </div>
+            </li>
+          {%- else -%}
+            <li class="nav__item"><a class="nav__top{% if link.active %} is-current{% endif %}" href="{{ link.url }}">{{ link.title }}</a></li>
+          {%- endif -%}
+        {%- endfor -%}
+        {%- for link in menu2.links -%}
+          <li class="nav__item{% if forloop.first %} nav__item--sep{% endif %}"><a class="nav__top nav__top--secondary{% if link.active %} is-current{% endif %}" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
 
     <div class="hdr__tools">
       <a class="hdr__icon hdr__search-btn" href="{{ routes.search_url }}" data-open="search-dialog" aria-haspopup="dialog">
-        {% render 'icon', icon: 'search' %}<span class="visually-hidden">{{ 'general.search' | t }}</span>
+        {% render 'icon', icon: 'search' %}<span class="hdr__search-label">{{ 'general.search' | t }}</span>
       </a>
       {%- if shop.customer_accounts_enabled -%}
         <a class="hdr__icon hdr__account" href="{{ routes.account_url }}">
@@ -51,75 +109,6 @@
     </div>
   </div>
 
-  <nav class="nav" aria-label="{{ 'header.main_nav' | t }}">
-    <ul class="nav__list wrap" role="list">
-      {%- for link in menu.links -%}
-        {%- if link.type == 'collection_link' and link.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-        {%- if link.links.size > 0 -%}
-          {%- comment -%}
-            Level 2 items that hold level 3 links are column headings (e.g. « Salons & assises »). Empty
-            collections are skipped. Simple departments get a single short list.
-          {%- endcomment -%}
-          {%- liquid
-            assign child_count = 0
-            assign has_groups = false
-            for child in link.links
-              if child.links.size > 0
-                assign has_groups = true
-              endif
-              if child.type == 'collection_link' and child.object.all_products_count == 0
-                continue
-              endif
-              assign child_count = child_count | plus: 1
-            endfor
-          -%}
-          <li class="nav__item" data-mega>
-            <button class="nav__top{% if link.active or link.child_active %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="mega-{{ forloop.index }}">
-              <span>{{ link.title }}</span>{% render 'icon', icon: 'chevron' %}
-            </button>
-            <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}" id="mega-{{ forloop.index }}" hidden>
-              {%- if has_groups -%}
-                <div class="mega__groups">
-                  {%- for child in link.links -%}
-                    {%- if child.links.size > 0 -%}
-                      {%- capture items -%}
-                        {%- for g in child.links -%}
-                          {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                          <li><a class="mega__link" href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
-                        {%- endfor -%}
-                      {%- endcapture -%}
-                      {%- if items != blank -%}
-                        <div class="mega__group">
-                          <p class="mega__heading" id="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ child.title }}</p>
-                          <ul class="mega__list" role="list" aria-labelledby="mg-{{ forloop.parentloop.index }}-{{ forloop.index }}">{{ items }}</ul>
-                        </div>
-                      {%- endif -%}
-                    {%- else -%}
-                      {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                      <div class="mega__group"><ul class="mega__list" role="list"><li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li></ul></div>
-                    {%- endif -%}
-                  {%- endfor -%}
-                </div>
-              {%- else -%}
-                <ul class="mega__list" role="list">
-                  {%- for child in link.links -%}
-                    {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                    <li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
-                  {%- endfor -%}
-                </ul>
-              {%- endif -%}
-              <a class="mega__all" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{% render 'view-all-label', link: link %}{% render 'icon', icon: 'arrow' %}</a>
-            </div>
-          </li>
-        {%- else -%}
-          <li class="nav__item"><a class="nav__top{% if link.active %} is-current{% endif %}" href="{{ link.url }}">{{ link.title }}</a></li>
-        {%- endif -%}
-      {%- endfor -%}
-      {%- for link in menu2.links -%}
-        <li class="nav__item{% if forloop.first %} nav__item--sep{% endif %}"><a class="nav__top nav__top--secondary{% if link.active %} is-current{% endif %}" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
-      {%- endfor -%}
-    </ul>
-  </nav>
 </header>
 
 {%- comment -%} Mobile navigation drawer: accordion of departments {%- endcomment -%}
@@ -194,8 +183,9 @@
   "name": "En-tête",
   "class": "section-header",
   "settings": [
-    { "type": "link_list", "id": "menu", "label": "Menu principal (rayons et collections)", "default": "main-menu", "info": "Niveau 1 : rayons (Salon, Salle à manger…), affichés sur la deuxième ligne avec un menu déroulant. Niveau 2 : collections. Un lien vers une collection vide est masqué." },
+    { "type": "link_list", "id": "menu", "label": "Menu principal (rayons et collections)", "default": "main-menu", "info": "Niveau 1 : rayons (Salon, Salle à manger…), affichés dans l’en-tête avec un menu déroulant. Niveau 2 : collections. Un lien vers une collection vide est masqué." },
     { "type": "link_list", "id": "menu_secondary", "label": "Menu secondaire", "info": "Affiché après les rayons (ex. : Showroom, Contact). N’y mettre que des pages publiées." },
+    { "type": "checkbox", "id": "overlay_home", "label": "En-tête transparent sur la photo d’ouverture (accueil)", "default": true, "info": "Seulement si la première section de l’accueil est « Ouverture immersive »." },
     { "type": "collection_list", "id": "search_suggestions", "label": "Familles proposées dans la recherche", "limit": 6 }
   ]
 }

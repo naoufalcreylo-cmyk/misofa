@@ -2,14 +2,14 @@
   "current": {
     "logo_width": 104,
     "logo_width_mobile": 78,
-    "color_background": "#EFEAE1",
-    "color_text": "#1D1A16",
-    "color_muted": "#655D52",
-    "color_line": "#D9D2C5",
-    "color_surface": "#EAE4D8",
+    "color_background": "#F4EFE7",
+    "color_text": "#1C1612",
+    "color_muted": "#6A5E52",
+    "color_line": "#DDD3C4",
+    "color_surface": "#EAE0D0",
     "color_media": "#FFFFFF",
-    "type_header_font": "fraunces_n4",
-    "type_body_font": "mona_sans_n4",
+    "type_header_font": "instrument_serif_n4",
+    "type_body_font": "instrument_sans_n4",
     "heading_scale": 100,
     "page_width": 1560,
     "section_spacing": "regular",
@@ -33,8 +33,8 @@
     "product_missing_info": "Une dimension, une matière ou un délai à préciser ? Nous vous répondons.",
     "cart_type": "drawer",
     "cart_note": true,
-    "color_accent": "#7A4A2A",
-    "color_deep": "#23201C"
+    "color_accent": "#A4472A",
+    "color_deep": "#2A1E17"
   },
   "presets": {
     "Default": {

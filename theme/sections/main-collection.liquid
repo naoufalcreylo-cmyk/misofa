@@ -45,11 +45,15 @@
       assign v_img = nil
       assign v_text = nil
       assign v_caption = nil
+      assign v_tile = nil
       for b in section.blocks
         if b.settings.collection.id == collection.id
           assign v_img = b.settings.image
           assign v_text = b.settings.text
           assign v_caption = b.settings.caption
+          if b.settings.tile_image != blank
+            assign v_tile = b
+          endif
         endif
       endfor
       if v_img == nil and s.show_image
@@ -58,29 +62,38 @@
       if v_text == blank and s.show_description
         assign v_text = collection.description
       endif
+      assign v_alt = v_img.alt | default: v_caption | default: ''
     -%}
-    <div class="coll__intro{% if v_img %} coll__intro--image{% endif %}">
-      <div class="coll__intro-text">
-        {%- if chips_parent and chips_parent.url != collection.url -%}<p class="cote"><a href="{{ chips_parent.url }}">{{ chips_parent.title }}</a></p>{%- else -%}<p class="cote">{{ 'collection.count' | t: count: collection.products_count }}</p>{%- endif -%}
-        <h1 class="page-title coll__title">{{ collection.title }}</h1>
-        {%- if v_text != blank -%}<div class="coll__desc rte">{{ v_text }}</div>{%- endif -%}
-      </div>
+    {%- assign v_focal = v_img.presentation.focal_point | default: '50% 50%' | prepend: 'object-position: ' -%}
+    <div class="cban{% if v_img %} cban--image{% endif %}">
       {%- if v_img -%}
-        <figure class="coll__figure">
-          <div class="coll__frame">{%- render 'media', image: v_img, sizes: '(min-width: 1024px) 40vw, 100vw', class: 'coll__img', priority: true -%}</div>
-          {%- if v_caption != blank -%}<figcaption class="coll__caption">{{ 'header.in_picture' | t }} : {{ v_caption }}</figcaption>{%- endif -%}
-        </figure>
+        <div class="cban__media">
+          {{ v_img | image_url: width: 2000 | image_tag: widths: '600, 900, 1200, 1600, 2000', sizes: '(min-width: 1400px) 1340px, 100vw', class: 'cban__img', alt: v_alt, loading: 'eager', fetchpriority: 'high', style: v_focal }}
+        </div>
       {%- endif -%}
+      <div class="cban__text">
+        <p class="cban__kicker">
+          {%- if chips_parent and chips_parent.url != collection.url -%}<a href="{{ chips_parent.url }}">{{ chips_parent.title }}</a><span aria-hidden="true"> · </span>{%- endif -%}
+          {{- 'collection.count' | t: count: collection.products_count -}}
+        </p>
+        <h1 class="cban__title">{{ collection.title }}</h1>
+        {%- if v_text != blank -%}<div class="cban__desc rte">{{ v_text }}</div>{%- endif -%}
+      </div>
+      {%- if v_img and v_caption != blank -%}<p class="cban__cap">{{ 'header.in_picture' | t }} : {{ v_caption }}</p>{%- endif -%}
     </div>
     {%- if s.show_chips and chips.size > 0 -%}
-      <nav class="subnav" aria-label="{{ 'collection.subcollections' | t }}">
-        <ul class="subnav__list" role="list">
-          <li><a class="subnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}>{{ 'collection.all' | t }}</a></li>
+      <nav class="cnav" aria-label="{{ 'collection.subcollections' | t }}">
+        <ul class="cnav__list" role="list">
+          <li><a class="cnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}><span class="cnav__thumb cnav__thumb--all" aria-hidden="true">{{ chips_parent.object.all_products_count | default: '' }}</span><span class="cnav__label">{{ 'collection.all' | t }}</span></a></li>
           {%- for item in chips -%}
             {%- if item.links.size > 0 -%}{%- assign row = item.links -%}{%- else -%}{%- assign row = chips | slice: forloop.index0, 1 -%}{%- endif -%}
             {%- for c in row -%}
               {%- if c.type == 'collection_link' and c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-              <li><a class="subnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>{{ c.title }}</a></li>
+              {%- assign c_img = c.object.featured_image -%}
+              <li><a class="cnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>
+                <span class="cnav__thumb" aria-hidden="true">{%- if c_img -%}{{ c_img | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '96px', alt: '', loading: 'lazy', class: 'cnav__img' }}{%- endif -%}</span>
+                <span class="cnav__label">{{ c.title }}</span>
+              </a></li>
             {%- endfor -%}
           {%- endfor -%}
         </ul>
@@ -127,6 +140,19 @@
       <ul class="grid grid--{{ s.columns }}" role="list">
         {%- for p in collection.products -%}
           <li>{% if forloop.index <= 4 %}{% render 'product-card', product: p, loading: 'eager' %}{% else %}{% render 'product-card', product: p, loading: 'lazy' %}{% endif %}</li>
+          {%- if forloop.index == 6 and v_tile and paginate.current_page == 1 and collection.products.size > 8 -%}
+            {%- assign t = v_tile.settings -%}
+            {%- assign t_alt = t.tile_image.alt | default: t.tile_caption | default: '' -%}
+            <li class="gtile">
+              {%- if t.tile_link != blank -%}<a class="gtile__link" href="{{ t.tile_link }}">{%- else -%}<div class="gtile__link">{%- endif -%}
+                {{ t.tile_image | image_url: width: 1400 | image_tag: widths: '600, 900, 1200, 1400', sizes: '(min-width: 1024px) 64vw, 100vw', class: 'gtile__img', alt: t_alt, loading: 'lazy' }}
+                <span class="gtile__text">
+                  {%- if t.tile_title != blank -%}<span class="gtile__title">{{ t.tile_title }}</span>{%- endif -%}
+                  {%- if t.tile_caption != blank -%}<span class="gtile__cap">{{ 'header.in_picture' | t }} : {{ t.tile_caption }}</span>{%- endif -%}
+                </span>
+              {%- if t.tile_link != blank -%}</a>{%- else -%}</div>{%- endif -%}
+            </li>
+          {%- endif -%}
         {%- endfor -%}
       </ul>
       {% render 'pagination', paginate: paginate %}
@@ -192,7 +218,7 @@
   "name": "Collection",
   "settings": [
     { "type": "range", "id": "per_page", "label": "Pièces par page", "min": 12, "max": 48, "step": 4, "default": 24 },
-    { "type": "select", "id": "columns", "label": "Colonnes sur ordinateur", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" } ], "default": "4" },
+    { "type": "select", "id": "columns", "label": "Colonnes sur ordinateur", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" } ], "default": "3" },
     { "type": "checkbox", "id": "show_description", "label": "Afficher la description", "default": true },
     { "type": "checkbox", "id": "show_image", "label": "Afficher l’image de la collection", "info": "Image définie dans Produits > Collections.", "default": true },
     { "type": "checkbox", "id": "show_chips", "label": "Raccourcis vers les collections voisines", "info": "Construits à partir du menu principal.", "default": true },
@@ -203,7 +229,12 @@
       { "type": "collection", "id": "collection", "label": "Collection" },
       { "type": "image_picker", "id": "image", "label": "Photo d’en-tête", "info": "Photo d’intérieur où figurent des pièces de la collection." },
       { "type": "text", "id": "caption", "label": "Pièce visible sur la photo (facultatif)" },
-      { "type": "richtext", "id": "text", "label": "Texte court", "info": "Remplace la description de la collection sur ce thème uniquement." }
+      { "type": "richtext", "id": "text", "label": "Texte court", "info": "Remplace la description de la collection sur ce thème uniquement." },
+      { "type": "header", "content": "Image dans la grille (page 1)" },
+      { "type": "image_picker", "id": "tile_image", "label": "Image d’intérieur", "info": "Insérée après la 6e pièce, sur deux colonnes." },
+      { "type": "text", "id": "tile_title", "label": "Titre court" },
+      { "type": "text", "id": "tile_caption", "label": "Pièce montrée", "info": "Ne nommer que la pièce vendue que l’image représente." },
+      { "type": "url", "id": "tile_link", "label": "Lien vers cette pièce" }
     ] }
   ]
 }

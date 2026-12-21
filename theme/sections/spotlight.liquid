@@ -1,0 +1,62 @@
+{%- comment -%}
+  « Pièce à la une » (refonte « Arcade »). One real product, shown twice: in an interior image made for it, and as its own
+  product photo on a white plate, so the customer can compare the scene with the piece. Name, family, dimensions and price
+  come from the product (live), never from text typed here.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign p = s.product
+  assign model = p.metafields.misofa.modele.value | default: p.title
+  assign dim = nil
+  for o in p.options_with_values
+    if o.name == 'Dimensions'
+      assign dim = o
+    endif
+  endfor
+  assign sp_alt = s.image.alt | default: p.title | default: ''
+-%}
+{%- if p != blank -%}
+<section class="section sp" aria-labelledby="sp-{{ section.id }}">
+  <div class="wrap sp__grid">
+    <figure class="sp__scene">
+      {%- if s.image != blank -%}
+        {{ s.image | image_url: width: 1600 | image_tag: widths: '540, 720, 900, 1100, 1300, 1600', sizes: '(min-width: 1024px) 58vw, 100vw', class: 'sp__img', alt: sp_alt, loading: 'lazy' }}
+      {%- else -%}
+        {%- render 'media', image: p.featured_image, sizes: '(min-width: 1024px) 58vw, 100vw', class: 'sp__img sp__img--plate' -%}
+      {%- endif -%}
+    </figure>
+    <div class="sp__info">
+      {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+      {%- if p.type != blank -%}<p class="sp__type">{{ p.type }}</p>{%- endif -%}
+      <h2 class="sp__title" id="sp-{{ section.id }}"><a href="{{ p.url }}">{{ model }}</a></h2>
+      {%- if dim and dim.values.size == 1 -%}<p class="sp__dims cote-line">{% render 'dims', value: dim.values.first %}</p>{%- elsif dim -%}<p class="sp__dims cote-line">{{ 'product.dimension_options' | t: count: dim.values.size }}</p>{%- endif -%}
+      {%- if s.text != blank -%}<div class="sp__text">{{ s.text }}</div>{%- endif -%}
+      {%- render 'price', product: p, class: 'sp__price', show_discount: true -%}
+      <div class="sp__actions">
+        <a class="btn btn--solid" href="{{ p.url }}">{{ s.cta_label | default: 'Voir la pièce' }}</a>
+      </div>
+      {%- if s.image != blank and p.featured_image -%}
+        <a class="sp__plate" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+          {{ p.featured_image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 1024px) 16vw, 40vw', class: 'sp__plate-img', alt: '', loading: 'lazy' }}
+          <span class="sp__plate-cap">{{ s.plate_caption }}</span>
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Pièce à la une",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Pièce" },
+    { "type": "image_picker", "id": "image", "label": "Image d’intérieur de cette pièce", "info": "Une image où figure bien cette pièce, fidèle à sa forme et à ses couleurs." },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Pièce à la une" },
+    { "type": "richtext", "id": "text", "label": "Texte (facultatif)", "info": "Uniquement des informations confirmées sur la pièce." },
+    { "type": "text", "id": "cta_label", "label": "Bouton", "default": "Voir la pièce" },
+    { "type": "text", "id": "plate_caption", "label": "Légende de la photo produit", "default": "La pièce, sur fond blanc" }
+  ],
+  "presets": [ { "name": "Pièce à la une" } ]
+}
+{% endschema %}
