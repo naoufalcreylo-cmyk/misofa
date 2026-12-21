@@ -1,0 +1,23 @@
+{
+  "store": "yj06j9-ud.myshopify.com",
+  "note": "Preview handles -> live store handles. The live catalogue was imported separately with size-suffixed handles; models missing from the store are replaced by a piece of the same department.",
+  "products": {
+    "canape-moon": "canape-moon-4-places",
+    "table-basse-lunela": "table-basse-lunela-130x90cm",
+    "lit-alba": "lit-alba-160x200",
+    "fauteuil-berkeley": "fauteuil-berkeley-1-place",
+    "table-a-manger-zenith": "table-a-manger-zenith-220",
+    "table-a-manger-echec": "table-a-manger-eche-c",
+    "canape-berkeley": "canape-berkeley-3-places",
+    "fauteuil-moon": "fauteuil-moon-1-place",
+    "lit-cloud": "lit-cloud-160x200",
+    "lit-butterfly": "lit-olka-160x200",
+    "table-de-chevet-nico": "chevet-orion-a",
+    "table-de-chevet-oscar": "chevet-oscar-noyer",
+    "console-elara": "console-cezar",
+    "console-maria": "console-totem-1",
+    "miroir-wavy": "bibliotheque-hive",
+    "canape-elite": "canape-elite-3-places"
+  },
+  "collections": { "fauteuils": "fauteuils-poufs" }
+}

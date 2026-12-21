@@ -78,7 +78,7 @@
             {%- render 'media', image: s.image, sizes: '(min-width: 1400px) 640px, (min-width: 1024px) 45vw, 100vw', class: 'fp__feature-img', alt: s.image.alt -%}
             {%- if s.caption_product != blank -%}
               {%- assign cp = s.caption_product -%}
-              <figcaption class="fp__caption">{{ 'header.in_picture' | t }} : <a href="{{ cp.url }}">{{ cp.type | downcase }} {{ cp.metafields.misofa.modele.value | default: cp.title }}</a></figcaption>
+              <figcaption class="fp__caption">{{ 'header.in_picture' | t }} : <a href="{{ cp.url }}">{% if cp.metafields.misofa.modele.value != blank %}{{ cp.type | downcase }} {{ cp.metafields.misofa.modele.value }}{% else %}{{ cp.title }}{% endif %}</a></figcaption>
             {%- endif -%}
           </figure>
         {%- endif -%}
