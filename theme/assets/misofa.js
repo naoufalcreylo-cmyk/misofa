@@ -503,4 +503,15 @@
   $$('#filter-drawer form').forEach((f) => f.addEventListener('submit', () => {
     $$('input', f).forEach((i) => { if ((i.type === 'number' || i.type === 'text') && i.value === '') i.disabled = true; });
   }));
+
+  /* ---------- Room index: the photo follows the room under the pointer or keyboard focus (decorative) ---------- */
+  $$('[data-room-index]').forEach((rix) => {
+    const links = $$('[data-rix]', rix);
+    const slides = $$('[data-rix-slide]', rix);
+    const show = (a) => {
+      links.forEach((l) => { if (l === a) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
+      slides.forEach((s) => s.classList.toggle('is-on', s.dataset.rixSlide === a.dataset.rix));
+    };
+    links.forEach((a) => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); });
+  });
 })();

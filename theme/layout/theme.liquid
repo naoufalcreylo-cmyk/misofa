@@ -46,6 +46,8 @@
       --c-line: {{ settings.color_line }};
       --c-surface: {{ settings.color_surface }};
       --c-media: {{ settings.color_media }};
+      --c-accent: {{ settings.color_accent | default: '#7A4A2A' }};
+      --c-deep: {{ settings.color_deep | default: '#23201C' }};
       --f-head: {{ heading_font.family }}, {{ heading_font.fallback_families }};
       --f-head-w: {{ heading_font.weight }};
       --f-body: {{ body_font.family }}, {{ body_font.fallback_families }};
@@ -63,6 +65,7 @@
     }
   </style>
   {{ 'misofa.css' | asset_url | stylesheet_tag }}
+  {{ 'misofa-cadre.css' | asset_url | stylesheet_tag }}
   <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
   <script src="{{ 'misofa.js' | asset_url }}" defer></script>
   {{ content_for_header }}

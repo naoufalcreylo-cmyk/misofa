@@ -19,19 +19,21 @@
   {
     "name": "Couleurs",
     "settings": [
-      { "type": "paragraph", "content": "L’interface reste blanche : les photos apportent la matière et la couleur." },
-      { "type": "color", "id": "color_background", "label": "Fond", "default": "#FFFFFF" },
-      { "type": "color", "id": "color_text", "label": "Texte principal", "default": "#1E1B18" },
-      { "type": "color", "id": "color_muted", "label": "Texte secondaire", "default": "#666666", "info": "Garder un contraste d’au moins 4,5:1 sur le fond." },
-      { "type": "color", "id": "color_line", "label": "Filets", "default": "#E8E8E8" },
-      { "type": "color", "id": "color_surface", "label": "Surface secondaire", "default": "#F7F7F7" },
-      { "type": "color", "id": "color_media", "label": "Fond des photos produit", "default": "#F5F5F4", "info": "Les fonds blancs des photos studio se fondent dans cette teinte." }
+      { "type": "paragraph", "content": "Palette « Cadre » : fond pierre, texte encre, accent noyer, bandeaux charbon. Les photos produit restent sur fond blanc, fidèles aux prises de vue." },
+      { "type": "color", "id": "color_background", "label": "Fond (pierre)", "default": "#EFEAE1" },
+      { "type": "color", "id": "color_text", "label": "Texte principal (encre)", "default": "#1D1A16" },
+      { "type": "color", "id": "color_muted", "label": "Texte secondaire", "default": "#655D52", "info": "Garder un contraste d’au moins 4,5:1 sur le fond." },
+      { "type": "color", "id": "color_line", "label": "Filets", "default": "#D9D2C5" },
+      { "type": "color", "id": "color_surface", "label": "Surface secondaire (lin)", "default": "#EAE4D8" },
+      { "type": "color", "id": "color_media", "label": "Fond des photos produit", "default": "#FFFFFF", "info": "Blanc conseillé : les photos studio MISOFA sont prises sur fond blanc." },
+      { "type": "color", "id": "color_accent", "label": "Accent (noyer)", "default": "#7A4A2A", "info": "Liens actifs, repères numérotés, remises. Contraste d’au moins 4,5:1 sur le fond." },
+      { "type": "color", "id": "color_deep", "label": "Bandeaux sombres (charbon)", "default": "#23201C" }
     ]
   },
   {
     "name": "Typographie",
     "settings": [
-      { "type": "font_picker", "id": "type_header_font", "label": "Titres", "default": "mona_sans_n5" },
+      { "type": "font_picker", "id": "type_header_font", "label": "Titres", "default": "fraunces_n4", "info": "Fraunces : titres et noms de pièces."  },
       { "type": "font_picker", "id": "type_body_font", "label": "Texte et interface", "default": "mona_sans_n4" },
       { "type": "range", "id": "heading_scale", "label": "Échelle des titres", "min": 85, "max": 120, "step": 5, "unit": "%", "default": 100 }
     ]

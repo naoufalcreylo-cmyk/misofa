@@ -1,106 +1,5 @@
 {
   "sections": {
-    "hero": {
-      "type": "hero-banner",
-      "settings": {
-        "image": "shopify://shop_images/site-15644_1.jpg",
-        "image_mobile": "",
-        "height": "medium",
-        "position": "bottom-left",
-        "overlay": 35,
-        "label": "MISOFA, Casablanca",
-        "heading": "L’art de vivre, signé MISOFA.",
-        "text": "",
-        "cta_label": "Découvrir la collection",
-        "cta_link": "shopify://collections/salon",
-        "cta2_label": "Visiter le showroom",
-        "cta2_link": "shopify://pages/showroom",
-        "caption": "salon ARNO",
-        "caption_link": "shopify://products/salon-arno"
-      }
-    },
-    "departments": {
-      "type": "department-list",
-      "settings": {
-        "heading": "Explorer les collections"
-      },
-      "blocks": {
-        "d1": {
-          "type": "collection",
-          "settings": {
-            "collection": "salon",
-            "label": "Salons",
-            "image": "shopify://shop_images/dept-misofa-image3.jpg"
-          }
-        },
-        "d2": {
-          "type": "collection",
-          "settings": {
-            "collection": "fauteuils",
-            "label": "Fauteuils",
-            "image": "shopify://shop_images/dept-site-17875_0.jpg"
-          }
-        },
-        "d3": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-basses",
-            "label": "Tables basses",
-            "image": "shopify://shop_images/dept-misofa-image49.jpg"
-          }
-        },
-        "d4": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-a-manger",
-            "label": "Tables à manger",
-            "image": "shopify://shop_images/dept-misofa-image64.jpg"
-          }
-        },
-        "d5": {
-          "type": "collection",
-          "settings": {
-            "collection": "chaises",
-            "label": "Chaises",
-            "image": "shopify://shop_images/dept-misofa-image24.jpg"
-          }
-        },
-        "d6": {
-          "type": "collection",
-          "settings": {
-            "collection": "lits",
-            "label": "Lits",
-            "image": "shopify://shop_images/dept-site-16195_0.jpg"
-          }
-        },
-        "d7": {
-          "type": "collection",
-          "settings": {
-            "collection": "tables-de-chevet",
-            "label": "Chevets",
-            "image": "shopify://shop_images/dept-site-16378_0.jpg"
-          }
-        },
-        "d8": {
-          "type": "collection",
-          "settings": {
-            "collection": "rangements",
-            "label": "Rangements",
-            "image": "shopify://shop_images/dept-misofa-image107.jpg"
-          }
-        }
-      },
-      "block_order": [
-        "d1",
-        "d2",
-        "d3",
-        "d4",
-        "d5",
-        "d6",
-        "d7",
-        "d8"
-      ]
-    },
     "selection": {
       "type": "featured-products",
       "blocks": {},
@@ -454,16 +353,167 @@
           "miroir-wavy"
         ]
       }
+    },
+    "hero_cadre": {
+      "type": "hero-cadre",
+      "blocks": {
+        "f1": {
+          "type": "fact",
+          "settings": {
+            "title": "Showroom",
+            "text": "181 bd El Hachemi El Filali, Californie",
+            "link": "/pages/showroom"
+          }
+        },
+        "f2": {
+          "type": "fact",
+          "settings": {
+            "title": "Horaires",
+            "text": "Lun.–sam. 9 h 30 – 20 h 30 · dim. 10 h – 19 h 30",
+            "link": ""
+          }
+        },
+        "f3": {
+          "type": "fact",
+          "settings": {
+            "title": "Conseil",
+            "text": "WhatsApp +212 622 022 320",
+            "link": "https://wa.me/212622022320"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/site-15686_1.jpg",
+        "image_inset": "shopify://shop_images/site-15652_1.jpg",
+        "label": "MISOFA, Casablanca",
+        "heading": "L’intérieur, à la juste mesure.",
+        "text": "<p>Salons, tables, lits et rangements, à découvrir en ligne et au showroom de Californie, à Casablanca.</p>",
+        "cta_label": "Explorer le salon",
+        "cta_link": "shopify://collections/salon",
+        "cta2_label": "Visiter le showroom",
+        "cta2_link": "shopify://pages/showroom",
+        "caption": "salon ORLANDO",
+        "caption_link": "/products/salon-orlando",
+        "caption_inset": "salon VIERA",
+        "caption_inset_link": "/products/salon-viera"
+      }
+    },
+    "rooms": {
+      "type": "room-index",
+      "blocks": {
+        "r1": {
+          "type": "room",
+          "settings": {
+            "collection": "salon",
+            "text": "Salons d’angle, en U, canapés, fauteuils et tables basses.",
+            "image": "shopify://shop_images/site-15652_2.jpg"
+          }
+        },
+        "r2": {
+          "type": "room",
+          "settings": {
+            "collection": "salle-a-manger",
+            "text": "Tables à manger, chaises et buffets.",
+            "image": "shopify://shop_images/site-15591_3.jpg"
+          }
+        },
+        "r3": {
+          "type": "room",
+          "settings": {
+            "collection": "chambre",
+            "text": "Lits et tables de chevet.",
+            "image": "shopify://shop_images/site-16195_4.jpg"
+          }
+        },
+        "r4": {
+          "type": "room",
+          "settings": {
+            "collection": "rangements",
+            "text": "Armoires, bibliothèques et consoles.",
+            "image": "shopify://shop_images/site-15785_1.jpg"
+          }
+        },
+        "r5": {
+          "type": "room",
+          "settings": {
+            "collection": "decoration",
+            "text": "Coussins et pièces de décoration."
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "eyebrow": "Par pièce",
+        "heading": "Choisir par pièce"
+      }
+    },
+    "principles": {
+      "type": "principles",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "title": "Les cotes sur la fiche",
+            "text": "Dimensions en centimètres et, quand il existe, le plan coté du modèle.",
+            "link_label": "Voir un exemple",
+            "link": "/products/salon-karen"
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "title": "Voir avant de choisir",
+            "text": "Salons, tables et rangements sont exposés au showroom de Californie, à Casablanca.",
+            "link_label": "Le showroom",
+            "link": "shopify://pages/showroom"
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "title": "Une mesure à confirmer",
+            "text": "Une question sur une dimension ou un modèle : écrivez-nous sur WhatsApp ou appelez le showroom.",
+            "link_label": "Écrire sur WhatsApp",
+            "link": "https://wa.me/212622022320"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {
+        "tone": "deep",
+        "eyebrow": "La juste mesure",
+        "heading": "Choisir une pièce, c’est d’abord la mesurer.",
+        "text": "",
+        "image": "shopify://shop_images/site-15660_1.jpg",
+        "caption": "salon DIVANO L",
+        "caption_link": "/products/salon-divano-l"
+      }
     }
   },
   "order": [
-    "hero",
-    "departments",
+    "hero_cadre",
+    "rooms",
     "selection",
-    "promos",
+    "principles",
     "salon",
     "room",
     "chambre",
+    "promos",
     "complements",
     "showroom",
     "guide"

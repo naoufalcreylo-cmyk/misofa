@@ -1,0 +1,60 @@
+{%- comment -%}
+  Brand band (refonte 360): a dark charcoal band with a short statement and up to four principles (blocks). Meant for facts the shop
+  can stand behind (dimensions on product pages, showroom visit, WhatsApp advice) — no invented history, origin or guarantee.
+  Optional photo on the right; without it the principles take the full width.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- assign pr_alt = s.image.alt | default: s.caption | default: '' -%}
+<section class="section pr pr--{{ s.tone }}" aria-labelledby="pr-{{ section.id }}">
+  <div class="pr__band">
+    <div class="wrap pr__grid{% if s.image != blank %} pr__grid--image{% endif %}">
+      <div class="pr__body">
+        {%- if s.eyebrow != blank -%}<p class="cote cote--light">{{ s.eyebrow }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="pr__title" id="pr-{{ section.id }}">{{ s.heading }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="pr__text">{{ s.text }}</div>{%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <ol class="pr__list" role="list">
+            {%- for block in section.blocks -%}
+              <li class="pr__item" {{ block.shopify_attributes }}>
+                <span class="pr__num" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+                <h3 class="pr__item-title">{{ block.settings.title }}</h3>
+                {%- if block.settings.text != blank -%}<p class="pr__item-text">{{ block.settings.text }}</p>{%- endif -%}
+                {%- if block.settings.link_label != blank and block.settings.link != blank -%}<a class="link-arrow pr__link" href="{{ block.settings.link }}">{{ block.settings.link_label }}</a>{%- endif -%}
+              </li>
+            {%- endfor -%}
+          </ol>
+        {%- endif -%}
+      </div>
+      {%- if s.image != blank -%}
+        <figure class="pr__figure">
+          {{ s.image | image_url: width: 1254 | image_tag: widths: '480, 800, 1254', sizes: '(min-width: 1024px) 38vw, 100vw', loading: 'lazy', alt: pr_alt, class: 'pr__img' }}
+          {%- if s.caption != blank -%}<figcaption class="pr__caption">{{ 'header.in_picture' | t }} : {% if s.caption_link != blank %}<a href="{{ s.caption_link }}">{{ s.caption }}</a>{% else %}{{ s.caption }}{% endif %}</figcaption>{%- endif -%}
+        </figure>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Bandeau de marque",
+  "class": "section-pr",
+  "settings": [
+    { "type": "select", "id": "tone", "label": "Fond", "options": [ { "value": "deep", "label": "Charbon" }, { "value": "stone", "label": "Lin" } ], "default": "deep" },
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "La méthode MISOFA" },
+    { "type": "text", "id": "heading", "label": "Titre" },
+    { "type": "richtext", "id": "text", "label": "Texte court" },
+    { "type": "image_picker", "id": "image", "label": "Photo (facultative)" },
+    { "type": "text", "id": "caption", "label": "Pièce visible sur la photo" },
+    { "type": "url", "id": "caption_link", "label": "Lien de la pièce" }
+  ],
+  "blocks": [
+    { "type": "point", "name": "Repère", "limit": 4, "settings": [
+      { "type": "text", "id": "title", "label": "Titre" },
+      { "type": "textarea", "id": "text", "label": "Texte" },
+      { "type": "text", "id": "link_label", "label": "Lien (libellé)" },
+      { "type": "url", "id": "link", "label": "Lien (destination)" }
+    ] }
+  ],
+  "presets": [ { "name": "Bandeau de marque" } ]
+}
+{% endschema %}

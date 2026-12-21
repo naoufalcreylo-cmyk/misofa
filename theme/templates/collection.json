@@ -1,1 +1,112 @@
-{ "sections": { "main": { "type": "main-collection", "settings": { "per_page": 24, "columns": "4", "show_description": true, "show_image": false, "show_chips": true, "enable_filters": true } } }, "order": ["main"] }
+{
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "per_page": 24,
+        "columns": "4",
+        "show_description": true,
+        "show_image": true,
+        "show_chips": true,
+        "enable_filters": true
+      },
+      "blocks": {
+        "v1": {
+          "type": "visual",
+          "settings": {
+            "collection": "salon",
+            "image": "shopify://shop_images/site-15677_1.jpg",
+            "caption": "salon BETTY",
+            "text": "<p>Salons d’angle, en U, canapés et fauteuils, avec les tables basses et meubles TV qui les accompagnent.</p>"
+          }
+        },
+        "v2": {
+          "type": "visual",
+          "settings": {
+            "collection": "salons-d-angle",
+            "image": "shopify://shop_images/site-15701_1.jpg",
+            "caption": "salon ME TIME",
+            "text": "<p>Des salons en L, à placer contre deux murs ou à poser au milieu de la pièce.</p>"
+          }
+        },
+        "v3": {
+          "type": "visual",
+          "settings": {
+            "collection": "salle-a-manger",
+            "image": "shopify://shop_images/site-15591_3.jpg",
+            "caption": "table ZENITH et chaises CLARA",
+            "text": "<p>Tables à manger, chaises et buffets.</p>"
+          }
+        },
+        "v4": {
+          "type": "visual",
+          "settings": {
+            "collection": "chaises",
+            "image": "shopify://shop_images/site-15423_1.jpg",
+            "caption": "chaises WARREN",
+            "text": ""
+          }
+        },
+        "v5": {
+          "type": "visual",
+          "settings": {
+            "collection": "chambre",
+            "image": "shopify://shop_images/site-16195_4.jpg",
+            "caption": "lit CLOUD",
+            "text": "<p>Lits en plusieurs largeurs et tables de chevet.</p>"
+          }
+        },
+        "v6": {
+          "type": "visual",
+          "settings": {
+            "collection": "lits",
+            "image": "shopify://shop_images/site-16195_2.jpg",
+            "caption": "lit CLOUD",
+            "text": ""
+          }
+        },
+        "v7": {
+          "type": "visual",
+          "settings": {
+            "collection": "rangements",
+            "image": "shopify://shop_images/site-15994_1.jpg",
+            "caption": "armoire ABELIA",
+            "text": "<p>Armoires, bibliothèques et consoles.</p>"
+          }
+        },
+        "v8": {
+          "type": "visual",
+          "settings": {
+            "collection": "buffets",
+            "image": "shopify://shop_images/site-15944_1.jpg",
+            "caption": "buffet CALYRA",
+            "text": ""
+          }
+        },
+        "v9": {
+          "type": "visual",
+          "settings": {
+            "collection": "tables-basses",
+            "image": "shopify://shop_images/site-15660_2.jpg",
+            "caption": "salon DIVANO L",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

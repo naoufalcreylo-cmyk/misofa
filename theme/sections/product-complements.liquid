@@ -8,17 +8,17 @@
   assign s = section.settings
   assign col = nil
   case product.type
-    when 'Chaise'
+    when 'Chaise', 'Chaises'
       assign col = s.col_tables
-    when 'Table à manger'
+    when 'Table à manger', 'Tables à manger'
       assign col = s.col_chaises
-    when 'Lit'
+    when 'Lit', 'Lits'
       assign col = s.col_chevets
-    when "Salon d'angle", 'Salon en U', 'Canapé', 'Fauteuil', 'Pouf'
+    when "Salon d'angle", 'Salon en U', 'Canapé', 'Fauteuil', 'Pouf', 'Salons d’angle', 'Salons en U', 'Canapés', 'Fauteuils & poufs'
       assign col = s.col_tables_basses
-    when 'Table basse', "Table d'appoint"
+    when 'Table basse', "Table d'appoint", 'Tables basses', 'Tables d’appoint'
       assign col = s.col_salons
-    when 'Buffet', 'Console', 'Meuble TV', 'Bibliothèque', 'Armoire'
+    when 'Buffet', 'Console', 'Meuble TV', 'Bibliothèque', 'Armoire', 'Buffets', 'Consoles', 'Meubles TV', 'Bibliothèques', 'Armoires'
       assign col = s.col_miroirs
   endcase
 -%}

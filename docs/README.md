@@ -44,3 +44,5 @@ The domain and the current misofa.ma site have not been touched.
 - Create the metafield definitions, menus, smart collections and filters.
 - Import the redirects and set the money format.
 - Answer the open catalogue decisions.
+
+| [10-refonte-360.md](10-refonte-360.md) | Refonte « Cadre » : direction, constats, changements, images, tests, publication |

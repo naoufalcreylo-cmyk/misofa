@@ -40,13 +40,36 @@
 <div class="coll" data-collection>
   <header class="coll__head wrap">
     {% render 'breadcrumbs' %}
-    <div class="coll__intro{% if s.show_image and collection.image %} coll__intro--image{% endif %}">
-      <div>
+    {%- liquid
+      # theme-level visual per collection (blocks), so the live collections are not modified; falls back to the collection image / description
+      assign v_img = nil
+      assign v_text = nil
+      assign v_caption = nil
+      for b in section.blocks
+        if b.settings.collection.id == collection.id
+          assign v_img = b.settings.image
+          assign v_text = b.settings.text
+          assign v_caption = b.settings.caption
+        endif
+      endfor
+      if v_img == nil and s.show_image
+        assign v_img = collection.image
+      endif
+      if v_text == blank and s.show_description
+        assign v_text = collection.description
+      endif
+    -%}
+    <div class="coll__intro{% if v_img %} coll__intro--image{% endif %}">
+      <div class="coll__intro-text">
+        {%- if chips_parent and chips_parent.url != collection.url -%}<p class="cote"><a href="{{ chips_parent.url }}">{{ chips_parent.title }}</a></p>{%- else -%}<p class="cote">{{ 'collection.count' | t: count: collection.products_count }}</p>{%- endif -%}
         <h1 class="page-title coll__title">{{ collection.title }}</h1>
-        {%- if s.show_description and collection.description != blank -%}<div class="coll__desc rte">{{ collection.description }}</div>{%- endif -%}
+        {%- if v_text != blank -%}<div class="coll__desc rte">{{ v_text }}</div>{%- endif -%}
       </div>
-      {%- if s.show_image and collection.image -%}
-        <figure class="coll__figure media-canvas">{%- render 'media', image: collection.image, sizes: '(min-width: 1024px) 40vw, 100vw', class: 'coll__img', priority: true -%}</figure>
+      {%- if v_img -%}
+        <figure class="coll__figure">
+          <div class="coll__frame">{%- render 'media', image: v_img, sizes: '(min-width: 1024px) 40vw, 100vw', class: 'coll__img', priority: true -%}</div>
+          {%- if v_caption != blank -%}<figcaption class="coll__caption">{{ 'header.in_picture' | t }} : {{ v_caption }}</figcaption>{%- endif -%}
+        </figure>
       {%- endif -%}
     </div>
     {%- if s.show_chips and chips.size > 0 -%}
@@ -174,6 +197,14 @@
     { "type": "checkbox", "id": "show_image", "label": "Afficher l’image de la collection", "info": "Image définie dans Produits > Collections.", "default": true },
     { "type": "checkbox", "id": "show_chips", "label": "Raccourcis vers les collections voisines", "info": "Construits à partir du menu principal.", "default": true },
     { "type": "checkbox", "id": "enable_filters", "label": "Filtres", "info": "Les filtres se configurent dans l’application Shopify Search & Discovery.", "default": true }
+  ],
+  "blocks": [
+    { "type": "visual", "name": "Visuel de collection", "settings": [
+      { "type": "collection", "id": "collection", "label": "Collection" },
+      { "type": "image_picker", "id": "image", "label": "Photo d’en-tête", "info": "Photo d’intérieur où figurent des pièces de la collection." },
+      { "type": "text", "id": "caption", "label": "Pièce visible sur la photo (facultatif)" },
+      { "type": "richtext", "id": "text", "label": "Texte court", "info": "Remplace la description de la collection sur ce thème uniquement." }
+    ] }
   ]
 }
 {% endschema %}

@@ -1,0 +1,87 @@
+{%- comment -%}
+  Opening composition « Cadre » (refonte 360). Text on the stone background on the left, the main interior photo on the right inside
+  an offset hairline frame that echoes the double square of the MISOFA logo, an optional second photo set into the lower corner.
+  The photos are shown at most at their own resolution (no upscaling of the 1254 px showroom photos). Below the actions, up to
+  three short facts (blocks), meant for verified information only: showroom address, WhatsApp, dimensions on product pages.
+  Mobile: photo first (4:5 crop around the focal point), then the text.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign focal = s.image.presentation.focal_point | default: '50% 50%'
+  assign hc_alt = s.image.alt | default: s.caption | default: ''
+  assign hc_alt2 = s.image_inset.alt | default: s.caption_inset | default: ''
+-%}
+<section class="hc{% if s.image_inset != blank %} hc--inset{% endif %}" aria-labelledby="hc-{{ section.id }}" style="--focal: {{ focal }};">
+  <div class="wrap hc__grid">
+    <div class="hc__text">
+      {%- if s.label != blank -%}<p class="cote cote--start">{{ s.label }}</p>{%- endif -%}
+      <h1 class="hc__title" id="hc-{{ section.id }}">{{ s.heading }}</h1>
+      {%- if s.text != blank -%}<div class="hc__lead">{{ s.text }}</div>{%- endif -%}
+      <div class="hc__actions">
+        {%- if s.cta_label != blank -%}<a class="btn btn--solid" href="{{ s.cta_link | default: routes.collections_url }}">{{ s.cta_label }}</a>{%- endif -%}
+        {%- if s.cta2_label != blank and s.cta2_link != blank -%}<a class="btn btn--line" href="{{ s.cta2_link }}">{{ s.cta2_label }}</a>{%- endif -%}
+      </div>
+      {%- if section.blocks.size > 0 -%}
+        <dl class="hc__facts">
+          {%- for block in section.blocks -%}
+            <div class="hc__fact" {{ block.shopify_attributes }}>
+              <dt>{{ block.settings.title }}</dt>
+              <dd>{%- if block.settings.link != blank -%}<a href="{{ block.settings.link }}">{{ block.settings.text }}</a>{%- else -%}{{ block.settings.text }}{%- endif -%}</dd>
+            </div>
+          {%- endfor -%}
+        </dl>
+      {%- endif -%}
+    </div>
+    <figure class="hc__figure">
+      <div class="hc__frame">
+        {%- if s.image != blank -%}
+          {%- assign w = s.image.width | at_most: 1600 -%}
+          {{ s.image | image_url: width: w | image_tag: widths: '480, 720, 960, 1254, 1600', sizes: '(min-width: 1024px) 54vw, 100vw', class: 'hc__img', alt: hc_alt, loading: 'eager', fetchpriority: 'high' }}
+        {%- else -%}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'hc__img placeholder' }}
+        {%- endif -%}
+      </div>
+      {%- if s.image_inset != blank -%}
+        <div class="hc__inset">
+          {{ s.image_inset | image_url: width: 700 | image_tag: widths: '320, 480, 700', sizes: '(min-width: 1024px) 18vw, 40vw', class: 'hc__inset-img', alt: hc_alt2, loading: 'lazy' }}
+        </div>
+      {%- endif -%}
+      {%- if s.caption != blank -%}
+        <figcaption class="hc__caption">{{ 'header.in_picture' | t }} :
+          {%- if s.caption_link != blank %} <a href="{{ s.caption_link }}">{{ s.caption }}</a>{% else %} {{ s.caption }}{% endif -%}
+          {%- if s.caption_inset != blank and s.image_inset != blank %}<span class="hc__cap-inset"> · {% if s.caption_inset_link != blank %}<a href="{{ s.caption_inset_link }}">{{ s.caption_inset }}</a>{% else %}{{ s.caption_inset }}{% endif %}</span>{% endif -%}
+        </figcaption>
+      {%- endif -%}
+    </figure>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Ouverture cadrée",
+  "class": "section-hc",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo principale", "info": "Photo d’intérieur MISOFA. Affichée au plus à sa taille réelle, jamais agrandie. Format carré ou portrait conseillé." },
+    { "type": "image_picker", "id": "image_inset", "label": "Seconde photo (facultative)", "info": "Petite photo posée dans l’angle : un détail ou une autre pièce." },
+    { "type": "text", "id": "label", "label": "Surtitre", "default": "MISOFA, Casablanca" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "L’intérieur, à la juste mesure." },
+    { "type": "richtext", "id": "text", "label": "Texte court" },
+    { "type": "text", "id": "cta_label", "label": "Bouton principal", "default": "Explorer le salon" },
+    { "type": "url", "id": "cta_link", "label": "Destination du bouton principal" },
+    { "type": "text", "id": "cta2_label", "label": "Second bouton", "default": "Visiter le showroom" },
+    { "type": "url", "id": "cta2_link", "label": "Destination du second bouton" },
+    { "type": "header", "content": "Légende" },
+    { "type": "text", "id": "caption", "label": "Pièce visible sur la photo principale", "info": "Seulement si la pièce est bien celle de la photo." },
+    { "type": "url", "id": "caption_link", "label": "Lien de la pièce" },
+    { "type": "text", "id": "caption_inset", "label": "Pièce visible sur la seconde photo" },
+    { "type": "url", "id": "caption_inset_link", "label": "Lien de la seconde pièce" }
+  ],
+  "blocks": [
+    { "type": "fact", "name": "Repère", "limit": 3, "settings": [
+      { "type": "text", "id": "title", "label": "Intitulé", "default": "Showroom" },
+      { "type": "text", "id": "text", "label": "Texte", "default": "Californie, Casablanca" },
+      { "type": "url", "id": "link", "label": "Lien (facultatif)" }
+    ] }
+  ],
+  "presets": [ { "name": "Ouverture cadrée" } ]
+}
+{% endschema %}
