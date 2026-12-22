@@ -48,3 +48,4 @@ The domain and the current misofa.ma site have not been touched.
 | [10-refonte-360.md](10-refonte-360.md) | Refonte « Cadre » : direction, constats, changements, images, tests, publication |
 | [11-refonte-arcade.md](11-refonte-arcade.md) | Deuxième refonte « Arcade » : diagnostic, direction, pages, images et fidélité, tests, publication |
 | [12-refonte-atelier.md](12-refonte-atelier.md) | Troisième refonte « Atelier » : palette élargie, emprise au sol, en-tête 1024 px, « Autour de la table », « En détail », briefs images, tests |
+| [13-refonte-signature.md](13-refonte-signature.md) | Étape « Signature » : nouvelle typographie (Bricolage Grotesque + Figtree), rédaction réécrite, tests |

@@ -48,14 +48,14 @@
       ],
       "settings": {
         "image": "shopify://shop_images/site-16414_3.jpg",
-        "overlay": 40,
-        "eyebrow": "MISOFA · Casablanca",
-        "heading": "Habiter",
-        "heading_em": "avec caractère.",
-        "text": "Salons, tables, lits et rangements, à découvrir en ligne et au showroom de Californie.",
-        "cta_label": "Découvrir le salon",
+        "overlay": 25,
+        "eyebrow": "Showroom à Casablanca",
+        "heading": "Salons, tables et lits",
+        "heading_em": "à voir en vrai, à Casablanca",
+        "text": "Chaque fiche donne les cotes et le prix. Le showroom de Californie est ouvert tous les jours.",
+        "cta_label": "Voir les salons",
         "cta_link": "shopify://collections/salon",
-        "cta2_label": "Venir au showroom",
+        "cta2_label": "Le showroom",
         "cta2_link": "shopify://pages/showroom",
         "caption_prefix": "Sur l’image :",
         "caption": "table basse OPALE",
@@ -110,19 +110,19 @@
         "a4"
       ],
       "settings": {
-        "eyebrow": "Les espaces",
-        "heading": "Entrer",
-        "heading_em": "par la pièce.",
-        "text": "Quatre espaces, et le nombre de pièces disponibles dans chacun, mis à jour avec le catalogue."
+        "eyebrow": "",
+        "heading": "Par pièce",
+        "heading_em": "",
+        "text": ""
       }
     },
     "selection": {
       "type": "curated",
       "settings": {
-        "eyebrow": "La sélection",
-        "heading": "Cinq pièces,",
-        "heading_em": "pour commencer.",
-        "text": "Un salon d’angle, un canapé, un fauteuil, une table basse et un lit : chacun vendu séparément, à son propre prix.",
+        "eyebrow": "",
+        "heading": "Une pièce par famille",
+        "heading_em": "",
+        "text": "Un salon d’angle, un canapé, un fauteuil, une table basse et un lit.",
         "products": [
           "salon-karen",
           "canape-moon-4-places",
@@ -180,17 +180,18 @@
         "image": "shopify://shop_images/site-16463_1.jpg",
         "caption": "table d’appoint MOON",
         "caption_link": "shopify://products/table-appoint-moon"
-      }
+      },
+      "disabled": true
     },
     "spotlight": {
       "type": "spotlight",
       "settings": {
         "product": "table-basse-enzo-100cm",
         "image": "shopify://shop_images/site-16422_2.jpg",
-        "eyebrow": "Pièce à la une",
+        "eyebrow": "",
         "text": "",
-        "cta_label": "Voir la pièce",
-        "plate_caption": "La pièce, sur fond blanc"
+        "cta_label": "Voir la fiche",
+        "plate_caption": "Photo produit"
       }
     },
     "promos": {
@@ -199,7 +200,7 @@
         "t1": {
           "type": "tab",
           "settings": {
-            "label": "Prix en cours",
+            "label": "Remises",
             "products": [
               "salon-orlando",
               "evora-3-places",
@@ -219,8 +220,8 @@
         "t1"
       ],
       "settings": {
-        "eyebrow": "Prix en cours",
-        "heading": "Les remises du moment",
+        "eyebrow": "",
+        "heading": "En remise en ce moment",
         "limit": 10
       }
     },
@@ -229,13 +230,13 @@
       "settings": {
         "image": "shopify://shop_images/site-16047_4.jpg",
         "caption": "Le showroom MISOFA, Californie",
-        "eyebrow": "Showroom · Casablanca",
-        "heading": "Voir, toucher,",
-        "heading_em": "puis choisir.",
-        "text": "<p>Les pièces exposées au showroom de Californie se découvrent sur place, avec l’équipe MISOFA.</p>",
-        "cta_label": "Préparer la visite",
+        "eyebrow": "Showroom",
+        "heading": "Venir au showroom",
+        "heading_em": "",
+        "text": "<p>Pour voir les pièces exposées et poser vos questions à l’équipe MISOFA avant de commander.</p>",
+        "cta_label": "Plan d’accès et horaires",
         "cta_link": "shopify://pages/showroom",
-        "wa_label": "Écrire sur WhatsApp",
+        "wa_label": "WhatsApp",
         "whatsapp_topic": "votre showroom et vos collections."
       }
     },
@@ -274,8 +275,8 @@
         "r1": {
           "type": "range",
           "settings": {
-            "heading": "La table ZENITH ronde, en cinq diamètres",
-            "note": "Le diamètre de la table photographiée n’est pas indiqué : comparez les cotes avant de choisir.",
+            "heading": "La table ZENITH ronde existe en cinq diamètres",
+            "note": "Le diamètre de la table photographiée n’est pas précisé.",
             "products": [
               "table-a-manger-zenith-110",
               "table-a-manger-zenith-120",
@@ -294,9 +295,9 @@
         "l3"
       ],
       "settings": {
-        "eyebrow": "Au showroom",
+        "eyebrow": "Vu au showroom",
         "heading": "Autour de la table",
-        "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom de Californie.</p>",
+        "text": "<p>La table ronde ZENITH et les chaises CLARA, installées ensemble au showroom.</p>",
         "image": "shopify://shop_images/site-15591_3.jpg",
         "label_scene": "Sur la photo",
         "show_note": true

@@ -28,14 +28,12 @@
   {%- assign body_font = settings.type_body_font -%}
   {%- assign body_font_medium = body_font | font_modify: 'weight', '500' -%}
   {%- assign body_font_semibold = body_font | font_modify: 'weight', '600' -%}
-  {%- assign heading_font_medium = heading_font | font_modify: 'weight', '500' -%}
-  {%- assign heading_font_italic = heading_font | font_modify: 'style', 'italic' -%}
+  {%- assign heading_font_medium = heading_font | font_modify: 'weight', '600' -%}
   {{ body_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
   {{ heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
   <style>
     {{ heading_font | font_face: font_display: 'swap' }}
     {{ heading_font_medium | font_face: font_display: 'swap' }}
-    {{ heading_font_italic | font_face: font_display: 'swap' }}
     {{ body_font | font_face: font_display: 'swap' }}
     {{ body_font_medium | font_face: font_display: 'swap' }}
     {{ body_font_semibold | font_face: font_display: 'swap' }}
@@ -68,6 +66,7 @@
   {{ 'misofa.css' | asset_url | stylesheet_tag }}
   {{ 'misofa-arcade.css' | asset_url | stylesheet_tag }}
   {{ 'misofa-atelier.css' | asset_url | stylesheet_tag }}
+  {{ 'misofa-signature.css' | asset_url | stylesheet_tag }}
   <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
   <script src="{{ 'misofa.js' | asset_url }}" defer></script>
   {{ content_for_header }}

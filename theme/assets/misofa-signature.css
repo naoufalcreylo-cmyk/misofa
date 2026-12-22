@@ -1,0 +1,94 @@
+/* MISOFA — « Signature » (quatrième étape, décembre 2026)
+   Loaded last. A new typographic identity replaces the Instrument Serif / Instrument Sans pair:
+   - Bricolage Grotesque 500 (600 for accents): large titles, collection titles, product names. A contemporary grotesque
+     with ink traps and slightly irregular, drawn details: warm and distinctive without the fragile high-contrast serif.
+   - Figtree 400 / 500 / 600: text, prices, buttons, navigation. Geometric but open, very legible at small sizes.
+   No italics, little uppercase, tracking kept for nothing but the tiny labels that need it. */
+
+:root{
+  --fs-mega:calc(clamp(2.6rem,1.4rem + 4.6vw,6.25rem) * var(--head-scale,1));
+  --fs-display:calc(clamp(2.1rem,1.35rem + 2.8vw,4.25rem) * var(--head-scale,1));
+  --fs-h2:calc(clamp(1.75rem,1.25rem + 1.8vw,3rem) * var(--head-scale,1));
+  --track-tight:-.032em;
+  --track-head:-.022em;
+}
+
+/* ---------- One heading voice ---------- */
+.display,.h2,.page-title,.buy__title,.drawer__title,.specs__title,.facet__title,.coll__title,.ftr__statement,
+.ha__title,.arc__title,.sb__title,.sp__title,.shb__title,.pscene__title,.cban__title,.pdet__title,.gtile__title,.arc__name,
+.mega__heading,.mnav__top,.sizes__title,.sb__pt-title,.pr__item-title,.fp-link__title,.rte h2,.rte h3,.shopify-policy__title h1{
+  font-family:var(--f-head);font-weight:500;letter-spacing:var(--track-head);font-style:normal}
+.h2 em,.ha__title em,.arc__title em,.sb__title em,.sp__title em,.shb__title em,.pscene__title em,.cban__title em{font-style:normal;letter-spacing:inherit}
+.ha__title,.cban__title,.sp__title,.page-title{letter-spacing:var(--track-tight);line-height:.98}
+.h2{line-height:1.02}
+.ftr__statement{font-size:clamp(1.25rem,1rem + .8vw,1.75rem);line-height:1.2}
+.ftr__mark{font-weight:600;letter-spacing:-.05em}
+
+/* opening: second line set in the same face, lighter in tone, not italic */
+.ha__title{font-size:var(--fs-mega);max-width:13ch;text-wrap:balance}
+.ha__title em{display:block;font-weight:400;opacity:.86}
+.ha__lead{font-size:clamp(1rem,.95rem + .25vw,1.1875rem);line-height:1.5;max-width:40ch}
+.ha__eyebrow{font-size:.9375rem;font-weight:600}
+.ha__link{font-size:.9375rem;font-weight:600}
+@media (max-width:749px){.ha__title{font-size:clamp(2.35rem,1.5rem + 5.5vw,3rem);line-height:1}}
+/* legibility on the photo without darkening it all: a soft local shade behind the text column */
+.ha::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 90% at 0% 100%,rgba(18,12,8,.55) 0%,rgba(18,12,8,.18) 45%,rgba(18,12,8,0) 70%)}
+.ha__inner{position:relative;z-index:1}
+
+/* ---------- Labels: sentence case, natural reading ---------- */
+.btn,.btn[disabled],.link-arrow,.nav__top,.mega__all,.eyebrow,.cban__kicker,.cote,.toolbar__count,.sp__type,.card__type,.card__flag,
+.ha__eyebrow,.ha__link,.sb__pt-link,.shb__facts dt,.foot__title,.ftr__title,.hdr__search-label,.mnav__heading,.disclosure summary,
+.showroom__label,.loc__row dt,.hb__label,.index__type,.hc__fact dt,.mega__heading{text-transform:none;letter-spacing:0}
+.btn{font-family:var(--f-body);font-weight:600;font-size:.9375rem;min-height:52px;padding:0 26px}
+.btn--s{font-size:.875rem;min-height:44px}
+.link-arrow{font-size:.9375rem;font-weight:500}
+.eyebrow{font-size:.875rem;font-weight:600;gap:10px;margin-bottom:12px}
+.eyebrow::before{width:14px}
+.cban__kicker,.toolbar__count{font-size:.875rem;font-weight:500}
+.cote,.foot__title,.shb__facts dt,.ftr__title,.loc__row dt{font-size:.8125rem;font-weight:600}
+.disclosure summary{font-weight:600;font-size:.9375rem}
+
+/* ---------- Navigation ---------- */
+@media (min-width:1024px){
+  .nav__top{font-family:var(--f-body);font-size:.9375rem;font-weight:500;padding:0 10px}
+  .nav__top--secondary{font-weight:400;font-size:.9375rem}
+}
+@media (min-width:1024px) and (max-width:1365px){.nav__top{padding:0 7px;font-size:.875rem}}
+.mnav__top{font-size:1.5rem}
+.mega__heading{font-size:1.0625rem;font-weight:600;color:var(--c-fg)}
+.mega__link{font-size:.9375rem}
+
+/* ---------- Product cards ---------- */
+.card__body{padding-top:14px;gap:4px}
+.card__type{order:0;font-size:.8125rem;color:var(--c-muted)}
+.card__title{font-family:var(--f-head);font-weight:500;font-size:1.1875rem;line-height:1.2;letter-spacing:-.012em;text-wrap:pretty;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+@media (max-width:749px){.grid .card__title,.cur__grid .card__title,.card__title{font-size:1.0625rem}}
+.cur__lead .card__title{font-size:clamp(1.5rem,1.1rem + 1vw,2rem)}
+.card__meta{font-size:.875rem;color:var(--c-muted)}
+.card__link:hover .card__title,.card__link:focus-visible .card__title{color:var(--c-fg);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.card__flag{font-size:.75rem;font-weight:600}
+
+/* prices: Figtree, tabular, the real reduction as a small outlined mark */
+.price{align-items:baseline;gap:2px 8px}
+.price__now{font-family:var(--f-body);font-weight:600;font-size:1rem;letter-spacing:0;font-variant-numeric:tabular-nums}
+.price__was{font-size:.875rem}
+.price__pct{display:inline-flex;align-items:center;min-height:20px;padding:0 6px;border:1px solid currentColor;font-size:.75rem;font-weight:600;letter-spacing:0;line-height:1}
+
+/* ---------- Product page ---------- */
+.buy__title{font-size:clamp(1.9rem,1.3rem + 1.7vw,2.75rem);line-height:1.05;letter-spacing:var(--track-tight);text-wrap:balance}
+.buy__price .price__now,.buy .price__now{font-size:1.5rem}
+.buy__dims{font-size:1rem;color:var(--c-fg)}
+.specs__title{font-size:1.375rem}
+.pdp-showroom{padding-block:14px}
+.pdp-showroom__title{font-weight:600}
+
+/* ---------- Collections ---------- */
+.cban__title{font-size:var(--fs-display)}
+.cnav__label{font-size:.9375rem}
+.cnav__thumb--all{font-family:var(--f-head);font-weight:500}
+.chip{font-weight:500}
+
+/* ---------- Spaces ---------- */
+.arc__name{font-size:clamp(1.375rem,1.1rem + .8vw,1.875rem);line-height:1.05}
+.arc__num{letter-spacing:0;font-weight:600}

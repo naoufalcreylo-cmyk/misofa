@@ -24,7 +24,10 @@
         "showroom": {
           "type": "showroom",
           "settings": {
-            "link": "shopify://pages/showroom"
+            "link": "shopify://pages/showroom",
+            "heading": "Showroom MISOFA, Californie",
+            "text": "Ouvert tous les jours, à Casablanca.",
+            "link_label": "Adresse et horaires"
           }
         },
         "specs": {
@@ -91,9 +94,9 @@
     "scene": {
       "type": "product-scene",
       "settings": {
-        "eyebrow": "Dans un intérieur",
-        "heading": "Imaginer",
-        "heading_em": "la pièce.",
+        "eyebrow": "",
+        "heading": "Vu dans un intérieur",
+        "heading_em": "",
         "family_label": "Voir la collection"
       },
       "blocks": {
@@ -102,7 +105,7 @@
           "settings": {
             "types": "Salons d’angle\nSalons en U\nCanapés\nFauteuils & poufs",
             "image": "shopify://shop_images/site-16595_1.jpg",
-            "text": "Un salon se compose avec ce qui l’entoure : table basse, tapis, lumière.",
+            "text": "",
             "caption": "table basse FYONA",
             "link": "shopify://products/table-basse-fyona-155x100cm"
           }
@@ -112,7 +115,7 @@
           "settings": {
             "types": "Tables basses",
             "image": "shopify://shop_images/site-16422_2.jpg",
-            "text": "Une table basse se choisit à la hauteur de l’assise et à la place laissée autour.",
+            "text": "",
             "caption": "table basse ENZO",
             "link": "shopify://products/table-basse-enzo-100cm"
           }
@@ -122,7 +125,7 @@
           "settings": {
             "types": "Tables d’appoint",
             "image": "shopify://shop_images/site-16463_1.jpg",
-            "text": "À côté d’un fauteuil ou au bout d’un canapé.",
+            "text": "",
             "caption": "table d’appoint MOON",
             "link": "shopify://products/table-appoint-moon"
           }
@@ -132,7 +135,7 @@
           "settings": {
             "types": "Tables à manger\nChaises\nBuffets",
             "image": "shopify://shop_images/site-15591_3.jpg",
-            "text": "Une table, ses chaises et l’espace pour circuler autour.",
+            "text": "",
             "caption": "table ZENITH, chaises CLARA"
           }
         },
@@ -141,7 +144,7 @@
           "settings": {
             "types": "Lits\nTables de chevet",
             "image": "shopify://shop_images/site-16395_1.jpg",
-            "text": "Un lit, ses chevets et la lumière du soir.",
+            "text": "",
             "caption": "chevet LUXIO",
             "link": "shopify://products/chevet-luxio"
           }
@@ -151,7 +154,7 @@
           "settings": {
             "types": "Bibliothèques\nArmoires\nConsoles",
             "image": "shopify://shop_images/site-15904_2.jpg",
-            "text": "Des rangements ouverts ou fermés, contre un mur ou au milieu de la pièce.",
+            "text": "",
             "caption": "bibliothèque BO-DAD",
             "link": "shopify://products/bibliotheque-bo-dad"
           }
@@ -161,7 +164,7 @@
           "settings": {
             "types": "Meubles TV",
             "image": "shopify://shop_images/site-15922_2.jpg",
-            "text": "Sous l’écran, à la largeur du mur.",
+            "text": "",
             "caption": "meuble TV ABELIA",
             "link": "shopify://products/meuble-tv-abelia"
           }
@@ -183,9 +186,9 @@
         "eyebrow": "",
         "heading": "En détail",
         "show_footprint": false,
-        "zoom_label": "Gros plan sur la matière",
+        "zoom_label": "Gros plan",
         "plan_label": "Plan coté, cotes en centimètres",
-        "angle_label": "La pièce, sous un autre angle",
+        "angle_label": "Autre angle",
         "show_plan": false
       }
     }

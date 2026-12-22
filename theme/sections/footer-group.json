@@ -5,13 +5,38 @@
     "footer": {
       "type": "footer",
       "blocks": {
-        "shop": { "type": "menu", "settings": { "title": "Boutique", "menu": "footer" } },
-        "service": { "type": "menu", "settings": { "title": "MISOFA", "menu": "footer-service" } },
-        "contact": { "type": "contact", "settings": { "title": "Showroom" } }
+        "shop": {
+          "type": "menu",
+          "settings": {
+            "title": "Boutique",
+            "menu": "footer"
+          }
+        },
+        "service": {
+          "type": "menu",
+          "settings": {
+            "title": "MISOFA",
+            "menu": "footer-service"
+          }
+        },
+        "contact": {
+          "type": "contact",
+          "settings": {
+            "title": "Showroom"
+          }
+        }
       },
-      "block_order": ["shop", "service", "contact"],
-      "settings": { "statement": "Mobilier contemporain, présenté en ligne et au showroom de Casablanca." }
+      "block_order": [
+        "shop",
+        "service",
+        "contact"
+      ],
+      "settings": {
+        "statement": "Salons, tables, lits et rangements. En ligne, et au showroom de Californie à Casablanca."
+      }
     }
   },
-  "order": ["footer"]
+  "order": [
+    "footer"
+  ]
 }
