@@ -238,12 +238,76 @@
         "wa_label": "Écrire sur WhatsApp",
         "whatsapp_topic": "votre showroom et vos collections."
       }
+    },
+    "room": {
+      "type": "shop-the-room",
+      "blocks": {
+        "h2": {
+          "type": "hotspot",
+          "settings": {
+            "product": "chaise-clara",
+            "x": 47,
+            "y": 80
+          }
+        },
+        "l1": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables-a-manger",
+            "label": "Tables à manger"
+          }
+        },
+        "l2": {
+          "type": "collection",
+          "settings": {
+            "collection": "chaises",
+            "label": "Chaises"
+          }
+        },
+        "l3": {
+          "type": "collection",
+          "settings": {
+            "collection": "buffets",
+            "label": "Buffets"
+          }
+        },
+        "r1": {
+          "type": "range",
+          "settings": {
+            "heading": "La table ZENITH ronde, en cinq diamètres",
+            "note": "Le diamètre de la table photographiée n’est pas indiqué : comparez les cotes avant de choisir.",
+            "products": [
+              "table-a-manger-zenith-110",
+              "table-a-manger-zenith-120",
+              "table-a-manger-zenith-130",
+              "table-a-manger-zenith-140",
+              "table-a-manger-zenith-145"
+            ]
+          }
+        }
+      },
+      "block_order": [
+        "h2",
+        "r1",
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "settings": {
+        "eyebrow": "Au showroom",
+        "heading": "Autour de la table",
+        "text": "<p>Une table ronde ZENITH et des chaises CLARA, photographiées ensemble au showroom de Californie.</p>",
+        "image": "shopify://shop_images/site-15591_3.jpg",
+        "label_scene": "Sur la photo",
+        "show_note": true
+      }
     }
   },
   "order": [
     "hero",
     "spaces",
     "selection",
+    "room",
     "scene",
     "spotlight",
     "promos",

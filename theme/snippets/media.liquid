@@ -6,7 +6,7 @@
   {%- assign _w = widths | default: '360, 540, 720, 900, 1100, 1300, 1600' -%}
   {%- assign _alt = alt | default: image.alt | default: '' -%}
   {%- if priority -%}
-    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: 'eager', fetchpriority: 'high' }}
+    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: 'eager', fetchpriority: 'high', preload: true }}
   {%- else -%}
     {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: loading | default: 'lazy' }}
   {%- endif -%}

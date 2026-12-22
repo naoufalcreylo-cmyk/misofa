@@ -1,0 +1,107 @@
+{%- comment -%}
+  « En détail » (product page, refonte « Atelier »). Built only from the product's own media, so it stays faithful: the close-up
+  (file name or alt text containing « zoom », « detail » or « détail ») beside another real view of the piece (or, as an option,
+  its dimension drawing), and optionally the footprint drawn to scale. Each image opens the zoom of the product gallery.
+  Nothing is shown when the product has no close-up.
+{%- endcomment -%}
+{%- liquid
+  assign zoom_m = nil
+  assign plan_m = nil
+  for m in product.media
+    assign probe = m.preview_image.src | append: ' ' | append: m.alt | downcase
+    if zoom_m == nil
+      if probe contains 'zoom' or probe contains 'detail' or probe contains 'détail'
+        assign zoom_m = m
+        assign zoom_i = forloop.index0
+      endif
+    endif
+    if plan_m == nil
+      if probe contains 'dimension' or probe contains 'plan-cote' or probe contains 'plan coté'
+        assign plan_m = m
+        assign plan_i = forloop.index0
+      endif
+    endif
+  endfor
+  comment
+    Second picture: another real angle of the piece (not the first view, not the close-up, not the drawing), unless the plan is wanted.
+  endcomment
+  assign side_m = nil
+  if section.settings.show_plan and plan_m
+    assign side_m = plan_m
+    assign side_i = plan_i
+    assign side_label = section.settings.plan_label
+  else
+    for m in product.media
+      if forloop.first or m.media_type != 'image'
+        continue
+      endif
+      assign probe = m.preview_image.src | append: ' ' | append: m.alt | downcase
+      if probe contains 'zoom' or probe contains 'detail' or probe contains 'détail' or probe contains 'dimension' or probe contains 'plan'
+        continue
+      endif
+      assign side_m = m
+      assign side_i = forloop.index0
+      break
+    endfor
+    assign side_label = section.settings.angle_label
+  endif
+  assign current = product.selected_or_first_available_variant
+  assign fp_value = product.metafields.misofa.dimensions.value
+  for o in product.options
+    if o == 'Dimensions'
+      assign fp_value = current.options[forloop.index0]
+    endif
+  endfor
+  assign fp_shape = 'rect'
+  if product.type contains 'angle' or product.type contains 'en U'
+    assign fp_shape = 'bbox'
+  endif
+  assign model = product.metafields.misofa.modele.value | default: product.title
+-%}
+{%- if zoom_m -%}
+<section class="section pdet" aria-labelledby="pdet-{{ section.id }}">
+  <div class="wrap">
+    <div class="pdet__head">
+      <p class="eyebrow">{{ section.settings.eyebrow | default: model }}</p>
+      <h2 class="h2 pdet__title" id="pdet-{{ section.id }}">{{ section.settings.heading }}</h2>
+    </div>
+    <div class="pdet__grid{% if side_m == nil %} pdet__grid--one{% endif %}">
+      {%- if zoom_m -%}
+        <figure class="pdet__zoom">
+          <button class="pdet__btn" type="button" data-zoom-proxy="{{ zoom_i }}" aria-label="{{ section.settings.zoom_label | escape }} — {{ 'product.zoom' | t }}">
+            {{ zoom_m.preview_image | image_url: width: 1400 | image_tag: widths: '600, 900, 1200, 1400', sizes: '(min-width: 1024px) 58vw, 100vw', class: 'pdet__img', alt: section.settings.zoom_label, loading: 'lazy' }}
+          </button>
+          <figcaption class="pdet__cap">{{ section.settings.zoom_label }}</figcaption>
+        </figure>
+      {%- endif -%}
+      <div class="pdet__side">
+        {%- if side_m -%}
+          <figure class="pdet__plan">
+            <button class="pdet__btn pdet__btn--plan" type="button" data-zoom-proxy="{{ side_i }}" aria-label="{{ side_label | escape }} — {{ 'product.zoom' | t }}">
+              {{ side_m.preview_image | image_url: width: 900 | image_tag: widths: '450, 700, 900', sizes: '(min-width: 1024px) 34vw, 92vw', class: 'pdet__plan-img', alt: side_label, loading: 'lazy' }}
+            </button>
+            <figcaption class="pdet__cap">{{ side_label }}</figcaption>
+          </figure>
+        {%- endif -%}
+        {%- if fp_value != blank and section.settings.show_footprint -%}{% render 'footprint', value: fp_value, shape: fp_shape, id: section.id %}{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "En détail",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre (vide : nom de la pièce)" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "En détail" },
+    { "type": "checkbox", "id": "show_footprint", "label": "Répéter l’emprise au sol", "default": false, "info": "À activer si le bloc « Emprise au sol » n’est pas dans le panneau d’achat." },
+    { "type": "text", "id": "zoom_label", "label": "Légende du gros plan", "default": "Gros plan sur la matière" },
+    { "type": "text", "id": "angle_label", "label": "Légende de l’autre vue", "default": "La pièce, sous un autre angle" },
+    { "type": "checkbox", "id": "show_plan", "label": "Montrer le plan coté au lieu d’une autre vue", "default": false, "info": "Le plan coté figure déjà dans la galerie et le panneau d’achat." },
+    { "type": "text", "id": "plan_label", "label": "Légende du plan", "default": "Plan coté, cotes en centimètres" },
+    { "type": "paragraph", "content": "Images reprises des médias du produit : gros plan (nom de fichier contenant « zoom » ou « detail ») et plan coté (« dimension » ou « plan »)." }
+  ]
+}
+{% endschema %}

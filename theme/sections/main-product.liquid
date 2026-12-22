@@ -201,6 +201,21 @@
                 {%- if mf.finition.value != blank -%}<div class="specs__row"><dt>{{ 'product.finish' | t }}</dt><dd>{{ mf.finition.value }}</dd></div>{%- endif -%}
               </dl>
             </div>
+          {%- when 'footprint' -%}
+            {%- liquid
+              assign fp_value = mf.dimensions.value
+              if dim_option_index != nil
+                assign fp_value = current.options[dim_option_index]
+              endif
+              assign fp_shape = 'rect'
+              if product.type contains 'angle' or product.type contains 'en U'
+                assign fp_shape = 'bbox'
+              endif
+            -%}
+            {%- capture fp_html -%}{%- if fp_value != blank -%}{% render 'footprint', value: fp_value, shape: fp_shape, id: section.id %}{%- endif -%}{%- endcapture -%}
+            {%- if fp_html != blank -%}
+              <div class="buy__foot" {{ block.shopify_attributes }} data-footprint>{{ fp_html }}</div>
+            {%- endif -%}
           {%- when 'plan' -%}
             {%- comment -%} The dimension drawing that comes with the product photos (file name or alt text containing « dimension » or « plan »). Shown only when one exists. {%- endcomment -%}
             {%- assign plan = nil -%}
@@ -310,6 +325,7 @@
       { "type": "url", "id": "link", "label": "Lien" }
     ] },
     { "type": "specs", "name": "Caractéristiques", "limit": 1, "settings": [ { "type": "paragraph", "content": "Lignes alimentées par l’option « Dimensions » et les métachamps misofa.* ; une ligne vide n’est jamais affichée." } ] },
+    { "type": "footprint", "name": "Emprise au sol", "limit": 1, "settings": [ { "type": "paragraph", "content": "Dessin à l’échelle d’après l’option « Dimensions » (largeur × profondeur). Masqué si deux cotes ne sont pas disponibles." } ] },
     { "type": "plan", "name": "Plan coté", "limit": 1, "settings": [ { "type": "text", "id": "heading", "label": "Titre", "default": "Plan coté" }, { "type": "text", "id": "note", "label": "Note", "default": "Cotes communiquées par MISOFA, en centimètres." } ] },
     { "type": "description", "name": "Description", "limit": 1, "settings": [ { "type": "checkbox", "id": "open", "label": "Ouverte par défaut", "default": false } ] },
     { "type": "care", "name": "Entretien", "limit": 1 },

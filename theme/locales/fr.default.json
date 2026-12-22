@@ -33,7 +33,10 @@
     "models": {
       "one": "{{ count }} modèle",
       "other": "{{ count }} modèles"
-    }
+    },
+    "caption_staged": "Mise en scène",
+    "caption_showroom": "Au showroom",
+    "caption_photo": "En photo"
   },
   "header": {
     "open_menu": "Ouvrir le menu",
@@ -133,7 +136,16 @@
     "taxes_included": "TTC",
     "price_note": "Prix TTC",
     "from_price": "À partir de {{ price }}",
-    "sold_separately": "Chaque pièce est vendue séparément, à son propre prix."
+    "sold_separately": "Chaque pièce est vendue séparément, à son propre prix.",
+    "footprint": "Emprise au sol, à l’échelle",
+    "footprint_note": "Vue de dessus, d’après les cotes communiquées par MISOFA.",
+    "footprint_bbox": "Rectangle extérieur : la forme exacte de l’angle n’est pas dessinée.",
+    "footprint_label": "Emprise au sol : {{ w }} cm sur {{ d }} cm",
+    "footprint_grid": "1 carreau = 50 cm",
+    "footprint_height": "hauteur {{ h }} cm",
+    "details_heading": "En détail",
+    "all_views": "Toutes les vues",
+    "view_n": "Vue {{ n }}"
   },
   "cart": {
     "title": "Panier",

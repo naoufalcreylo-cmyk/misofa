@@ -1,0 +1,69 @@
+{%- comment -%}
+  « Emprise au sol » (refonte « Atelier »): the piece seen from above, drawn to scale from its real dimensions, on a 50 cm grid,
+  with dimension lines. Params: value (dimension text, e.g. "160*100 CM", "242 × 314 cm", "302 × 226,5 × 83 cm"), shape ('rect' or
+  'bbox' for corner and U sofas, where only the outer rectangle is known), id (unique suffix).
+  Renders nothing unless two numbers are found. Nothing is invented: only the two first figures are drawn; a third is shown as height.
+{%- endcomment -%}
+{%- liquid
+  assign raw = value | downcase | replace: 'cm', '' | replace: '×', 'x' | replace: '*', 'x' | replace: ',', '.' | replace: ' ', ''
+  assign parts = raw | split: 'x'
+  assign fw = 0
+  assign fd = 0
+  assign fh = 0
+  if parts.size >= 2
+    assign fw = parts[0] | times: 1.0
+    assign fd = parts[1] | times: 1.0
+  endif
+  if parts.size >= 3
+    assign fh = parts[2] | times: 1.0
+  endif
+-%}
+{%- if fw > 20 and fd > 20 and fw < 1200 and fd < 1200 -%}
+  {%- liquid
+    assign big = fw
+    if fd > big
+      assign big = fd
+    endif
+    assign pad = big | times: 0.22 | round
+    assign vbw = fw | plus: pad | plus: pad | plus: pad
+    assign vbh = fd | plus: pad | plus: pad | plus: pad
+    assign fs = big | divided_by: 11.0 | round: 1
+    assign tick = fs | times: 0.5
+    assign x0 = pad | times: 1.5
+    assign y0 = pad | times: 1.5
+    assign x1 = x0 | plus: fw
+    assign y1 = y0 | plus: fd
+    assign ly = y0 | minus: fs
+    assign lx = x1 | plus: fs
+    assign mx = fw | divided_by: 2.0 | plus: x0
+    assign my = fd | divided_by: 2.0 | plus: y0
+    assign ty = ly | minus: tick
+    assign tx = lx | plus: tick
+    assign uid = id | default: 'fp'
+    assign fw_t = fw | round: 1 | remove: '.0' | replace: '.', ','
+    assign fd_t = fd | round: 1 | remove: '.0' | replace: '.', ','
+    assign fh_t = fh | round: 1 | remove: '.0' | replace: '.', ','
+  -%}
+  <figure class="foot">
+    <figcaption class="foot__head">
+      <span class="foot__title">{{ 'product.footprint' | t }}</span>
+      <span class="foot__note">{%- if shape == 'bbox' -%}{{ 'product.footprint_bbox' | t }}{%- else -%}{{ 'product.footprint_note' | t }}{%- endif -%}</span>
+    </figcaption>
+    <svg class="foot__svg" viewBox="0 0 {{ vbw }} {{ vbh }}" role="img" aria-label="{{ 'product.footprint_label' | t: w: fw_t, d: fd_t }}">
+      <defs><pattern id="grid-{{ uid }}" width="50" height="50" patternUnits="userSpaceOnUse" x="{{ x0 }}" y="{{ y0 }}"><path d="M50 0H0V50" fill="none" class="foot__grid"/></pattern></defs>
+      <rect x="0" y="0" width="{{ vbw }}" height="{{ vbh }}" fill="url(#grid-{{ uid }})"/>
+      <rect class="foot__shape{% if shape == 'bbox' %} foot__shape--bbox{% endif %}" x="{{ x0 }}" y="{{ y0 }}" width="{{ fw }}" height="{{ fd }}"/>
+      <g class="foot__cote">
+        <line x1="{{ x0 }}" y1="{{ ly }}" x2="{{ x1 }}" y2="{{ ly }}"/>
+        <line x1="{{ x0 }}" y1="{{ ly | minus: tick }}" x2="{{ x0 }}" y2="{{ ly | plus: tick }}"/>
+        <line x1="{{ x1 }}" y1="{{ ly | minus: tick }}" x2="{{ x1 }}" y2="{{ ly | plus: tick }}"/>
+        <line x1="{{ lx }}" y1="{{ y0 }}" x2="{{ lx }}" y2="{{ y1 }}"/>
+        <line x1="{{ lx | minus: tick }}" y1="{{ y0 }}" x2="{{ lx | plus: tick }}" y2="{{ y0 }}"/>
+        <line x1="{{ lx | minus: tick }}" y1="{{ y1 }}" x2="{{ lx | plus: tick }}" y2="{{ y1 }}"/>
+      </g>
+      <text class="foot__label" x="{{ mx }}" y="{{ ty }}" text-anchor="middle" font-size="{{ fs }}">{{ fw_t }} cm</text>
+      <text class="foot__label" x="{{ tx }}" y="{{ my }}" text-anchor="middle" font-size="{{ fs }}" transform="rotate(90 {{ tx }} {{ my }})">{{ fd_t }} cm</text>
+    </svg>
+    <p class="foot__legend"><span class="foot__swatch" aria-hidden="true"></span>{{ 'product.footprint_grid' | t }}{% if fh > 0 %} · {{ 'product.footprint_height' | t: h: fh_t }}{% endif %}</p>
+  </figure>
+{%- endif -%}

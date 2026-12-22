@@ -48,7 +48,19 @@
               <button class="nav__top{% if link.active or link.child_active %} is-current{% endif %}" type="button" aria-expanded="false" aria-controls="mega-{{ forloop.index }}">
                 <span>{{ link.title }}</span>{% render 'icon', icon: 'chevron' %}
               </button>
-              <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}" id="mega-{{ forloop.index }}" hidden>
+              {%- liquid
+                assign mv = nil
+                assign key = link.title | downcase | strip
+                for b in section.blocks
+                  assign bk = b.settings.menu_title | downcase | strip
+                  if bk == key and b.settings.image != blank
+                    assign mv = b
+                    break
+                  endif
+                endfor
+              -%}
+              <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}{% if mv %} mega--visual{% endif %}" id="mega-{{ forloop.index }}" hidden>
+                <div class="mega__body"><div class="mega__main">
                 {%- if has_groups -%}
                   <div class="mega__groups">
                     {%- for child in link.links -%}
@@ -80,6 +92,14 @@
                   </ul>
                 {%- endif -%}
                 <a class="mega__all" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{% render 'view-all-label', link: link %}{% render 'icon', icon: 'arrow' %}</a>
+                </div>
+                {%- if mv -%}
+                  <a class="mega__visual" href="{{ mv.settings.link | default: link.url }}" {{ mv.shopify_attributes }} tabindex="-1" aria-hidden="true">
+                    {{ mv.settings.image | image_url: width: 640 | image_tag: widths: '320, 480, 640', sizes: '280px', class: 'mega__visual-img', alt: '', loading: 'lazy' }}
+                    {%- if mv.settings.caption != blank -%}<span class="mega__visual-cap">{{ mv.settings.caption }}</span>{%- endif -%}
+                  </a>
+                {%- endif -%}
+                </div>
               </div>
             </li>
           {%- else -%}
@@ -187,6 +207,14 @@
     { "type": "link_list", "id": "menu_secondary", "label": "Menu secondaire", "info": "Affiché après les rayons (ex. : Showroom, Contact). N’y mettre que des pages publiées." },
     { "type": "checkbox", "id": "overlay_home", "label": "En-tête transparent sur la photo d’ouverture (accueil)", "default": true, "info": "Seulement si la première section de l’accueil est « Ouverture immersive »." },
     { "type": "collection_list", "id": "search_suggestions", "label": "Familles proposées dans la recherche", "limit": 6 }
+  ],
+  "blocks": [
+    { "type": "mega_visual", "name": "Visuel du menu déroulant", "settings": [
+      { "type": "text", "id": "menu_title", "label": "Rayon (titre exact du lien du menu principal)", "info": "Ex. : Salon. Le visuel apparaît à droite de ce menu déroulant." },
+      { "type": "image_picker", "id": "image", "label": "Image", "info": "Photo réelle d’un produit en vente ou du showroom." },
+      { "type": "text", "id": "caption", "label": "Légende", "info": "Nommez la pièce visible seulement si elle est en vente." },
+      { "type": "url", "id": "link", "label": "Lien (vide : le rayon)" }
+    ] }
   ]
 }
 {% endschema %}

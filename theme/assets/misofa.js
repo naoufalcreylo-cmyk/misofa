@@ -514,4 +514,11 @@
     };
     links.forEach((a) => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); });
   });
+  /* ---------- « En détail »: images open the product gallery zoom ---------- */
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-zoom-proxy]');
+    if (!b) return;
+    const t = document.querySelector('[data-product] [data-zoom="' + b.dataset.zoomProxy + '"]');
+    if (t) { e.preventDefault(); t.click(); }
+  });
 })();

@@ -45,6 +45,10 @@
             "heading": "Plan coté",
             "note": "Cotes communiquées par MISOFA, en centimètres."
           }
+        },
+        "footprint": {
+          "type": "footprint",
+          "settings": {}
         }
       },
       "block_order": [
@@ -54,6 +58,7 @@
         "buy",
         "advice",
         "showroom",
+        "footprint",
         "specs",
         "plan",
         "description",
@@ -171,10 +176,23 @@
         "s6",
         "s7"
       ]
+    },
+    "details": {
+      "type": "product-details",
+      "settings": {
+        "eyebrow": "",
+        "heading": "En détail",
+        "show_footprint": false,
+        "zoom_label": "Gros plan sur la matière",
+        "plan_label": "Plan coté, cotes en centimètres",
+        "angle_label": "La pièce, sous un autre angle",
+        "show_plan": false
+      }
     }
   },
   "order": [
     "main",
+    "details",
     "scene",
     "complements",
     "recos"

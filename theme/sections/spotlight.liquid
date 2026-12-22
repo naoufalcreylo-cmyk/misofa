@@ -35,6 +35,7 @@
       <div class="sp__actions">
         <a class="btn btn--solid" href="{{ p.url }}">{{ s.cta_label | default: 'Voir la pièce' }}</a>
       </div>
+      {%- if s.show_footprint and dim and dim.values.size == 1 -%}<div class="sp__foot">{% render 'footprint', value: dim.values.first, id: section.id %}</div>{%- endif -%}
       {%- if s.image != blank and p.featured_image -%}
         <a class="sp__plate" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
           {{ p.featured_image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 1024px) 16vw, 40vw', class: 'sp__plate-img', alt: '', loading: 'lazy' }}
@@ -55,7 +56,8 @@
     { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Pièce à la une" },
     { "type": "richtext", "id": "text", "label": "Texte (facultatif)", "info": "Uniquement des informations confirmées sur la pièce." },
     { "type": "text", "id": "cta_label", "label": "Bouton", "default": "Voir la pièce" },
-    { "type": "text", "id": "plate_caption", "label": "Légende de la photo produit", "default": "La pièce, sur fond blanc" }
+    { "type": "text", "id": "plate_caption", "label": "Légende de la photo produit", "default": "La pièce, sur fond blanc" },
+    { "type": "checkbox", "id": "show_footprint", "label": "Afficher l’emprise au sol", "default": true, "info": "Seulement si la dimension contient largeur et profondeur (ex. 160*100 CM)." }
   ],
   "presets": [ { "name": "Pièce à la une" } ]
 }

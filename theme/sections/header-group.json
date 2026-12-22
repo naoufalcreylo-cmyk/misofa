@@ -22,7 +22,51 @@
           "buffets",
           "consoles"
         ]
-      }
+      },
+      "blocks": {
+        "mv1": {
+          "type": "mega_visual",
+          "settings": {
+            "menu_title": "Salon",
+            "image": "shopify://shop_images/site-15686_1.jpg",
+            "caption": "Salon ORLANDO, au showroom",
+            "link": "/products/salon-orlando"
+          }
+        },
+        "mv2": {
+          "type": "mega_visual",
+          "settings": {
+            "menu_title": "Salle à manger",
+            "image": "shopify://shop_images/site-15591_3.jpg",
+            "caption": "Table ZENITH et chaises CLARA, au showroom",
+            "link": "/collections/tables-a-manger"
+          }
+        },
+        "mv3": {
+          "type": "mega_visual",
+          "settings": {
+            "menu_title": "Chambre",
+            "image": "shopify://shop_images/site-16195_2.jpg",
+            "caption": "Lit CLOUD",
+            "link": "/products/lit-cloud-160x200"
+          }
+        },
+        "mv4": {
+          "type": "mega_visual",
+          "settings": {
+            "menu_title": "Rangements",
+            "image": "shopify://shop_images/site-15904_2.jpg",
+            "caption": "Bibliothèque BO-DAD",
+            "link": "/products/bibliotheque-bo-dad"
+          }
+        }
+      },
+      "block_order": [
+        "mv1",
+        "mv2",
+        "mv3",
+        "mv4"
+      ]
     }
   },
   "order": [
