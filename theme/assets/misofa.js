@@ -521,4 +521,74 @@
     const t = document.querySelector('[data-product] [data-zoom="' + b.dataset.zoomProxy + '"]');
     if (t) { e.preventDefault(); t.click(); }
   });
+
+  /* ---------- Home opening: up to four views that cross-fade ---------- */
+  const initHero = (ha) => {
+    if (ha.dataset.haReady) return;
+    ha.dataset.haReady = '1';
+    const pics = $$('[data-ha-pic]', ha);
+    const texts = $$('[data-ha-slide]', ha);
+    const dots = $$('[data-ha-dot]', ha);
+    const pauseBtn = $('[data-ha-pause]', ha);
+    const ctrl = $('[data-ha-ctrl]', ha);
+    if (texts.length < 2) return;
+    if (ctrl) ctrl.hidden = false;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const wait = Math.max(4000, parseInt(ha.dataset.interval, 10) || 7000);
+    let cur = 0, timer = null, userPaused = reduce.matches, held = false;
+    const go = (i) => {
+      cur = (i + texts.length) % texts.length;
+      texts.forEach((t, k) => {
+        const on = k === cur;
+        t.classList.toggle('is-active', on);
+        t.toggleAttribute('inert', !on);
+        if (on) t.removeAttribute('aria-hidden'); else t.setAttribute('aria-hidden', 'true');
+      });
+      pics.forEach((p, k) => {
+        p.classList.toggle('is-active', k === cur);
+        if (k === cur || k === (cur + 1) % pics.length) { const im = $('img', p); if (im) im.loading = 'eager'; }
+      });
+      dots.forEach((d, k) => { if (k === cur) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      restart();
+    };
+    const stop = () => { clearTimeout(timer); timer = null; ha.classList.remove('is-running'); };
+    const restart = () => {
+      stop();
+      if (userPaused || held || document.hidden) return;
+      ha.classList.add('is-running');
+      ha.style.setProperty('--ha-wait', wait + 'ms');
+      timer = setTimeout(() => go(cur + 1), wait);
+    };
+    const setPaused = (p) => {
+      userPaused = p;
+      ha.classList.toggle('is-paused', p);
+      if (pauseBtn) pauseBtn.setAttribute('aria-label', p ? pauseBtn.dataset.labelPlay : pauseBtn.dataset.labelPause);
+      restart();
+    };
+    setPaused(userPaused);
+    dots.forEach((d) => d.addEventListener('click', () => go(parseInt(d.dataset.haDot, 10))));
+    if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!userPaused));
+    ha.addEventListener('mouseenter', () => { held = true; restart(); });
+    ha.addEventListener('mouseleave', () => { held = false; restart(); });
+    ha.addEventListener('focusin', () => { held = true; restart(); });
+    ha.addEventListener('focusout', (e) => { if (!ha.contains(e.relatedTarget)) { held = false; restart(); } });
+    document.addEventListener('visibilitychange', restart);
+    let x0 = null, y0 = 0;
+    ha.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    ha.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) go(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    if (window.Shopify && Shopify.designMode) {
+      document.addEventListener('shopify:block:select', (e) => {
+        const i = texts.findIndex((t) => t.contains(e.target) || t === e.target);
+        if (i > -1) { held = true; go(i); }
+      });
+      document.addEventListener('shopify:block:deselect', () => { held = false; restart(); });
+    }
+  };
+  $$('[data-ha]').forEach(initHero);
+  document.addEventListener('shopify:section:load', (e) => $$('[data-ha]', e.target).forEach(initHero));
 })();

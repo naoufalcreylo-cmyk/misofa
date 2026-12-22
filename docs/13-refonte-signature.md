@@ -68,3 +68,34 @@ Tous les faits gardés sont vérifiés : l'adresse, les horaires (ouvert 7 jours
 Thèmes > « MISOFA — refonte 4 « Signature » (brouillon) » > Publier.
 
 Retour arrière : republier « Arcade » ou « Atelier ».
+
+## Retouches du 22/12 (après publication de « Signature »)
+
+Le propriétaire a publié « Signature » (169080979694). Ces retouches sont donc faites sur une copie non publiée :
+**« MISOFA — Signature + diaporama (brouillon) », id 169087795438**.
+Aperçu : https://yj06j9-ud.myshopify.com/?preview_theme_id=169087795438
+
+- **Ouverture en 4 vues.**
+  - La section `hero-arcade` accepte jusqu'à 3 blocs « Vue supplémentaire », soit 4 vues au total.
+  - Chaque vue a sa propre image, son texte, ses liens et sa légende.
+  - Fonctionnement :
+    - fondu automatique, durée réglable de 4 à 12 s (7 s par défaut) ;
+    - bouton pause et une barre par vue ;
+    - glisser au doigt sur téléphone ;
+    - pause au survol et au focus ;
+    - pas de défilement automatique si le visiteur demande moins d'animations ;
+    - sans JavaScript, seule la vue 1 s'affiche.
+  - Un seul `h1`. Les vues masquées sont `inert`, donc hors du lecteur d'écran et du clavier.
+- **Vues ajoutées.** Les photos ont été comparées aux fiches et ne sont pas celles de « Par pièce » :
+  - ZENITH 220 avec chaises CLARA (site-15603_2) ;
+  - chevet OSCAR hêtre (site-16371_1) ;
+  - buffet CALYRA (site-15944_1).
+- **Photo écartée.** Sur site-15922_2, le meuble TV ABELIA a un plateau en marbre, alors que la fiche montre un plateau en bois. Cette photo est aussi utilisée sur la page collection (meubles TV) et sur la fiche produit : à vérifier.
+- **Pied de page.** Le grand « MISOFA » en contour est supprimé ; le logo reste.
+- **Images.** Angles arrondis : variable `--r-img`, 14 px, ou 10 px sur téléphone. Le format 4:3 des cartes est conservé : en carré, les salons d'angle deviendraient trop petits. Le format reste réglable dans Réglages du thème → Cartes produit.
+- **Tests sur 169087795438 :**
+  - test du diaporama : 4 vues, défilement, pause, `inert`, 1 seul `h1`, pas de débordement, console vide ;
+  - flows2 28/28 ;
+  - flows3 27/27 ;
+  - axe : 0 violation sur 13 pages ;
+  - Theme Check : 0.

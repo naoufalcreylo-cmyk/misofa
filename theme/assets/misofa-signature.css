@@ -92,3 +92,50 @@
 /* ---------- Spaces ---------- */
 .arc__name{font-size:clamp(1.375rem,1.1rem + .8vw,1.875rem);line-height:1.05}
 .arc__num{letter-spacing:0;font-weight:600}
+
+/* ---------- Ouverture : jusqu'à quatre vues en fondu ---------- */
+.ha__pic{position:absolute;inset:0;opacity:0;transition:opacity 1.2s var(--ease-out)}
+.ha__pic.is-active{opacity:1}
+.ha__texts{display:grid;align-self:end}
+.ha__text{grid-area:1/1;align-self:end}
+.ha--slides .ha__text{opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .45s var(--ease-out),transform .45s var(--ease-out),visibility 0s linear .45s}
+.ha--slides .ha__text.is-active{opacity:1;visibility:visible;transform:none;transition:opacity .7s var(--ease-out) .3s,transform .7s var(--ease-out) .3s,visibility 0s}
+.ha__caption{margin-top:22px;font-size:.8125rem;opacity:.86}
+.ha__ctrl{display:flex;align-items:center;gap:6px;margin-left:auto}
+.ha__ctrl[hidden]{display:none}
+.ha__dots{display:flex}
+.ha__dot{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.ha__dot span{position:relative;display:block;width:30px;height:3px;border-radius:3px;background:rgba(255,255,255,.38);overflow:hidden}
+.ha__dot span::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.ha__dot[aria-current=true] span::after{transform:scaleX(1)}
+.ha.is-running .ha__dot[aria-current=true] span::after{animation:haBar var(--ha-wait,7000ms) linear both}
+@keyframes haBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.ha__dot:focus-visible,.ha__pause:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ha__pause{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:rgba(18,12,8,.22);color:#fff;cursor:pointer}
+.ha__pause:hover{background:rgba(18,12,8,.42)}
+.ha__ico-play,.ha.is-paused .ha__ico-pause{display:none}
+.ha.is-paused .ha__ico-play{display:block}
+@media (max-width:749px){
+  .ha__caption{margin-top:16px}
+  .ha__foot{justify-content:flex-start}
+  .ha__ctrl{margin-left:-10px}
+  .ha__dot{width:40px}
+  .ha__dot span{width:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ha__pic,.ha--slides .ha__text,.ha--slides .ha__text.is-active{transition:none;transform:none}
+  .ha.is-running .ha__dot[aria-current=true] span::after{animation:none}
+}
+
+/* ---------- Images : angles arrondis ---------- */
+:root{--r-img:14px}
+@media (max-width:749px){:root{--r-img:10px}}
+.card__media,.arc__window,.sp__scene,.sp__plate,.shb__figure,.room__scene,.cban__media,.cnav__thumb,.sizes__thumb,
+.mega__visual-img,.pdet__btn,.gallery__slide,.thumbs__btn,.rix__frame,.rix__media,.hc__frame,.pr__figure,.line__media,
+.tile__media,.dept__media,.collage__media,.pitem__media,.config__media,.story__figure,.showroom__figure,.sb__figure,.pscene__figure{border-radius:var(--r-img);overflow:hidden}
+.cnav__thumb,.thumbs__btn,.sizes__thumb,.line__media{border-radius:calc(var(--r-img) * .7)}
+/* lisibilité des vues claires sur téléphone : ombre du bas plus haute */
+@media (max-width:749px){.ha--slides::after{background:linear-gradient(0deg,rgba(18,12,8,.72) 0%,rgba(18,12,8,.5) 42%,rgba(18,12,8,.12) 70%,rgba(18,12,8,0) 85%)}}
+.shb__arch{border-radius:var(--r-img);overflow:hidden}
+@media (min-width:750px){.ha--slides::after{background:linear-gradient(180deg,rgba(18,12,8,.42) 0%,rgba(18,12,8,0) 22%),radial-gradient(110% 95% at 0% 100%,rgba(18,12,8,.74) 0%,rgba(18,12,8,.34) 48%,rgba(18,12,8,0) 74%)}}
+.ha--slides .ha__lead,.ha--slides .ha__caption,.ha--slides .ha__eyebrow{text-shadow:0 1px 14px rgba(0,0,0,.35)}

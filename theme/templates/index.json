@@ -37,9 +37,58 @@
             "collection": "decoration",
             "label": "Décoration"
           }
+        },
+        "s2": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/site-15603_2.jpg",
+            "eyebrow": "Salle à manger",
+            "heading": "Autour de la table",
+            "heading_em": "ovale ou ronde",
+            "text": "La table ZENITH existe en ovale, 220 × 110 cm, et en rond, de 110 à 145 cm de diamètre.",
+            "cta_label": "Voir les tables",
+            "cta_link": "shopify://collections/tables-a-manger",
+            "cta2_label": "Les chaises",
+            "cta2_link": "shopify://collections/chaises",
+            "caption": "table ZENITH 220, chaises CLARA",
+            "caption_link": "shopify://products/table-a-manger-zenith-220"
+          }
+        },
+        "s3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/site-16371_1.jpg",
+            "eyebrow": "Chambre",
+            "heading": "Lits et chevets",
+            "text": "Le chevet OSCAR existe en hêtre et en noyer.",
+            "cta_label": "Voir la chambre",
+            "cta_link": "shopify://collections/chambre",
+            "cta2_label": "Les chevets",
+            "cta2_link": "shopify://collections/tables-de-chevet",
+            "caption": "chevet OSCAR hêtre",
+            "caption_link": "shopify://products/chevet-oscar-hetre"
+          }
+        },
+        "s4": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/site-15944_1.jpg",
+            "eyebrow": "Rangements",
+            "heading": "Buffets et bibliothèques",
+            "text": "Le buffet CALYRA mesure 180 × 50 cm.",
+            "cta_label": "Voir les buffets",
+            "cta_link": "shopify://collections/buffets",
+            "cta2_label": "Les bibliothèques",
+            "cta2_link": "shopify://collections/bibliotheques",
+            "caption": "buffet CALYRA",
+            "caption_link": "shopify://products/buffet-calyra"
+          }
         }
       },
       "block_order": [
+        "s2",
+        "s3",
+        "s4",
         "r1",
         "r2",
         "r3",
@@ -60,7 +109,8 @@
         "caption_prefix": "Sur l’image :",
         "caption": "table basse OPALE",
         "caption_link": "shopify://products/table-basse-opale-85cm",
-        "index_label": "Par pièce"
+        "index_label": "Par pièce",
+        "interval": 7
       }
     },
     "spaces": {
