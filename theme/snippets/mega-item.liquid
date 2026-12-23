@@ -1,0 +1,16 @@
+{%- comment -%}
+  One entry of a desktop dropdown. Params: link (a menu link), tiles (true: square photo + name, as a tile).
+  The photo is the collection's featured image (its own image, otherwise its first product's photo), shown whole on the
+  same nude tone as the product photos.
+{%- endcomment -%}
+{%- if tiles -%}
+  {%- assign t_img = link.object.featured_image -%}
+  <li class="mega__tile-item"><a class="mega__tile" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>
+    <span class="mega__thumb" aria-hidden="true">
+      {%- if t_img -%}{{ t_img | image_url: width: 360 | image_tag: widths: '180, 270, 360', sizes: '140px', alt: '', loading: 'lazy', class: 'mega__thumb-img' }}{%- endif -%}
+    </span>
+    <span class="mega__tile-name">{{ link.title }}</span>
+  </a></li>
+{%- else -%}
+  <li><a class="mega__link" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+{%- endif -%}

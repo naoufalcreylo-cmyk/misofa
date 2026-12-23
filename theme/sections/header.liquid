@@ -11,6 +11,7 @@
 {%- liquid
   assign menu = section.settings.menu
   assign menu2 = section.settings.menu_secondary
+  assign tiles = section.settings.mega_tiles
 -%}
 <header class="hdr{% if request.page_type == 'index' and section.settings.overlay_home %} hdr--overlay{% endif %}" data-header>
   <div class="hdr__bar wrap">
@@ -53,13 +54,13 @@
                 assign key = link.title | downcase | strip
                 for b in section.blocks
                   assign bk = b.settings.menu_title | downcase | strip
-                  if bk == key and b.settings.image != blank
+                  if tiles == false and bk == key and b.settings.image != blank
                     assign mv = b
                     break
                   endif
                 endfor
               -%}
-              <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}{% if mv %} mega--visual{% endif %}" id="mega-{{ forloop.index }}" hidden>
+              <div class="mega{% if has_groups %} mega--groups{% elsif child_count > 5 %} mega--cols{% endif %}{% if mv %} mega--visual{% endif %}{% if tiles %} mega--tiles{% endif %}" id="mega-{{ forloop.index }}" hidden>
                 <div class="mega__body"><div class="mega__main">
                 {%- if has_groups -%}
                   <div class="mega__groups">
@@ -68,7 +69,7 @@
                         {%- capture items -%}
                           {%- for g in child.links -%}
                             {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                            <li><a class="mega__link" href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+                            {%- render 'mega-item', link: g, tiles: tiles -%}
                           {%- endfor -%}
                         {%- endcapture -%}
                         {%- if items != blank -%}
@@ -79,7 +80,7 @@
                         {%- endif -%}
                       {%- else -%}
                         {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                        <div class="mega__group"><ul class="mega__list" role="list"><li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li></ul></div>
+                        <div class="mega__group"><ul class="mega__list" role="list">{%- render 'mega-item', link: child, tiles: tiles -%}</ul></div>
                       {%- endif -%}
                     {%- endfor -%}
                   </div>
@@ -87,7 +88,7 @@
                   <ul class="mega__list" role="list">
                     {%- for child in link.links -%}
                       {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                      <li><a class="mega__link" href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+                      {%- render 'mega-item', link: child, tiles: tiles -%}
                     {%- endfor -%}
                   </ul>
                 {%- endif -%}
@@ -151,13 +152,13 @@
                     {%- capture items -%}
                       {%- for g in child.links -%}
                         {%- if g.type == 'collection_link' and g.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                        <li><a href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}{% if g.object.all_products_count %}<span class="mnav__count">{{ g.object.all_products_count }}</span>{% endif %}</a></li>
+                        <li><a href="{{ g.url }}"{% if g.current %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
                       {%- endfor -%}
                     {%- endcapture -%}
                     {%- if items != blank -%}<li class="mnav__heading">{{ child.title }}</li>{{ items }}{%- endif -%}
                   {%- else -%}
                     {%- if child.type == 'collection_link' and child.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
-                    <li><a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}{% if child.object.all_products_count %}<span class="mnav__count">{{ child.object.all_products_count }}</span>{% endif %}</a></li>
+                    <li><a href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
                   {%- endif -%}
                 {%- endfor -%}
                 <li><a class="mnav__all" href="{{ link.url }}">{% render 'view-all-label', link: link %}</a></li>
@@ -206,6 +207,7 @@
     { "type": "link_list", "id": "menu", "label": "Menu principal (rayons et collections)", "default": "main-menu", "info": "Niveau 1 : rayons (Salon, Salle à manger…), affichés dans l’en-tête avec un menu déroulant. Niveau 2 : collections. Un lien vers une collection vide est masqué." },
     { "type": "link_list", "id": "menu_secondary", "label": "Menu secondaire", "info": "Affiché après les rayons (ex. : Showroom, Contact). N’y mettre que des pages publiées." },
     { "type": "checkbox", "id": "overlay_home", "label": "En-tête transparent sur la photo d’ouverture (accueil)", "default": true, "info": "Seulement si la première section de l’accueil est « Ouverture immersive »." },
+    { "type": "checkbox", "id": "mega_tiles", "label": "Sous-catégories en vignettes photo", "default": true, "info": "Chaque collection du menu déroulant s’affiche avec sa photo (image de la collection, sinon photo de son premier produit). Décoché : liste de texte avec le visuel ci-dessous." },
     { "type": "collection_list", "id": "search_suggestions", "label": "Familles proposées dans la recherche", "limit": 6 }
   ],
   "blocks": [

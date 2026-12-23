@@ -47,7 +47,7 @@
       <a class="fp-link" href="{{ c.url }}">
         <span class="fp-link__title">{{ block.settings.label | default: c.title }}</span>
         {%- if layout == 'top' and block.settings.text != blank -%}<span class="fp-link__text">{{ block.settings.text }}</span>{%- endif -%}
-        <span class="fp-link__meta">{{ 'general.models' | t: count: c.products_count }}{% if s.show_from_price %} · {{ 'product.from_price' | t: price: min_fmt }}{% endif %}</span>
+        <span class="fp-link__meta">{% if s.show_from_price %}{{ 'product.from_price' | t: price: min_fmt }}{% endif %}</span>
         {%- render 'icon', icon: 'arrow' -%}
       </a>
     </li>

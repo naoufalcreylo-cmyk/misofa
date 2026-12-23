@@ -1,7 +1,7 @@
 {%- comment -%}
-  « Showroom et conseil » (refonte « Arcade »). Espresso band: a real showroom photograph in an arch, a title, then the
+  « Showroom et conseil » (refonte « Arcade »). Olive band: a real showroom photograph, a title, the
   practical information, which comes from Theme settings > Contact et showroom (address, hours, phone, WhatsApp, map link),
-  so it stays identical everywhere. Nothing is shown for an empty setting.
+  so it stays identical everywhere, then an embedded Google map (keyless). Nothing is shown for an empty setting.
 {%- endcomment -%}
 {%- assign s = section.settings -%}
 {%- capture wa_msg %}{{ settings.whatsapp_intro }} {{ s.whatsapp_topic }}{% endcapture -%}
@@ -36,6 +36,12 @@
         {%- if wa != blank -%}<a class="btn btn--ghost-light" href="{{ wa | strip }}" target="_blank" rel="noopener">{% render 'icon', icon: 'whatsapp' %}{{ s.wa_label | default: 'Écrire sur WhatsApp' }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
       </div>
     </div>
+    {%- if s.show_map and s.map_query != blank -%}
+      <div class="shb__map">
+        <iframe src="https://www.google.com/maps?q={{ s.map_query | url_encode }}&output=embed" title="{{ 'showroom.map_title' | t }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        {%- if settings.maps_url != blank -%}<a class="shb__map-link" href="{{ settings.maps_url }}" target="_blank" rel="noopener">{% render 'icon', icon: 'pin' %}{{ 'showroom.open_map' | t }}<span class="visually-hidden"> ({{ 'general.new_window' | t }})</span></a>{%- endif -%}
+      </div>
+    {%- endif -%}
   </div>
 </section>
 
@@ -55,6 +61,8 @@
     { "type": "url", "id": "cta_link", "label": "Lien du bouton" },
     { "type": "text", "id": "wa_label", "label": "Bouton WhatsApp", "default": "Écrire sur WhatsApp" },
     { "type": "text", "id": "whatsapp_topic", "label": "Objet du message WhatsApp", "default": "votre showroom et vos collections." },
+    { "type": "checkbox", "id": "show_map", "label": "Afficher la carte", "default": true },
+    { "type": "text", "id": "map_query", "label": "Adresse recherchée sur la carte", "default": "181 Boulevard El Hachemi El Filali, Californie, Casablanca", "info": "Carte Google Maps intégrée, sans clé. Le bouton « Ouvrir dans Google Maps » utilise le lien des paramètres du thème." },
     { "type": "paragraph", "content": "Adresse, horaires, téléphone et WhatsApp : Paramètres du thème > Contact et showroom." }
   ],
   "presets": [ { "name": "Showroom et conseil" } ]

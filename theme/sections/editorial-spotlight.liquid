@@ -27,7 +27,7 @@
             <li class="index__row" {{ block.shopify_attributes }}>
               <a href="{{ p.url }}">
                 <span class="index__n">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
-                <span class="index__name"><span class="index__type">{{ p.type }}</span>{{ p.metafields.misofa.modele.value | default: p.title }}</span>
+                <span class="index__name">{{ p.metafields.misofa.modele.value | default: p.title }}</span>
                 {%- render 'price', product: p, class: 'index__price' -%}
                 {% render 'icon', icon: 'arrow' %}
               </a>

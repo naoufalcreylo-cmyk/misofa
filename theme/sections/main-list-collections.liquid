@@ -12,7 +12,7 @@
           <li>
             <a class="tile__link" href="{{ c.url }}">
               <span class="tile__media media-canvas">{%- render 'media', image: c.object.featured_image, sizes: '(min-width: 1024px) 23vw, 46vw', class: 'tile__img', alt: '' -%}</span>
-              <span class="tile__cap"><span class="tile__title">{{ c.title }}</span><span class="tile__count">{{ 'general.pieces' | t: count: c.object.all_products_count }}</span></span>
+              <span class="tile__cap"><span class="tile__title">{{ c.title }}</span></span>
             </a>
           </li>
         {%- endfor -%}

@@ -72,10 +72,7 @@
         </div>
       {%- endif -%}
       <div class="cban__text">
-        <p class="cban__kicker">
-          {%- if chips_parent and chips_parent.url != collection.url -%}<a href="{{ chips_parent.url }}">{{ chips_parent.title }}</a><span aria-hidden="true"> · </span>{%- endif -%}
-          {{- 'collection.count' | t: count: collection.products_count -}}
-        </p>
+        {%- if chips_parent and chips_parent.url != collection.url -%}<p class="cban__kicker"><a href="{{ chips_parent.url }}">{{ chips_parent.title }}</a></p>{%- endif -%}
         <h1 class="cban__title">{{ collection.title }}</h1>
         {%- if v_text != blank -%}<div class="cban__desc rte">{{ v_text }}</div>{%- endif -%}
       </div>
@@ -84,14 +81,14 @@
     {%- if s.show_chips and chips.size > 0 -%}
       <nav class="cnav" aria-label="{{ 'collection.subcollections' | t }}">
         <ul class="cnav__list" role="list">
-          <li><a class="cnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}><span class="cnav__thumb cnav__thumb--all" aria-hidden="true">{{ chips_parent.object.all_products_count | default: '' }}</span><span class="cnav__label">{{ 'collection.all' | t }}</span></a></li>
+          <li><a class="cnav__link{% if chips_parent.url == collection.url %} is-active{% endif %}" href="{{ chips_parent.url }}"{% if chips_parent.url == collection.url %} aria-current="page"{% endif %}>{%- assign all_img = chips_parent.object.featured_image -%}<span class="cnav__thumb cnav__thumb--all" aria-hidden="true">{%- if all_img -%}{{ all_img | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '104px', alt: '', loading: 'lazy', class: 'cnav__img' }}{%- endif -%}</span><span class="cnav__label">{{ 'collection.all' | t }}</span></a></li>
           {%- for item in chips -%}
             {%- if item.links.size > 0 -%}{%- assign row = item.links -%}{%- else -%}{%- assign row = chips | slice: forloop.index0, 1 -%}{%- endif -%}
             {%- for c in row -%}
               {%- if c.type == 'collection_link' and c.object.all_products_count == 0 -%}{%- continue -%}{%- endif -%}
               {%- assign c_img = c.object.featured_image -%}
               <li><a class="cnav__link{% if c.url == collection.url %} is-active{% endif %}" href="{{ c.url }}"{% if c.url == collection.url %} aria-current="page"{% endif %}>
-                <span class="cnav__thumb" aria-hidden="true">{%- if c_img -%}{{ c_img | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '96px', alt: '', loading: 'lazy', class: 'cnav__img' }}{%- endif -%}</span>
+                <span class="cnav__thumb" aria-hidden="true">{%- if c_img -%}{{ c_img | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '104px', alt: '', loading: 'lazy', class: 'cnav__img' }}{%- endif -%}</span>
                 <span class="cnav__label">{{ c.title }}</span>
               </a></li>
             {%- endfor -%}
@@ -104,7 +101,7 @@
   {%- paginate collection.products by s.per_page -%}
   <div class="wrap" id="coll-results" data-results>
     <div class="toolbar">
-      <p class="toolbar__count" role="status">{{ 'collection.count' | t: count: collection.products_count }}</p>
+      <p class="toolbar__count" role="status">{%- if active_count > 0 -%}{{ 'collection.count' | t: count: collection.products_count }}{%- endif -%}</p>
       <div class="toolbar__actions">
         {%- if s.enable_filters and collection.filters.size > 0 -%}
           <button class="btn btn--line btn--s" type="button" data-open="filter-drawer" aria-haspopup="dialog">{% render 'icon', icon: 'filter' %}{{ 'collection.filter' | t }}{% if active_count > 0 %} <span class="badge">{{ active_count }}</span>{% endif %}</button>

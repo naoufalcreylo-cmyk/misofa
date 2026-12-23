@@ -34,7 +34,6 @@
               <span class="config__title">{{ block.settings.label | default: c.title }}</span>
               {%- if block.settings.text != blank -%}<span class="config__text">{{ block.settings.text }}</span>{%- endif -%}
               <span class="config__meta">
-                <span>{{ 'general.models' | t: count: c.all_products_count }}</span>
                 {%- if min_price -%}{%- assign min_fmt = min_price | money -%}<span>{{ 'product.from_price' | t: price: min_fmt }}</span>{%- endif -%}
               </span>
             </span>

@@ -27,7 +27,6 @@
     </figure>
     <div class="sp__info">
       {%- if s.eyebrow != blank -%}<p class="eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
-      {%- if p.type != blank -%}<p class="sp__type">{{ p.type }}</p>{%- endif -%}
       <h2 class="sp__title" id="sp-{{ section.id }}"><a href="{{ p.url }}">{{ model }}</a></h2>
       {%- if dim and dim.values.size == 1 -%}<p class="sp__dims cote-line">{% render 'dims', value: dim.values.first %}</p>{%- elsif dim -%}<p class="sp__dims cote-line">{{ 'product.dimension_options' | t: count: dim.values.size }}</p>{%- endif -%}
       {%- if s.text != blank -%}<div class="sp__text">{{ s.text }}</div>{%- endif -%}

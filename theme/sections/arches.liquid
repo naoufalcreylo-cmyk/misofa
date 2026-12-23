@@ -32,7 +32,6 @@
             <span class="arc__meta">
               <span class="arc__num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
               <span class="arc__name">{{ b.settings.label | default: c.title }}</span>
-              <span class="arc__count">{{ 'collection.count' | t: count: c.all_products_count }}</span>
             </span>
             {%- if b.settings.caption != blank -%}<span class="arc__cap">{{ 'header.in_picture' | t }} : {{ b.settings.caption }}</span>{%- endif -%}
           </a>

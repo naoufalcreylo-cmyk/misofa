@@ -591,4 +591,25 @@
   };
   $$('[data-ha]').forEach(initHero);
   document.addEventListener('shopify:section:load', (e) => $$('[data-ha]', e.target).forEach(initHero));
+
+  /* ---------- Sections that appear as they scroll in (home and showroom page). Purpose: mark the start of each
+     section and lead the eye along a grid in reading order. Off in the theme editor and for « reduced motion »;
+     without this script nothing is hidden. ---------- */
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const tpl = document.body.className;
+  if ('IntersectionObserver' in window && !reduce.matches && !(window.Shopify && Shopify.designMode) && /\bt-(index|page)\b/.test(tpl)) {
+    const items = '.card, .pack, .arc__item, .sgal__item, .room__tile, .sc__fig, .sizes__row';
+    const secs = $$('#main > .shopify-section').slice(1).filter((s) => s.getBoundingClientRect().top > window.innerHeight * 0.85);
+    if (secs.length) {
+      document.documentElement.classList.add('rv-on');
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -12% 0px' });
+      secs.forEach((s) => {
+        s.classList.add('rv');
+        $$(items, s).slice(0, 12).forEach((el, i) => { el.classList.add('rv-i'); el.style.setProperty('--i', i % 6); });
+        io.observe(s);
+      });
+    }
+  }
 })();

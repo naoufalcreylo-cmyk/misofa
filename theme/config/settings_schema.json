@@ -51,7 +51,7 @@
     "settings": [
       { "type": "select", "id": "card_ratio", "label": "Format des photos", "options": [ { "value": "1/1", "label": "Carré (conseillé : les photos produit sont carrées)" }, { "value": "4/3", "label": "Paysage 4:3" }, { "value": "4/5", "label": "Portrait 4:5" } ], "default": "1/1" },
       { "type": "checkbox", "id": "card_secondary_image", "label": "Deuxième photo au survol (ordinateur)", "default": true },
-      { "type": "checkbox", "id": "card_show_type", "label": "Afficher la famille (Salon, Chaise…)", "default": true },
+      { "type": "checkbox", "id": "card_show_type", "label": "Afficher la famille (Salon, Chaise…) au-dessus du nom", "default": false },
       { "type": "checkbox", "id": "card_show_dimensions", "label": "Afficher les dimensions", "default": true },
       { "type": "checkbox", "id": "card_show_discount", "label": "Afficher le pourcentage de remise", "info": "Calculé à partir du prix barré saisi dans Shopify.", "default": true }
     ]

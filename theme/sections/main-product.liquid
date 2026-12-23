@@ -11,12 +11,6 @@
   if section.settings.gallery_layout == 'mosaic' and media_count > 1
     assign mosaic = true
   endif
-  assign type_coll = nil
-  for c in product.collections
-    if c.title == product.type
-      assign type_coll = c
-    endif
-  endfor
   assign featured = current.featured_media | default: product.featured_media
   assign gal_ratio = product.featured_media.preview_image.aspect_ratio | default: 1.333
   if gal_ratio < 1
@@ -88,7 +82,6 @@
         {%- case block.type -%}
           {%- when 'header' -%}
             <div class="buy__header" {{ block.shopify_attributes }}>
-              {%- if product.type != blank -%}<p class="eyebrow buy__family">{% if type_coll %}<a href="{{ type_coll.url }}">{{ product.type }}</a>{% else %}{{ product.type }}{% endif %}</p>{%- endif -%}
               <h1 class="buy__title">{{ model }}</h1>
               {%- if dims_now != blank -%}
                 {%- assign dim_groups_now = dims_now | split: ' cm ' -%}

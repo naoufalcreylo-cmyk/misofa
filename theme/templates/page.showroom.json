@@ -6,8 +6,8 @@
         "image": "shopify://shop_images/site-16047_2.jpg",
         "height": "medium",
         "position": "bottom-left",
-        "overlay": 35,
-        "label": "Showroom MISOFA",
+        "overlay": 45,
+        "label": "Showroom MISOFA · Californie, Casablanca",
         "heading": "Voir les pièces avant de choisir.",
         "cta_label": "Itinéraire",
         "cta_link": "https://maps.app.goo.gl/pnBjuCzpqk3XDtY89",
@@ -15,113 +15,48 @@
         "cta2_link": "shopify://pages/contact"
       }
     },
-    "room": {
-      "type": "shop-the-room",
-      "blocks": {
-        "h1": {
-          "type": "hotspot",
-          "settings": {
-            "product": "canape-elite",
-            "x": 30,
-            "y": 62
-          }
-        }
-      },
-      "block_order": [
-        "h1"
-      ],
+    "location": {
+      "type": "store-location",
       "settings": {
         "eyebrow": "",
-        "heading": "Dans l’espace d’exposition",
-        "image": "shopify://shop_images/site-16047_1.jpg",
-        "label_scene": "Sur la photo"
+        "heading": "Adresse et horaires",
+        "text": "<p>Une question avant de venir : écrivez sur WhatsApp ou appelez le showroom.</p>"
       }
     },
     "galerie": {
-      "type": "editorial-collage",
-      "settings": {
-        "heading": "L’espace en images",
-        "layout": "right"
-      },
+      "type": "showroom-gallery",
       "blocks": {
-        "g1": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/site-16047_3.jpg",
-            "heading": "Le coin salon",
-            "collection": "salon"
-          }
-        },
-        "g2": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/site-15517_1.jpg",
-            "heading": "Les tables à manger",
-            "collection": "salle-a-manger"
-          }
-        },
-        "g3": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/site-15652_2.jpg",
-            "heading": "Les canapés",
-            "collection": "canapes"
-          }
-        }
+        "g1": { "type": "photo", "settings": { "image": "shopify://shop_images/site-16047_3.jpg", "title": "L’espace salon", "caption": "", "collection": "salon" } },
+        "g2": { "type": "photo", "settings": { "image": "shopify://shop_images/site-15644_1.jpg", "title": "Salons d’angle", "caption": "salon ARNO", "collection": "salons-d-angle" } },
+        "g3": { "type": "photo", "settings": { "image": "shopify://shop_images/site-15517_1.jpg", "title": "Tables à manger", "caption": "", "collection": "tables-a-manger" } },
+        "g4": { "type": "photo", "settings": { "image": "shopify://shop_images/site-15686_1.jpg", "title": "Le salon ORLANDO", "caption": "", "collection": "salons-d-angle" } },
+        "g5": { "type": "photo", "settings": { "image": "shopify://shop_images/site-15652_2.jpg", "title": "Le salon VIERA", "caption": "", "collection": "salon" } },
+        "g6": { "type": "photo", "settings": { "image": "shopify://shop_images/site-16195_4.jpg", "title": "La chambre", "caption": "lit CLOUD", "collection": "chambre" } }
       },
-      "block_order": [
-        "g1",
-        "g2",
-        "g3"
-      ]
-    },
-    "familles": {
-      "type": "department-list",
+      "block_order": ["g1", "g2", "g3", "g4", "g5", "g6"],
       "settings": {
-        "heading": "Les familles exposées"
-      },
-      "blocks": {
-        "f1": {
-          "type": "collection",
-          "settings": {
-            "collection": "salon",
-            "label": "Salon",
-            "image": "shopify://shop_images/white-misofa-image8.jpg"
-          }
-        },
-        "f2": {
-          "type": "collection",
-          "settings": {
-            "collection": "salle-a-manger",
-            "label": "Salle à manger",
-            "image": "shopify://shop_images/white-misofa-image82.jpg"
-          }
-        },
-        "f3": {
-          "type": "collection",
-          "settings": {
-            "collection": "rangements",
-            "label": "Rangements",
-            "image": "shopify://shop_images/white-misofa-image120.jpg"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f2",
-        "f3"
-      ]
+        "heading": "Le showroom en images",
+        "text": "Chaque photo mène à la famille de pièces qu’elle montre."
+      }
     },
-    "location": {
-      "type": "store-location",
-      "settings": {}
+    "room": {
+      "type": "shop-the-room",
+      "blocks": {
+        "h1": { "type": "hotspot", "settings": { "product": "canape-elite", "x": 30, "y": 62 } },
+        "l1": { "type": "collection", "settings": { "collection": "canapes", "label": "Canapés" } },
+        "l2": { "type": "collection", "settings": { "collection": "salons-d-angle", "label": "Salons d’angle" } },
+        "l3": { "type": "collection", "settings": { "collection": "fauteuils-poufs", "label": "Fauteuils & poufs" } }
+      },
+      "block_order": ["h1", "l1", "l2", "l3"],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Dans l’espace d’exposition",
+        "text": "<p>Touchez la pastille pour voir le nom et le prix de la pièce.</p>",
+        "image": "shopify://shop_images/site-16047_1.jpg",
+        "label_scene": "Sur la photo",
+        "show_note": true
+      }
     }
   },
-  "order": [
-    "hero",
-    "room",
-    "galerie",
-    "familles",
-    "location"
-  ]
+  "order": ["hero", "location", "galerie", "room"]
 }

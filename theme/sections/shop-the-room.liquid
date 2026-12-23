@@ -19,15 +19,6 @@
         <h2 class="h2" id="room-{{ section.id }}">{{ s.heading }}</h2>
         {%- if s.text != blank -%}<div class="room__text">{{ s.text }}</div>{%- endif -%}
       </div>
-      {%- if links.size > 0 -%}
-        <ul class="room__links" role="list">
-          {%- for block in links -%}
-            {%- assign c = block.settings.collection -%}
-            {%- if c == blank or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
-            <li {{ block.shopify_attributes }}><a class="pill-link" href="{{ c.url }}">{{ block.settings.label | default: c.title }} <span class="pill-link__n">{{ c.products_count }}</span></a></li>
-          {%- endfor -%}
-        </ul>
-      {%- endif -%}
     </div>
     <div class="room__layout">
       <div class="room__scene" style="--focal: {{ s.image.presentation.focal_point | default: '50% 50%' }}">
@@ -38,7 +29,7 @@
           <div class="hotspot" style="--x: {{ block.settings.x }}%; --y: {{ block.settings.y }}%" {{ block.shopify_attributes }}>
             <button class="hotspot__dot" type="button" aria-expanded="false" aria-controls="hs-{{ block.id }}"><span class="visually-hidden">{{ p.title }}</span></button>
             <div class="hotspot__card" id="hs-{{ block.id }}" hidden>
-              <a href="{{ p.url }}"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p %}</a>
+              <a href="{{ p.url }}"><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p %}</a>
             </div>
           </div>
         {%- endfor -%}
@@ -59,6 +50,18 @@
             {%- if block.settings.note != blank -%}<p class="sizes__note">{{ block.settings.note }}</p>{%- endif -%}
             <ul class="sizes__list" role="list">
               {%- for rp in block.settings.products -%}
+                {%- if rp.variants.size > 1 -%}
+                  {%- comment -%} one product holding every size as a variant: one row per variant, its own price {%- endcomment -%}
+                  {%- assign rvars = rp.variants | sort: 'title' -%}
+                  {%- for v in rvars -%}
+                    <li><a class="sizes__row" href="{{ v.url }}">
+                      <span class="sizes__thumb" aria-hidden="true">{%- if rp.featured_image -%}{{ rp.featured_image | image_url: width: 160 | image_tag: widths: '80, 160', sizes: '64px', alt: '', loading: 'lazy', class: 'sizes__img' }}{%- endif -%}</span>
+                      <span class="sizes__name">{{ rp.metafields.misofa.modele.value | default: rp.title }}<span class="sizes__dim">{% render 'dims', value: v.title %}</span></span>
+                      {% render 'price', variant: v, class: 'sizes__price' %}
+                    </a></li>
+                  {%- endfor -%}
+                  {%- continue -%}
+                {%- endif -%}
                 {%- assign rdim = nil -%}
                 {%- for o in rp.options_with_values -%}{%- if o.name == 'Dimensions' and o.values.size == 1 -%}{%- assign rdim = o.values.first -%}{%- endif -%}{%- endfor -%}
                 <li><a class="sizes__row" href="{{ rp.url }}">
@@ -70,6 +73,18 @@
             </ul>
           </div>
         {%- endfor -%}
+        {%- if links.size > 0 -%}
+          <ul class="room__tiles" role="list">
+            {%- for block in links -%}
+              {%- assign c = block.settings.collection -%}
+              {%- if c == blank or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+              <li {{ block.shopify_attributes }}><a class="room__tile" href="{{ c.url }}">
+                <span class="room__tile-media" aria-hidden="true">{%- if c.featured_image -%}{{ c.featured_image | image_url: width: 400 | image_tag: widths: '200, 300, 400', sizes: '(min-width: 1024px) 160px, 30vw', alt: '', loading: 'lazy', class: 'room__tile-img' }}{%- endif -%}</span>
+                <span class="room__tile-name">{{ block.settings.label | default: c.title }}</span>
+              </a></li>
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
         {%- if s.show_note -%}<p class="room__note">{{ 'product.sold_separately' | t }}</p>{%- endif -%}
       </div>
     </div>

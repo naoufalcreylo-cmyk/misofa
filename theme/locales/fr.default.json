@@ -181,7 +181,13 @@
     "hours": "Horaires",
     "phone": "Téléphone",
     "map_title": "Carte Google Maps du showroom MISOFA",
-    "advice": "Demander conseil"
+    "advice": "Demander conseil",
+    "open_map": "Ouvrir dans Google Maps"
+  },
+  "packs": {
+    "total": { "one": "La pièce", "other": "Les {{ count }} pièces" },
+    "add": { "one": "Ajouter au panier", "other": "Ajouter les {{ count }} pièces au panier" },
+    "unavailable": "Une des pièces n’est plus disponible. Voir chaque fiche."
   },
   "newsletter": {
     "label": "E-mail",

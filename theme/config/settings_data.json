@@ -15,7 +15,7 @@
     "section_spacing": "regular",
     "card_ratio": "1/1",
     "card_secondary_image": true,
-    "card_show_type": true,
+    "card_show_type": false,
     "card_show_dimensions": true,
     "card_show_discount": true,
     "whatsapp_number": "212622022320",

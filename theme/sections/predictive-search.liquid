@@ -19,7 +19,7 @@
               <li>
                 <a href="{{ p.url }}" class="pitem">
                   <span class="pitem__media media-canvas">{% if p.featured_image %}{{ p.featured_image | image_url: width: 200 | image_tag: widths: '100, 200', sizes: '72px', loading: 'lazy', alt: '' }}{% endif %}</span>
-                  <span class="pitem__text"><span class="pitem__type">{{ p.type }}</span><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'pitem__price' %}</span>
+                  <span class="pitem__text"><span class="pitem__title">{{ p.metafields.misofa.modele.value | default: p.title }}</span>{% render 'price', product: p, class: 'pitem__price' %}</span>
                 </a>
               </li>
             {%- endfor -%}

@@ -43,12 +43,12 @@
           "settings": {
             "image": "shopify://shop_images/site-16371_1.jpg",
             "eyebrow": "",
-            "heading": "Lits et chevets",
+            "heading": "Tables de chevet",
             "text": "Le chevet OSCAR existe en hêtre et en noyer.",
-            "cta_label": "Voir la chambre",
-            "cta_link": "shopify://collections/chambre",
-            "cta2_label": "Les chevets",
-            "cta2_link": "shopify://collections/tables-de-chevet",
+            "cta_label": "Voir les chevets",
+            "cta_link": "shopify://collections/tables-de-chevet",
+            "cta2_label": "Toute la chambre",
+            "cta2_link": "shopify://collections/chambre",
             "caption": "chevet OSCAR hêtre",
             "caption_link": "shopify://products/chevet-oscar-hetre"
           }
@@ -56,20 +56,36 @@
         "s4": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/site-15944_1.jpg",
+            "image": "shopify://shop_images/site-15785_1.jpg",
             "eyebrow": "",
-            "heading": "Buffets et bibliothèques",
-            "text": "Le buffet CALYRA mesure 180 × 50 cm.",
-            "cta_label": "Voir les buffets",
-            "cta_link": "shopify://collections/buffets",
-            "cta2_label": "Les bibliothèques",
-            "cta2_link": "shopify://collections/bibliotheques",
-            "caption": "buffet CALYRA",
-            "caption_link": "shopify://products/buffet-calyra"
+            "heading": "Bibliothèques et buffets",
+            "text": "Bibliothèques, buffets, consoles et armoires.",
+            "cta_label": "Voir les bibliothèques",
+            "cta_link": "shopify://collections/bibliotheques",
+            "cta2_label": "Les buffets",
+            "cta2_link": "shopify://collections/buffets",
+            "caption": "",
+            "caption_link": ""
+          }
+        },
+        "s5": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/site-16195_4.jpg",
+            "eyebrow": "",
+            "heading": "Lits",
+            "text": "Le lit CLOUD existe en 160 × 200 et en 180 × 200 cm.",
+            "cta_label": "Voir les lits",
+            "cta_link": "shopify://collections/lits",
+            "cta2_label": "Toute la chambre",
+            "cta2_link": "shopify://collections/chambre",
+            "caption": "lit CLOUD 160 × 200",
+            "caption_link": "shopify://products/lit-cloud-160x200"
           }
         }
       },
       "block_order": [
+        "s5",
         "s3",
         "s4",
         "r1",
@@ -80,7 +96,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/site-16414_3.jpg",
-        "overlay": 25,
+        "overlay": 30,
         "eyebrow": "",
         "heading": "Salons, tables et lits",
         "heading_em": "à voir en vrai, à Casablanca",
@@ -94,7 +110,7 @@
         "caption_link": "shopify://products/table-basse-opale-85cm",
         "index_label": "Par pièce",
         "interval": 7,
-        "layout": "split"
+        "layout": "full"
       }
     },
     "spaces": {
@@ -375,14 +391,77 @@
         "note": "Chaque forme reprend la largeur et la profondeur indiquées sur la fiche. Les angles, accoudoirs et arrondis ne sont pas dessinés.",
         "legend": "Un carreau = 50 × 50 cm"
       }
+    },
+    "packs": {
+      "type": "packs",
+      "blocks": {
+        "k1": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack salon MOON",
+            "note": "Trois pièces de la même ligne.",
+            "product_1": "canape-moon-4-places",
+            "qty_1": 1,
+            "product_2": "fauteuil-moon-1-place",
+            "qty_2": 1,
+            "product_3": "table-appoint-moon",
+            "qty_3": 1
+          }
+        },
+        "k2": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack salle à manger ZENITH",
+            "note": "La table ZENITH ronde et les chaises CLARA sont installées ensemble au showroom.",
+            "product_1": "table-a-manger-zenith-130",
+            "qty_1": 1,
+            "product_2": "chaise-clara",
+            "qty_2": 4
+          }
+        },
+        "k3": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack salon LYNA",
+            "note": "Le canapé et le fauteuil de la même ligne.",
+            "product_1": "canape-lyna-3-places",
+            "qty_1": 1,
+            "product_2": "fauteuil-lyna-1-place",
+            "qty_2": 1
+          }
+        },
+        "k4": {
+          "type": "pack",
+          "settings": {
+            "title": "Pack chambre CLOUD",
+            "note": "Un lit et deux chevets.",
+            "product_1": "lit-cloud-160x200",
+            "qty_1": 1,
+            "product_2": "chevet-oscar-noyer",
+            "qty_2": 2
+          }
+        }
+      },
+      "block_order": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "settings": {
+        "heading": "Les packs",
+        "text": "Des pièces qui vont ensemble, à ajouter au panier en une fois.",
+        "footnote": "Le prix d’un pack est la somme des prix des pièces affichés aujourd’hui. Chaque pièce reste vendue séparément."
+      }
     }
   },
   "order": [
     "hero",
     "spaces",
     "selection",
-    "scale",
+    "packs",
     "room",
+    "scale",
     "scene",
     "spotlight",
     "promos",

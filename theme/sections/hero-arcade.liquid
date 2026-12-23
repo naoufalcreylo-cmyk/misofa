@@ -1,7 +1,7 @@
 {%- comment -%}
   « Ouverture immersive ». One dominant interior image across the screen, a short title set very large, one main action to
   a real collection, a discreet second link, and an index of the main rooms along the bottom edge.
-  View 1 comes from the section settings; « Vue supplémentaire » blocks add up to three more (four in all). With more than
+  View 1 comes from the section settings; « Vue supplémentaire » blocks add up to four more (five in all). With more than
   one view they cross-fade: automatic change every few seconds (never when the visitor asks for reduced motion), a pause
   button, one button per view, swipe on touch screens, pause while hovered or focused. Without JavaScript only view 1 shows.
   Each view has its own caption, which names only the piece the image is made for, so that no other object in the scene
@@ -24,7 +24,7 @@
 -%}
 <section class="ha{% if n > 1 %} ha--slides{% endif %}{% if s.layout == 'split' %} ha--split{% endif %}" aria-labelledby="ha-{{ section.id }}" style="--ov: {{ s.overlay | divided_by: 100.0 }}"{% if n > 1 %} data-ha aria-roledescription="carrousel" data-interval="{{ s.interval | times: 1000 }}"{% endif %}>
   <div class="ha__media">
-    {%- for i in (0..3) -%}
+    {%- for i in (0..4) -%}
       {%- liquid
         if i == 0
           assign src = s
@@ -65,7 +65,7 @@
   <div class="ha__inner wrap">
     <div class="ha__texts">
       {%- assign pos = 0 -%}
-      {%- for i in (0..3) -%}
+      {%- for i in (0..4) -%}
         {%- liquid
           if i == 0
             assign src = s
@@ -158,7 +158,7 @@
     { "type": "text", "id": "index_label", "label": "Nom de l’index des pièces (lecteurs d’écran)", "default": "Par pièce" }
   ],
   "blocks": [
-    { "type": "slide", "name": "Vue supplémentaire", "limit": 3, "settings": [
+    { "type": "slide", "name": "Vue supplémentaire", "limit": 4, "settings": [
       { "type": "paragraph", "content": "Une vue sans image ou sans titre n’est pas affichée." },
       { "type": "image_picker", "id": "image", "label": "Image d’ambiance" },
       { "type": "image_picker", "id": "image_mobile", "label": "Image pour téléphone (facultatif)" },
