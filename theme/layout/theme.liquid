@@ -31,7 +31,7 @@
   {%- assign heading_font_medium = heading_font | font_modify: 'weight', '600' -%}
   {%- if settings.type_archivo -%}
     {%- comment -%} Archivo (Omnibus-Type, SIL OFL 1.1): one variable file, weights 100–900, widths 62–125 %. {%- endcomment -%}
-    <link rel="preload" href="{{ 'archivo-latin.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+    {{ 'archivo-latin.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
   {%- else -%}
     {{ body_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
     {{ heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
