@@ -49,13 +49,14 @@
     <div class="sc__intro">
       <h2 class="h2" id="sc-{{ section.id }}">{{ s.heading }}</h2>
       {%- if s.text != blank -%}<p class="sc__text">{{ s.text }}</p>{%- endif -%}
-      {%- if s.link_label != blank and s.link != blank -%}<p style="margin-top:22px"><a class="btn btn--s" href="{{ s.link }}">{{ s.link_label }}</a></p>{%- endif -%}
+      {%- if s.link_label != blank and s.link != blank -%}<p style="margin-top:22px"><a class="btn btn--solid btn--s" href="{{ s.link }}">{{ s.link_label }}</a></p>{%- endif -%}
       {%- if s.note != blank -%}<p class="sc__note">{{ s.note }}</p>{%- endif -%}
     </div>
     <div class="sc__plan">
       <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
         <defs>
-          <pattern id="sc-g-{{ section.id }}" width="50" height="50" patternUnits="userSpaceOnUse">
+          {%- comment -%} the grid starts at the floor line (bottom-left corner), like tiles from a wall {%- endcomment -%}
+          <pattern id="sc-g-{{ section.id }}" width="50" height="50" patternUnits="userSpaceOnUse" patternTransform="translate(0 {{ max_d | modulo: 50 }})">
             <path d="M50 0H0V50" fill="none" stroke="#D9D2C6" stroke-width="1" vector-effect="non-scaling-stroke"/>
           </pattern>
         </defs>

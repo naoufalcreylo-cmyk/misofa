@@ -75,6 +75,7 @@
     "complements": {
       "type": "product-complements",
       "settings": {
+        "eyebrow": "",
         "col_tables": "tables-a-manger",
         "col_chaises": "chaises",
         "col_chevets": "tables-de-chevet",

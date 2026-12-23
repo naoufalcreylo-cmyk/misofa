@@ -21,10 +21,10 @@
       },
       "block_order": ["f1", "f2"],
       "settings": {
-        "eyebrow": "L’univers MISOFA",
-        "heading": "Des pièces choisies pour composer une maison entière.",
-        "statement": "Des pièces aux volumes francs, choisies pour composer un séjour, une salle à manger ou une chambre d’un seul regard.",
-        "text": "<p>Chaque modèle est présenté avec ses dimensions et son prix, en ligne comme au showroom.</p>",
+        "eyebrow": "",
+        "heading": "Salons, tables, lits et rangements, à Casablanca.",
+        "statement": "Salons, canapés, tables, chaises, lits, rangements et décoration : chaque fiche donne les dimensions et le prix.",
+        "text": "<p>Pour voir une pièce avant de commander, venez au showroom de Californie ou écrivez sur WhatsApp.</p>",
         "image": "shopify://shop_images/site-15508_1.jpg"
       }
     },
@@ -54,7 +54,7 @@
       "type": "showroom",
       "settings": {
         "image": "shopify://shop_images/site-15686_1.jpg",
-        "eyebrow": "Showroom MISOFA",
+        "eyebrow": "",
         "heading": "Voir les pièces avant de choisir.",
         "text": "<p>Salons, tables et rangements sont exposés au showroom de Californie, à Casablanca.</p>"
       }

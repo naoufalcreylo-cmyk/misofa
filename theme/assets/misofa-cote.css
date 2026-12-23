@@ -99,7 +99,7 @@ body:has(#main > .shopify-section:first-child .ha--split) .hdr--overlay:not(.is-
 .ha--split .ha__pause:hover{background:rgba(247,244,238,.1)}
 
 /* ---------- Bandes sombres : encre, pas brun ---------- */
-.ftr,.announce,.pscene,.pr__band,.sb--espresso{background:var(--ink)}
+.ftr,.announce,.pr__band,.sb--espresso{background:var(--ink)}
 .shb{background:var(--olive)}
 .ftr :focus-visible{outline-color:var(--clay-l)}
 

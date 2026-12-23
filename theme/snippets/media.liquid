@@ -6,7 +6,9 @@
   {%- assign _w = widths | default: '360, 540, 720, 900, 1100, 1300, 1600' -%}
   {%- assign _alt = alt | default: image.alt | default: '' -%}
   {%- if priority -%}
-    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: 'eager', fetchpriority: 'high', preload: true }}
+    {%- comment -%} A 32 px copy (under 1 KB) paints at once behind the main image, so a slow connection shows a soft preview instead of an empty frame. {%- endcomment -%}
+    {%- capture _bg -%}background:url({{ image | image_url: width: 32 }}) center/contain no-repeat{%- endcapture -%}
+    {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: 'eager', fetchpriority: 'high', preload: true, style: _bg }}
   {%- else -%}
     {{ image | image_url: width: 1600 | image_tag: widths: _w, sizes: sizes, class: class, alt: _alt, loading: loading | default: 'lazy' }}
   {%- endif -%}
