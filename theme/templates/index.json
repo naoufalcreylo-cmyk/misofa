@@ -38,27 +38,11 @@
             "label": "Décoration"
           }
         },
-        "s2": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/site-15603_2.jpg",
-            "eyebrow": "Salle à manger",
-            "heading": "Autour de la table",
-            "heading_em": "ovale ou ronde",
-            "text": "La table ZENITH existe en ovale, 220 × 110 cm, et en rond, de 110 à 145 cm de diamètre.",
-            "cta_label": "Voir les tables",
-            "cta_link": "shopify://collections/tables-a-manger",
-            "cta2_label": "Les chaises",
-            "cta2_link": "shopify://collections/chaises",
-            "caption": "table ZENITH 220, chaises CLARA",
-            "caption_link": "shopify://products/table-a-manger-zenith-220"
-          }
-        },
         "s3": {
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/site-16371_1.jpg",
-            "eyebrow": "Chambre",
+            "eyebrow": "",
             "heading": "Lits et chevets",
             "text": "Le chevet OSCAR existe en hêtre et en noyer.",
             "cta_label": "Voir la chambre",
@@ -73,7 +57,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/site-15944_1.jpg",
-            "eyebrow": "Rangements",
+            "eyebrow": "",
             "heading": "Buffets et bibliothèques",
             "text": "Le buffet CALYRA mesure 180 × 50 cm.",
             "cta_label": "Voir les buffets",
@@ -86,7 +70,6 @@
         }
       },
       "block_order": [
-        "s2",
         "s3",
         "s4",
         "r1",
@@ -98,7 +81,7 @@
       "settings": {
         "image": "shopify://shop_images/site-16414_3.jpg",
         "overlay": 25,
-        "eyebrow": "Showroom à Casablanca",
+        "eyebrow": "",
         "heading": "Salons, tables et lits",
         "heading_em": "à voir en vrai, à Casablanca",
         "text": "Chaque fiche donne les cotes et le prix. Le showroom de Californie est ouvert tous les jours.",
@@ -110,7 +93,8 @@
         "caption": "table basse OPALE",
         "caption_link": "shopify://products/table-basse-opale-85cm",
         "index_label": "Par pièce",
-        "interval": 7
+        "interval": 7,
+        "layout": "split"
       }
     },
     "spaces": {
@@ -130,8 +114,8 @@
           "settings": {
             "collection": "salle-a-manger",
             "label": "Salle à manger",
-            "image": "shopify://shop_images/site-15591_3.jpg",
-            "caption": "table ZENITH, chaises CLARA"
+            "image": "shopify://shop_images/site-15603_2.jpg",
+            "caption": "table ZENITH 220, chaises CLARA"
           }
         },
         "a3": {
@@ -280,7 +264,7 @@
       "settings": {
         "image": "shopify://shop_images/site-16047_4.jpg",
         "caption": "Le showroom MISOFA, Californie",
-        "eyebrow": "Showroom",
+        "eyebrow": "",
         "heading": "Venir au showroom",
         "heading_em": "",
         "text": "<p>Pour voir les pièces exposées et poser vos questions à l’équipe MISOFA avant de commander.</p>",
@@ -345,12 +329,51 @@
         "l3"
       ],
       "settings": {
-        "eyebrow": "Vu au showroom",
+        "eyebrow": "",
         "heading": "Autour de la table",
         "text": "<p>La table ronde ZENITH et les chaises CLARA, installées ensemble au showroom.</p>",
         "image": "shopify://shop_images/site-15591_3.jpg",
         "label_scene": "Sur la photo",
         "show_note": true
+      }
+    },
+    "scale": {
+      "type": "scale-compare",
+      "blocks": {
+        "p1": {
+          "type": "piece",
+          "settings": {
+            "product": "banquette-melissa",
+            "label": "Banquette Melissa"
+          }
+        },
+        "p2": {
+          "type": "piece",
+          "settings": {
+            "product": "canape-lyna-3-places",
+            "label": "Canapé Lyna 3 places"
+          }
+        },
+        "p3": {
+          "type": "piece",
+          "settings": {
+            "product": "salon-karen",
+            "label": "Salon Karen"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "settings": {
+        "heading": "À la même échelle",
+        "text": "Trois emprises au sol dessinées d’après les dimensions des fiches : une banquette, un canapé, un salon d’angle. Reportez-les chez vous avant de choisir.",
+        "link_label": "Voir les salons",
+        "link": "shopify://collections/salon",
+        "note": "Chaque forme reprend la largeur et la profondeur indiquées sur la fiche. Les angles, accoudoirs et arrondis ne sont pas dessinés.",
+        "legend": "Un carreau = 50 × 50 cm"
       }
     }
   },
@@ -358,6 +381,7 @@
     "hero",
     "spaces",
     "selection",
+    "scale",
     "room",
     "scene",
     "spotlight",

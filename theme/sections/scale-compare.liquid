@@ -1,0 +1,142 @@
+{%- comment -%}
+  « À la même échelle ». Draws the floor footprint of two to four real products at one shared scale, on a 50 cm grid,
+  from the dimensions MISOFA gives on each product page (the « Dimensions » option, else the misofa.dimensions metafield).
+  Two values (« 265*115 CM ») draw a rectangle (width × depth, in the order given); one value (« 85 CM ») draws a circle.
+  Products with three values or none are skipped: the order of three values is not known, nothing is guessed.
+  The shared scale comes from the grid: each column is as wide, in fr units, as the piece is in centimetres.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign figs = ''
+  assign cols = ''
+  assign max_d = 0
+  assign count = 0
+  for b in section.blocks
+    assign p = b.settings.product
+    if p == blank
+      continue
+    endif
+    assign raw = ''
+    for option in p.options_with_values
+      if option.name == 'Dimensions' and option.values.size == 1
+        assign raw = option.values.first
+      endif
+    endfor
+    if raw == blank
+      assign raw = p.metafields.misofa.dimensions.value | default: ''
+    endif
+    assign parts = raw | downcase | replace: 'cm', '' | replace: ' ', '' | replace: 'x', '*' | replace: '×', '*' | split: '*'
+    if parts.size == 2
+      assign w = parts[0] | times: 1
+      assign d = parts[1] | times: 1
+    elsif parts.size == 1 and parts[0] != ''
+      assign w = parts[0] | times: 1
+      assign d = w
+    else
+      continue
+    endif
+    if w == 0 or d == 0
+      continue
+    endif
+    if d > max_d
+      assign max_d = d
+    endif
+    assign count = count | plus: 1
+  endfor
+-%}
+{%- if count > 1 -%}
+<section class="sc section" aria-labelledby="sc-{{ section.id }}">
+  <div class="wrap sc__grid">
+    <div class="sc__intro">
+      <h2 class="h2" id="sc-{{ section.id }}">{{ s.heading }}</h2>
+      {%- if s.text != blank -%}<p class="sc__text">{{ s.text }}</p>{%- endif -%}
+      {%- if s.link_label != blank and s.link != blank -%}<p style="margin-top:22px"><a class="btn btn--s" href="{{ s.link }}">{{ s.link_label }}</a></p>{%- endif -%}
+      {%- if s.note != blank -%}<p class="sc__note">{{ s.note }}</p>{%- endif -%}
+    </div>
+    <div class="sc__plan">
+      <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+        <defs>
+          <pattern id="sc-g-{{ section.id }}" width="50" height="50" patternUnits="userSpaceOnUse">
+            <path d="M50 0H0V50" fill="none" stroke="#D9D2C6" stroke-width="1" vector-effect="non-scaling-stroke"/>
+          </pattern>
+        </defs>
+      </svg>
+      {%- capture rows -%}
+        {%- for b in section.blocks -%}
+          {%- liquid
+            assign p = b.settings.product
+            if p == blank
+              continue
+            endif
+            assign raw = ''
+            for option in p.options_with_values
+              if option.name == 'Dimensions' and option.values.size == 1
+                assign raw = option.values.first
+              endif
+            endfor
+            if raw == blank
+              assign raw = p.metafields.misofa.dimensions.value | default: ''
+            endif
+            assign parts = raw | downcase | replace: 'cm', '' | replace: ' ', '' | replace: 'x', '*' | replace: '×', '*' | split: '*'
+            assign round = false
+            if parts.size == 2
+              assign w = parts[0] | times: 1
+              assign d = parts[1] | times: 1
+            elsif parts.size == 1 and parts[0] != ''
+              assign w = parts[0] | times: 1
+              assign d = w
+              assign round = true
+            else
+              continue
+            endif
+            if w == 0 or d == 0
+              continue
+            endif
+            assign cols = cols | append: w | append: 'fr '
+            assign name = b.settings.label | default: p.metafields.misofa.modele.value | default: p.title
+            assign pad = max_d | minus: d
+          -%}
+          <a class="sc__fig" href="{{ p.url }}" {{ b.shopify_attributes }}>
+            <svg class="sc__svg" viewBox="0 0 {{ w }} {{ max_d }}" role="img" aria-label="{{ name | escape }} : {% render 'dims', value: raw %}{% if round %} de diamètre{% endif %}">
+              <rect x="0" y="0" width="{{ w }}" height="{{ max_d }}" fill="url(#sc-g-{{ section.id }})"/>
+              {%- if round -%}
+                <circle class="sc__rect" cx="{{ w | divided_by: 2.0 }}" cy="{{ d | divided_by: 2.0 | plus: pad }}" r="{{ w | divided_by: 2.0 }}" vector-effect="non-scaling-stroke"/>
+              {%- else -%}
+                <rect class="sc__rect" x="0" y="{{ pad }}" width="{{ w }}" height="{{ d }}" vector-effect="non-scaling-stroke"/>
+              {%- endif -%}
+            </svg>
+            <span class="sc__name">{{ name }}</span>
+            <span class="sc__dims">{% render 'dims', value: raw %}{% if round %}, diamètre{% endif %}</span>
+          </a>
+        {%- endfor -%}
+      {%- endcapture -%}
+      <div class="sc__row" style="grid-template-columns: {{ cols | strip }}">{{ rows }}</div>
+      <p class="sc__legend"><i aria-hidden="true"></i>{{ s.legend }}</p>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "À la même échelle",
+  "tag": "div",
+  "class": "section-sc",
+  "settings": [
+    { "type": "paragraph", "content": "Dessine l’emprise au sol de deux à quatre produits à la même échelle, à partir des dimensions de leur fiche (option « Dimensions »). Une fiche avec deux valeurs donne un rectangle, une seule valeur un cercle. Les fiches à trois valeurs ou sans dimensions sont ignorées." },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "À la même échelle" },
+    { "type": "textarea", "id": "text", "label": "Texte", "default": "Trois emprises au sol dessinées d’après les dimensions des fiches. Reportez-les chez vous avant de choisir." },
+    { "type": "text", "id": "link_label", "label": "Bouton", "default": "Voir les salons" },
+    { "type": "url", "id": "link", "label": "Lien du bouton" },
+    { "type": "text", "id": "note", "label": "Précision", "default": "Chaque forme reprend la largeur et la profondeur indiquées sur la fiche. Les angles, accoudoirs et arrondis ne sont pas dessinés." },
+    { "type": "text", "id": "legend", "label": "Légende de la grille", "default": "Un carreau = 50 × 50 cm" }
+  ],
+  "blocks": [
+    { "type": "piece", "name": "Pièce", "limit": 4, "settings": [
+      { "type": "product", "id": "product", "label": "Produit" },
+      { "type": "text", "id": "label", "label": "Nom affiché (facultatif)" }
+    ] }
+  ],
+  "presets": [ { "name": "À la même échelle", "blocks": [ { "type": "piece" }, { "type": "piece" }, { "type": "piece" } ] } ]
+}
+{% endschema %}

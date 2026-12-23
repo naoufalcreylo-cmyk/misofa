@@ -19,21 +19,22 @@
   {
     "name": "Couleurs",
     "settings": [
-      { "type": "paragraph", "content": "Palette « Arcade » : fond chaux, texte encre, aplats terre cuite, bandeaux espresso, surfaces sable. Les photos produit restent sur fond blanc, fidèles aux prises de vue." },
-      { "type": "color", "id": "color_background", "label": "Fond (chaux)", "default": "#F4EFE7" },
-      { "type": "color", "id": "color_text", "label": "Texte principal (encre)", "default": "#1C1612" },
-      { "type": "color", "id": "color_muted", "label": "Texte secondaire", "default": "#6A5E52", "info": "Garder un contraste d’au moins 4,5:1 sur le fond." },
-      { "type": "color", "id": "color_line", "label": "Filets", "default": "#DDD3C4" },
-      { "type": "color", "id": "color_surface", "label": "Surface secondaire (sable)", "default": "#EAE0D0" },
+      { "type": "paragraph", "content": "Palette « À la cote » : noir (encre) et blanc pour la structure, fond chaux, olive pour les bandes de showroom, argile comme seul accent (remises, repères actifs). Les photos produit restent sur fond clair, fidèles aux prises de vue." },
+      { "type": "color", "id": "color_background", "label": "Fond (chaux)", "default": "#F7F4EE" },
+      { "type": "color", "id": "color_text", "label": "Texte principal (encre)", "default": "#15130F" },
+      { "type": "color", "id": "color_muted", "label": "Texte secondaire", "default": "#5E584F", "info": "Garder un contraste d’au moins 4,5:1 sur le fond." },
+      { "type": "color", "id": "color_line", "label": "Filets", "default": "#E0D9CD" },
+      { "type": "color", "id": "color_surface", "label": "Surface secondaire (pierre)", "default": "#E7E1D7" },
       { "type": "color", "id": "color_media", "label": "Fond des photos produit", "default": "#FFFFFF", "info": "Blanc conseillé : les photos studio MISOFA sont prises sur fond blanc." },
-      { "type": "color", "id": "color_accent", "label": "Accent et aplats (terre cuite)", "default": "#A4472A", "info": "Liens actifs, repères, remises, aplat de la section « Grande scène ». Contraste d’au moins 4,5:1 sur le fond et avec le blanc." },
-      { "type": "color", "id": "color_deep", "label": "Bandeaux sombres (espresso)", "default": "#2A1E17" }
+      { "type": "color", "id": "color_accent", "label": "Accent (argile)", "default": "#A54A26", "info": "Liens actifs, repères, remises, aplat de la section « Grande scène ». Contraste d’au moins 4,5:1 sur le fond et avec le blanc." },
+      { "type": "color", "id": "color_deep", "label": "Bandeaux sombres (encre)", "default": "#15130F" }
     ]
   },
   {
     "name": "Typographie",
     "settings": [
-      { "type": "font_picker", "id": "type_header_font", "label": "Titres et noms des produits", "default": "bricolage_grotesque_n5", "info": "Bricolage Grotesque 500 : grands titres, titres de collection et noms des produits. La graisse 600 est chargée pour les accents."  },
+      { "type": "checkbox", "id": "type_archivo", "label": "Police Archivo (fichier du thème)", "default": true, "info": "Archivo, d’Omnibus-Type, licence SIL Open Font License 1.1. Une seule police variable : titres en largeur étendue, texte en largeur normale, cotes en largeur étroite. Décocher pour revenir aux deux polices choisies ci-dessous." },
+      { "type": "font_picker", "id": "type_header_font", "label": "Titres et noms des produits", "default": "bricolage_grotesque_n5", "info": "Utilisée seulement si la police Archivo est décochée."  },
       { "type": "font_picker", "id": "type_body_font", "label": "Texte et interface", "default": "figtree_n4" },
       { "type": "range", "id": "heading_scale", "label": "Échelle des titres", "min": 85, "max": 120, "step": 5, "unit": "%", "default": 100 }
     ]
@@ -48,7 +49,7 @@
   {
     "name": "Cartes produit",
     "settings": [
-      { "type": "select", "id": "card_ratio", "label": "Format des photos", "options": [ { "value": "4/3", "label": "Paysage 4:3 (salons, tables)" }, { "value": "1/1", "label": "Carré" }, { "value": "4/5", "label": "Portrait 4:5" } ], "default": "4/3" },
+      { "type": "select", "id": "card_ratio", "label": "Format des photos", "options": [ { "value": "1/1", "label": "Carré (conseillé : les photos produit sont carrées)" }, { "value": "4/3", "label": "Paysage 4:3" }, { "value": "4/5", "label": "Portrait 4:5" } ], "default": "1/1" },
       { "type": "checkbox", "id": "card_secondary_image", "label": "Deuxième photo au survol (ordinateur)", "default": true },
       { "type": "checkbox", "id": "card_show_type", "label": "Afficher la famille (Salon, Chaise…)", "default": true },
       { "type": "checkbox", "id": "card_show_dimensions", "label": "Afficher les dimensions", "default": true },

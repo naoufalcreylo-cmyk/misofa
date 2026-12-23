@@ -1,0 +1,138 @@
+/* MISOFA — « À la cote » (décembre 2026). Chargé en dernier.
+   Direction : le noir et le blanc tiennent la structure ; la chaux reste le fond des pages ; l'olive et l'argile
+   sont des couleurs de complément, chacune avec un rôle. La ligne de cote (les dimensions que MISOFA donne sur
+   chaque fiche) sert de motif : sous les noms de produits, dans l'emprise au sol, dans la comparaison d'échelle.
+   Police : Archivo (Omnibus-Type, SIL Open Font License 1.1), fichier variable auto-hébergé, une seule famille :
+   largeur 116 % pour les titres, 108 % pour les noms de produits, 100 % pour le texte, 88 % pour les cotes. */
+
+:root{
+  --ink:#15130F;
+  --paper:#F7F4EE;
+  --stone:#E7E1D7;
+  --olive:#3D4430;
+  --sand:#D9CBB0;
+  --clay:#A54A26;
+  --clay-l:#E9B79C;
+  --c-on-deep:#F7F4EE;
+  --c-on-deep-muted:#C8C1B5;
+  --c-sapin:var(--olive);
+  --c-on-sapin:#F7F4EE;
+  --c-on-sapin-muted:#D9CBB0;
+  --c-sapin-line:rgba(247,244,238,.22);
+  --c-chaux:var(--paper);
+  --c-lin:var(--stone);
+  --c-plate:#fff;
+  --r-img:14px;
+  --w-title:116%;
+  --w-name:108%;
+  --w-cote:88%;
+  --fs-mega:calc(clamp(2.5rem,1.2rem + 4.2vw,5.5rem) * var(--head-scale,1));
+  --fs-display:calc(clamp(2.1rem,1.3rem + 2.6vw,3.9rem) * var(--head-scale,1));
+  --fs-h2:calc(clamp(1.7rem,1.2rem + 1.6vw,2.75rem) * var(--head-scale,1));
+}
+@media (max-width:749px){:root{--r-img:10px}}
+
+/* ---------- Typographie ---------- */
+body{font-stretch:100%;font-feature-settings:"kern"}
+.display,.h2,.page-title,.drawer__title,.specs__title,.facet__title,.coll__title,.ftr__statement,
+.ha__title,.arc__title,.sb__title,.sp__title,.shb__title,.pscene__title,.cban__title,.pdet__title,.gtile__title,.arc__name,
+.mega__heading,.mnav__top,.sizes__title,.sb__pt-title,.pr__item-title,.fp-link__title,.rte h2,.rte h3,.shopify-policy__title h1,
+.hc__title,.pr__title,.rix__name,.cur__title,.room__title,.sc__title{
+  font-stretch:var(--w-title);font-weight:560;letter-spacing:-.028em}
+.ha__title,.cban__title,.page-title{letter-spacing:-.034em;line-height:.96}
+.h2{line-height:1}
+.card__title,.buy__title,.sp__title,.pr__item-title,.sc__name{font-stretch:var(--w-name);font-weight:560;letter-spacing:-.018em}
+.buy__title{line-height:1.02}
+.card__title{font-size:1.125rem;line-height:1.18}
+@media (max-width:749px){.grid .card__title,.cur__grid .card__title,.card__title{font-size:1rem}}
+.btn,.nav__top,.link-arrow,.ha__link{font-stretch:104%}
+.btn{font-weight:600;letter-spacing:.005em}
+.nav__top{font-weight:500}
+.price__now{font-weight:620;font-variant-numeric:tabular-nums lining-nums}
+.price__was,.price__pct{font-variant-numeric:tabular-nums}
+.card__meta,.buy__dims,.cote,.sc__dims,.fp__label,.footprint text{font-stretch:var(--w-cote);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.card__type{font-stretch:100%;font-size:.8125rem}
+::selection{background:var(--ink);color:var(--paper)}
+
+/* ---------- Cartes produit : carré, angles arrondis, photo entière ---------- */
+.card__media{aspect-ratio:var(--card-ratio,1/1);border-radius:var(--r-img);background:var(--c-plate)}
+.card__media--photo .card__img:not(.card__img--alt){object-fit:cover}
+.cur__lead .card__media{aspect-ratio:var(--card-ratio,1/1);min-height:0;flex:none}
+.card__body{padding-top:12px}
+/* la cote : une fine ligne de mesure devant les dimensions */
+.card__meta{color:var(--c-muted)}
+.card__meta::before{width:22px;opacity:.75}
+
+/* ---------- Ouverture « à la cote » : texte sur panneau noir, photo nette à droite ---------- */
+.ha--split{display:grid;grid-template-columns:1fr;min-height:0;background:var(--ink);color:var(--paper)}
+.ha--split::after,.ha--split .ha__media::after{display:none}
+.ha--split .ha__media{position:relative;inset:auto;z-index:0;order:-1;aspect-ratio:1/1;margin:0;overflow:hidden;background:#0c0b09}
+.ha--split .ha__img{animation:none}
+.ha--split .ha__inner{padding-top:28px;padding-bottom:22px;gap:28px;grid-template-rows:auto auto}
+.ha--split .ha__title{font-size:clamp(2.25rem,1.4rem + 4vw,3.25rem);max-width:none;margin-top:0;text-shadow:none;line-height:.98}
+.ha--split .ha__title em{opacity:.78;font-weight:430}
+.ha--split .ha__lead,.ha--split .ha__caption{text-shadow:none}
+.ha--split .ha__lead{opacity:.88}
+.ha--split .ha__caption{opacity:1;color:var(--c-on-deep-muted)}
+.ha--split .ha__caption a{color:var(--paper)}
+.ha--split .btn--light{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.ha--split .ha__foot{border-top-color:rgba(247,244,238,.2)}
+@media (min-width:750px) and (max-width:1023px){
+  .ha--split .ha__media{aspect-ratio:3/2}
+}
+@media (min-width:1024px){
+  .ha--split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - var(--hdr-h,72px) - 40px),820px)}
+  .ha--split .ha__media{order:0;grid-column:2;grid-row:1;aspect-ratio:auto;height:100%;min-height:560px;margin:14px 14px 14px 0;border-radius:var(--r-img)}
+  .ha--split .ha__inner{grid-column:1;grid-row:1;width:auto;max-width:none;margin:0;padding:clamp(40px,4.4vw,72px) clamp(28px,3.4vw,56px) 26px;grid-template-rows:1fr auto;gap:40px}
+  .ha--split .ha__title{font-size:clamp(2.6rem,1rem + 3.3vw,4.6rem)}
+  .ha--split .ha__index ul{gap:2px 22px}
+}
+@media (min-width:1600px){.ha--split .ha__inner{padding-left:calc((100vw - var(--page-w)) / 2 + 24px)}}
+/* le haut de page reste opaque au-dessus de cette ouverture */
+body:has(#main > .shopify-section:first-child .ha--split) .section-ha{margin-top:0}
+body:has(#main > .shopify-section:first-child .ha--split) .hdr--overlay:not(.is-scrolled):not(:has([aria-expanded=true])):not(:focus-within){background:var(--c-bg);border-bottom-color:var(--c-line);color:var(--c-fg)}
+body:has(#main > .shopify-section:first-child .ha--split) .hdr--overlay:not(.is-scrolled):not(:has([aria-expanded=true])):not(:focus-within) .logo__img{filter:none}
+body:has(#main > .shopify-section:first-child .ha--split) .hdr--overlay:not(.is-scrolled) .hdr__count{background:var(--c-fg);color:var(--c-bg)}
+.ha--split .ha__dot span{background:rgba(247,244,238,.3)}
+.ha--split .ha__dot span::after{background:var(--paper)}
+.ha--split .ha__pause{background:transparent;border-color:rgba(247,244,238,.45)}
+.ha--split .ha__pause:hover{background:rgba(247,244,238,.1)}
+
+/* ---------- Bandes sombres : encre, pas brun ---------- */
+.ftr,.announce,.pscene,.pr__band,.sb--espresso{background:var(--ink)}
+.shb{background:var(--olive)}
+.ftr :focus-visible{outline-color:var(--clay-l)}
+
+/* ---------- Collections : le titre d'abord, le nombre de pièces ensuite ---------- */
+.cban__text{display:flex;flex-direction:column}
+.cban__title{order:0}
+.cban__kicker{order:1;margin-top:12px;margin-bottom:0;color:var(--c-muted);font-weight:500}
+.cban__kicker a{color:var(--c-fg);text-decoration:underline;text-underline-offset:3px}
+.cban__desc{order:2;margin-top:14px}
+
+/* ---------- Panier vide : les pièces, pas un cul-de-sac ---------- */
+.empty__rooms{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* ---------- À la même échelle ---------- */
+.sc{background:var(--paper)}
+.sc__grid{display:grid;gap:clamp(28px,4vw,64px);align-items:end}
+@media (min-width:1024px){.sc__grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+.sc__intro .h2{max-width:14ch;text-wrap:balance}
+.sc__text{margin-top:16px;max-width:42ch;color:var(--c-muted)}
+.sc__note{margin-top:14px;max-width:46ch;font-size:.875rem;color:var(--c-muted)}
+.sc__plan{background:#fff;border-radius:var(--r-img);padding:clamp(16px,2.4vw,32px)}
+.sc__row{display:grid;align-items:end;gap:clamp(12px,2vw,28px)}
+.sc__fig{display:flex;flex-direction:column;gap:10px;min-width:0;color:inherit}
+.sc__svg{display:block;width:100%;height:auto;overflow:visible}
+.sc__rect{fill:var(--stone);stroke:var(--ink);stroke-width:1.25}
+.sc__fig:hover .sc__rect,.sc__fig:focus-visible .sc__rect{fill:var(--sand)}
+.sc__name{font-size:.9375rem;line-height:1.2}
+.sc__dims{font-size:.8125rem;color:var(--c-muted)}
+.sc__fig:hover .sc__name,.sc__fig:focus-visible .sc__name{text-decoration:underline;text-underline-offset:3px}
+.sc__legend{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:.8125rem;color:var(--c-muted)}
+.sc__legend i{display:inline-block;width:14px;height:14px;border:1px solid var(--c-line)}
+@media (max-width:749px){
+  .sc__row{gap:10px}
+  .sc__name{font-size:.8125rem}
+  .sc__dims{font-size:.75rem}
+}

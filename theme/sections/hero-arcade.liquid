@@ -11,6 +11,10 @@
   assign s = section.settings
   assign rooms = section.blocks | where: 'type', 'room'
   assign slides = section.blocks | where: 'type', 'slide'
+  assign ha_sizes = '100vw'
+  if s.layout == 'split'
+    assign ha_sizes = '(min-width: 1024px) 58vw, 100vw'
+  endif
   assign n = 1
   for b in slides
     if b.settings.image != blank and b.settings.heading != blank
@@ -18,7 +22,7 @@
     endif
   endfor
 -%}
-<section class="ha{% if n > 1 %} ha--slides{% endif %}" aria-labelledby="ha-{{ section.id }}" style="--ov: {{ s.overlay | divided_by: 100.0 }}"{% if n > 1 %} data-ha aria-roledescription="carrousel" data-interval="{{ s.interval | times: 1000 }}"{% endif %}>
+<section class="ha{% if n > 1 %} ha--slides{% endif %}{% if s.layout == 'split' %} ha--split{% endif %}" aria-labelledby="ha-{{ section.id }}" style="--ov: {{ s.overlay | divided_by: 100.0 }}"{% if n > 1 %} data-ha aria-roledescription="carrousel" data-interval="{{ s.interval | times: 1000 }}"{% endif %}>
   <div class="ha__media">
     {%- for i in (0..3) -%}
       {%- liquid
@@ -47,9 +51,9 @@
               <source media="(max-width: 749px)" srcset="{{ img_m | image_url: width: 600 }} 600w, {{ img_m | image_url: width: 900 }} 900w, {{ img_m | image_url: width: 1200 }} 1200w" sizes="100vw">
             {%- endif -%}
             {%- if i == 0 -%}
-              {{ img | image_url: width: 2400 | image_tag: widths: '600, 900, 1200, 1600, 2000, 2400', sizes: '100vw', class: 'ha__img', alt: alt, loading: 'eager', fetchpriority: 'high', style: focal }}
+              {{ img | image_url: width: 2400 | image_tag: widths: '600, 900, 1200, 1600, 2000, 2400', sizes: ha_sizes, class: 'ha__img', alt: alt, loading: 'eager', fetchpriority: 'high', style: focal }}
             {%- else -%}
-              {{ img | image_url: width: 2400 | image_tag: widths: '600, 900, 1200, 1600, 2000, 2400', sizes: '100vw', class: 'ha__img', alt: alt, loading: 'lazy', style: focal }}
+              {{ img | image_url: width: 2400 | image_tag: widths: '600, 900, 1200, 1600, 2000, 2400', sizes: ha_sizes, class: 'ha__img', alt: alt, loading: 'lazy', style: focal }}
             {%- endif -%}
           </picture>
         {%- else -%}
@@ -147,6 +151,7 @@
     { "type": "text", "id": "caption", "label": "Pièce montrée", "info": "Ne nommer que la pièce vendue que l’image représente." },
     { "type": "url", "id": "caption_link", "label": "Lien vers cette pièce" },
     { "type": "header", "content": "Toutes les vues" },
+    { "type": "select", "id": "layout", "label": "Mise en page", "options": [ { "value": "split", "label": "Texte sur fond noir, photo à côté" }, { "value": "full", "label": "Photo plein écran, texte par-dessus" } ], "default": "split", "info": "« Photo à côté » garde les photos nettes : elles s’affichent à leur taille réelle au lieu d’être agrandies sur toute la largeur de l’écran. « Plein écran » demande des images de 2400 px de large ou plus." },
     { "type": "range", "id": "overlay", "label": "Voile sombre sur l’image", "min": 0, "max": 70, "step": 5, "unit": "%", "default": 35 },
     { "type": "range", "id": "interval", "label": "Durée de chaque vue", "min": 4, "max": 12, "step": 1, "unit": "s", "default": 7, "info": "Le défilement ne démarre pas si le visiteur a demandé moins d’animations. Il peut toujours être mis en pause." },
     { "type": "text", "id": "caption_prefix", "label": "Début de la légende", "default": "Sur l’image :" },

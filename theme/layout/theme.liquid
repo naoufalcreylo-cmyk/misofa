@@ -29,14 +29,25 @@
   {%- assign body_font_medium = body_font | font_modify: 'weight', '500' -%}
   {%- assign body_font_semibold = body_font | font_modify: 'weight', '600' -%}
   {%- assign heading_font_medium = heading_font | font_modify: 'weight', '600' -%}
-  {{ body_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
-  {{ heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+  {%- if settings.type_archivo -%}
+    {%- comment -%} Archivo (Omnibus-Type, SIL OFL 1.1): one variable file, weights 100–900, widths 62–125 %. {%- endcomment -%}
+    <link rel="preload" href="{{ 'archivo-latin.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+  {%- else -%}
+    {{ body_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+    {{ heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: true }}
+  {%- endif -%}
   <style>
+    {%- if settings.type_archivo -%}
+    @font-face{font-family:"Archivo";src:url({{ 'archivo-latin.woff2' | asset_url }}) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @font-face{font-family:"Archivo";src:url({{ 'archivo-latin-ext.woff2' | asset_url }}) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:104%;ascent-override:88%;descent-override:21%;line-gap-override:0%}
+    {%- else -%}
     {{ heading_font | font_face: font_display: 'swap' }}
     {{ heading_font_medium | font_face: font_display: 'swap' }}
     {{ body_font | font_face: font_display: 'swap' }}
     {{ body_font_medium | font_face: font_display: 'swap' }}
     {{ body_font_semibold | font_face: font_display: 'swap' }}
+    {%- endif -%}
     :root {
       --c-bg: {{ settings.color_background }};
       --c-fg: {{ settings.color_text }};
@@ -47,10 +58,17 @@
       --c-media: {{ settings.color_media }};
       --c-accent: {{ settings.color_accent | default: '#7A4A2A' }};
       --c-deep: {{ settings.color_deep | default: '#23201C' }};
+      {%- if settings.type_archivo -%}
+      --f-head: "Archivo", "Archivo Fallback", Arial, sans-serif;
+      --f-head-w: 560;
+      --f-body: "Archivo", "Archivo Fallback", Arial, sans-serif;
+      --f-body-w: 400;
+      {%- else -%}
       --f-head: {{ heading_font.family }}, {{ heading_font.fallback_families }};
       --f-head-w: {{ heading_font.weight }};
       --f-body: {{ body_font.family }}, {{ body_font.fallback_families }};
       --f-body-w: {{ body_font.weight }};
+      {%- endif -%}
       --head-scale: {{ settings.heading_scale | divided_by: 100.0 }};
       --page-w: {{ settings.page_width }}px;
       --card-ratio: {{ settings.card_ratio }};
@@ -67,6 +85,7 @@
   {{ 'misofa-arcade.css' | asset_url | stylesheet_tag }}
   {{ 'misofa-atelier.css' | asset_url | stylesheet_tag }}
   {{ 'misofa-signature.css' | asset_url | stylesheet_tag }}
+  {{ 'misofa-cote.css' | asset_url | stylesheet_tag }}
   <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
   <script src="{{ 'misofa.js' | asset_url }}" defer></script>
   {{ content_for_header }}
